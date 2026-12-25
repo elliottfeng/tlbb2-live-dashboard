@@ -133,12 +133,10 @@ def main():
     with st.sidebar:
         st.title('天龙八部2 看板')
         if src.get('ok'):
-            st.success('数据源：' + src['label'])
             if meta.get('last_sync_time'):
                 st.caption('最近同步：' + str(meta.get('last_sync_time')))
         else:
-            st.error(src.get('label'))
-            st.code('SUPABASE_DB_URL = "postgresql://...pooler.supabase.com:6543/postgres?sslmode=require"', language='toml')
+            st.error('数据服务未配置')
         st.divider()
         refresh_label = st.selectbox('自动刷新', ['关闭', '10 秒', '30 秒', '60 秒'], index=2, key='refresh_interval')
         keyword = st.text_input('关键词筛选（空格分隔多个）', '', key='keyword_filter')
@@ -146,10 +144,9 @@ def main():
         sel_guilds = st.multiselect('帮会筛选', guilds, default=[], key='guild_filter')
         sel_scenes = st.multiselect('场景筛选', scenes, default=[], key='scene_filter')
         st.divider()
-        st.caption('数据源配置：Streamlit Cloud Secrets 配置 SUPABASE_DB_URL；本地可用 LOCAL_SQLITE_PATH 指向 live_data.db 测试。')
 
     if not src.get('ok'):
-        st.error('请先在 Secrets 配置 SUPABASE_DB_URL（Supabase 数据库连接串），或设置 LOCAL_SQLITE_PATH 本地演示。')
+        st.error('数据服务未配置，请联系管理员。')
         return
 
     interval = {'关闭': 0, '10 秒': 10, '30 秒': 30, '60 秒': 60}[refresh_label]
