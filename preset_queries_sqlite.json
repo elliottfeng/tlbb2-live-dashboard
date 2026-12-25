@@ -27,6 +27,6 @@
   {
     "id": "online_locations",
     "name": "⑥ 在线位置一览",
-    "sql": "SELECT\n    l.name,\n    p.guild,\n    (\n        SELECT CONCAT(r.board, ':', r.rank_no)\n        FROM ranks r\n        WHERE r.guid = l.guid\n          AND r.board LIKE '%功力榜%'\n        LIMIT 1\n    ) AS rank_info,\n    l.profession_name,\n    l.scene_name,\n    l.scene_class,\n    l.scene_inst,\n    l.pos_x,\n    l.pos_y,\n    l.pos_z,\n    datetime(l.query_time, 'unixepoch', '+8 hours')\nFROM player_locations l\nLEFT JOIN players p ON p.guid = l.guid\nWHERE l.scene_name NOT IN ('帮会属地', '洛阳', '大理')\nORDER BY p.guild, l.combat_value DESC, l.name"
+    "sql": "SELECT\n    l.name,\n    p.guild,\n    (\n        SELECT CONCAT(r.board, ':', r.rank_no)\n        FROM ranks r\n        WHERE r.guid = l.guid\n          AND r.board LIKE '%功力榜%'\n        LIMIT 1\n    ) AS rank_info,\n    l.profession_name,\n    l.scene_name,\n    l.scene_class,\n    l.scene_inst,\n    l.pos_x,\n    l.pos_y,\n    l.pos_z,\n    datetime(l.query_time, 'unixepoch', '+8 hours')\nFROM player_locations l\nLEFT JOIN players p ON p.guid = l.guid\nWHERE l.scene_name NOT IN (\n    '帮会属地', '洛阳', '大理',\n    '燕子坞', '珍珑棋局', '大辽金帐', '西夏冰窖',\n    '星宿海', '辽国天牢', '醉轩楼', '镇邪殿',\n    '灵胄秘境', '灵胄宝殿'\n)\nORDER BY l.query_time DESC, p.guild, l.combat_value DESC, l.name"
   }
 ]
