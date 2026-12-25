@@ -172,12 +172,13 @@ def render_maps_html(df, show_labels=True, flip_y=False, canvas_size=720):
   #tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;}
   .tab{padding:5px 10px;border:1px solid #cbd5e1;border-radius:4px;background:#f8fafc;cursor:pointer;font-size:13px;}
   .tab.active{background:#2563eb;color:#fff;border-color:#2563eb;}
-  #head{font-weight:bold;color:#334155;margin-bottom:6px;font-size:14px;}
-  #wrap{position:relative;display:inline-block;}
-  canvas{border-radius:4px;cursor:crosshair;max-width:100%;}
+  #head{font-weight:bold;color:#334155;margin-bottom:2px;font-size:13px;line-height:1.3;}
+  #tabs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:4px;}
+  #wrap{position:relative;display:block;}
+  canvas{border-radius:4px;cursor:crosshair;width:100%;max-width:640px;height:auto;display:block;}
   #tip{position:fixed;display:none;background:rgba(15,23,42,0.92);color:#fff;padding:6px 9px;border-radius:4px;
        font-size:12px;line-height:1.5;pointer-events:none;z-index:9999;white-space:nowrap;}
-  #foot{color:#64748b;font-size:12px;margin-top:6px;}
+  #foot{color:#64748b;font-size:11px;margin-top:2px;}
 </style>
 </head>
 <body>
@@ -217,7 +218,7 @@ function drawTabs(){
 async function drawScene(){
   const S = DATA.scenes[cur]; currentScene = S;
   const size = DATA.size; canvas.width=size; canvas.height=size;
-  const margin = 28, area = size - margin*2;
+  const margin = 18, area = size - margin*2;
   ctx.clearRect(0,0,size,size);
   ctx.fillStyle='#f8fafc'; ctx.fillRect(0,0,size,size);
   document.getElementById('head').textContent = S.scene_name+'（场景ID '+S.scene_id+'） · 角色 '+S.points.length+' 人'+(S.has_image?' · 地图贴图 '+S.texture:' · 无贴图，使用坐标网格');

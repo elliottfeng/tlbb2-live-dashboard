@@ -102,27 +102,28 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
             col_cfg[c] = st.column_config.NumberColumn(labels.get(c, c), format='%.1f')
         else:
             col_cfg[c] = st.column_config.TextColumn(labels.get(c, c))
-    left, right = st.columns([1.25, 1.0], gap='medium')
+    t1, t2, t3, t4 = st.columns([1.1, 0.9, 0.9, 2.6])
+    with t1:
+        show_all_unselected = st.checkbox('未勾选时显示全部', value=True, key='show_all_unselected')
+    with t2:
+        show_labels = st.checkbox('显示名字', value=show_labels, key='map_show_labels')
+    with t3:
+        flip_y = st.checkbox('Y轴翻转', value=flip_y, key='map_flip_y')
+    with t4:
+        st.caption(f"在线位置 {len(df)} / 共 {res.get('row_count', 0)} 行 · 勾选角色后右侧地图显示红点")
+    left, right = st.columns([1.15, 1.0], gap='medium')
     with left:
-        st.caption(f"在线位置 {len(df)} / 共 {res.get('row_count', 0)} 行 · 勾选角色后右侧地图显示红点（可多选）")
         edited = st.data_editor(
             display_df,
             width='stretch',
             hide_index=True,
-            height=640,
+            height=660,
             disabled=[c for c in display_df.columns if c != '选择'],
             column_config=col_cfg,
             key='loc_editor',
         )
         sel_mask = edited['选择'].fillna(False).astype(bool).to_numpy()
     with right:
-        c1, c2, c3 = st.columns(3)
-        with c1:
-            show_all_unselected = st.checkbox('未勾选时显示全部', value=True, key='show_all_unselected')
-        with c2:
-            show_labels = st.checkbox('显示名字', value=show_labels, key='map_show_labels')
-        with c3:
-            flip_y = st.checkbox('Y轴翻转', value=flip_y, key='map_flip_y')
         if int(sel_mask.sum()) > 0:
             chosen = df[sel_mask].copy()
         elif show_all_unselected:
@@ -132,9 +133,8 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
         if chosen.empty:
             st.info('请在左侧表格勾选一个或多个角色，或勾选“未勾选时显示全部”')
         else:
-            st.caption(f'地图显示 {len(chosen)} 名角色 · 悬停红点查看详情')
-            html = map_render.render_maps_html(chosen, show_labels=show_labels, flip_y=flip_y)
-            st_html(html, height=720, scrolling=True)
+            html = map_render.render_maps_html(chosen, show_labels=show_labels, flip_y=flip_y, canvas_size=640)
+            st_html(html, height=740, scrolling=False)
 
 def main():
     src = db.get_source_info()
