@@ -85,7 +85,7 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
     edit_df = df.copy()
     edit_df.insert(0, '选择', False)
     time_col = 'query_time' if 'query_time' in edit_df.columns else next((c for c in edit_df.columns if str(c).startswith('datetime(')), None)
-    preferred = ['选择', 'name', 'guild', 'rank_info', 'profession_name', 'scene_name', 'pos_x', 'pos_z']
+    preferred = ['选择', 'name', 'guild', 'rank_info', 'profession_name', 'scene_name']
     display_cols = [c for c in preferred if c in edit_df.columns]
     if time_col:
         display_cols.append(time_col)
