@@ -48,16 +48,6 @@ def get_filter_options(src):
 
 
 def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip_y):
-    # 数据统计
-    c = db.get_counts()
-    m1, m2, m3, m4, m5 = st.columns(5)
-    m1.metric('排行榜记录', c.get('ranks', 0))
-    m2.metric('玩家角色', c.get('players', 0))
-    m3.metric('完整面板', c.get('roleview', 0))
-    m4.metric('结拜', c.get('brotherhoods', 0))
-    m5.metric('在线位置', c.get('locations', 0))
-    st.divider()
-
     page = st.radio('页面', ['实时看板', '在线位置地图'], horizontal=True, key='page_select', label_visibility='collapsed')
 
     if page == '实时看板':
@@ -74,7 +64,7 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
         if res.get('truncated'):
             cap += '（已截断）'
         st.caption(q['name'] + ' · ' + cap + ' · 点击表头可排序')
-        st.dataframe(df, width='stretch', hide_index=True, height=460)
+        st.dataframe(df, width='stretch', hide_index=True, height=600)
         st.download_button('导出当前结果 CSV', data=df.to_csv(index=False).encode('utf-8-sig'),
                            file_name=q.get('id', 'query') + '.csv', mime='text/csv', key='dl_' + q.get('id', str(idx)))
         return
@@ -88,43 +78,63 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
     if not res.get('ok'):
         st.error('在线位置查询失败：' + res.get('error', ''))
         return
-    df = apply_filters(res['df'], keyword, sel_guilds, sel_scenes)
-    st.caption(f"在线位置显示 {len(df)} / 共 {res.get('row_count', 0)} 行 · 勾选角色后下方显示地图（可多选），也可显示全部")
+    df = apply_filters(res['df'], keyword, sel_guilds, sel_scenes).reset_index(drop=True)
     if df.empty:
         st.info('当前筛选条件下没有在线位置数据')
         return
-    edit_df = df.copy().reset_index(drop=True)
+    edit_df = df.copy()
     edit_df.insert(0, '选择', False)
-    disabled_cols = [c for c in edit_df.columns if c != '选择']
-    edited = st.data_editor(
-        edit_df,
-        width='stretch',
-        hide_index=True,
-        height=340,
-        disabled=disabled_cols,
-        column_config={'选择': st.column_config.CheckboxColumn('选择', help='勾选后在地图中显示红点')},
-        key='loc_editor',
-    )
-    sel_mask = edited['选择'].fillna(False).astype(bool)
-    selected = edited[sel_mask].copy()
-    c1, c2, c3, c4 = st.columns([1, 1, 1, 2])
-    with c1:
-        show_all_unselected = st.checkbox('未勾选时显示全部', value=True, key='show_all_unselected')
-    with c2:
-        show_labels = st.checkbox('显示名字', value=show_labels, key='map_show_labels')
-    with c3:
-        flip_y = st.checkbox('Y轴翻转', value=flip_y, key='map_flip_y')
-    chosen = selected if len(selected) > 0 else (df if show_all_unselected else pd.DataFrame())
-    if len(chosen) == 0:
-        st.info('请在上方表格勾选一个或多个角色，或勾选“未勾选时显示全部”')
-        return
-    # 移除勾选列，避免地图渲染函数将其当作业务字段（不影响）
-    if '选择' in chosen.columns:
-        chosen = chosen.drop(columns=['选择'])
-    st.caption(f'地图显示 {len(chosen)} 名角色 · 悬停红点查看详情')
-    html = map_render.render_maps_html(chosen, show_labels=show_labels, flip_y=flip_y)
-    st_html(html, height=780, scrolling=True)
-
+    time_col = 'query_time' if 'query_time' in edit_df.columns else next((c for c in edit_df.columns if str(c).startswith('datetime(')), None)
+    preferred = ['选择', 'name', 'guild', 'rank_info', 'profession_name', 'scene_name', 'pos_x', 'pos_z']
+    display_cols = [c for c in preferred if c in edit_df.columns]
+    if time_col:
+        display_cols.append(time_col)
+    display_df = edit_df[display_cols].copy()
+    if time_col and time_col != 'query_time':
+        display_df = display_df.rename(columns={time_col: 'query_time'})
+    labels = {'选择': '选择', 'name': '名字', 'guild': '帮会', 'rank_info': '功力榜', 'profession_name': '职业',
+              'scene_name': '场景', 'pos_x': 'X', 'pos_z': 'Z', 'query_time': '时间'}
+    col_cfg = {}
+    for c in display_df.columns:
+        if c == '选择':
+            col_cfg[c] = st.column_config.CheckboxColumn('选择', help='勾选后在地图中显示红点')
+        elif c in ('pos_x', 'pos_z'):
+            col_cfg[c] = st.column_config.NumberColumn(labels.get(c, c), format='%.1f')
+        else:
+            col_cfg[c] = st.column_config.TextColumn(labels.get(c, c))
+    left, right = st.columns([1.25, 1.0], gap='medium')
+    with left:
+        st.caption(f"在线位置 {len(df)} / 共 {res.get('row_count', 0)} 行 · 勾选角色后右侧地图显示红点（可多选）")
+        edited = st.data_editor(
+            display_df,
+            width='stretch',
+            hide_index=True,
+            height=640,
+            disabled=[c for c in display_df.columns if c != '选择'],
+            column_config=col_cfg,
+            key='loc_editor',
+        )
+        sel_mask = edited['选择'].fillna(False).astype(bool).to_numpy()
+    with right:
+        c1, c2, c3 = st.columns(3)
+        with c1:
+            show_all_unselected = st.checkbox('未勾选时显示全部', value=True, key='show_all_unselected')
+        with c2:
+            show_labels = st.checkbox('显示名字', value=show_labels, key='map_show_labels')
+        with c3:
+            flip_y = st.checkbox('Y轴翻转', value=flip_y, key='map_flip_y')
+        if int(sel_mask.sum()) > 0:
+            chosen = df[sel_mask].copy()
+        elif show_all_unselected:
+            chosen = df.copy()
+        else:
+            chosen = pd.DataFrame()
+        if chosen.empty:
+            st.info('请在左侧表格勾选一个或多个角色，或勾选“未勾选时显示全部”')
+        else:
+            st.caption(f'地图显示 {len(chosen)} 名角色 · 悬停红点查看详情')
+            html = map_render.render_maps_html(chosen, show_labels=show_labels, flip_y=flip_y)
+            st_html(html, height=720, scrolling=True)
 
 def main():
     src = db.get_source_info()
