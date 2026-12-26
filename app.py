@@ -108,7 +108,7 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
     with t2:
         show_labels = st.checkbox('显示名字', value=show_labels, key='map_show_labels')
     with t3:
-        flip_y = st.checkbox('Y轴翻转', value=flip_y, key='map_flip_y')
+        flip_y = st.checkbox('Y轴翻转（默认开启）', value=flip_y, key='map_flip_y')
     with t4:
         st.caption(f"在线位置 {len(df)} / 共 {res.get('row_count', 0)} 行 · 勾选角色后右侧地图显示红点")
     left, right = st.columns([1.15, 1.0], gap='medium')
@@ -161,7 +161,7 @@ def main():
 
     interval = {'关闭': 0, '10 秒': 10, '30 秒': 30, '60 秒': 60}[refresh_label]
     queries = QUERIES_SQLITE if src.get('mode') == 'sqlite' else QUERIES_PG
-    args = (src, queries, keyword, sel_guilds, sel_scenes, True, False)
+    args = (src, queries, keyword, sel_guilds, sel_scenes, True, True)
     if interval > 0:
         try:
             frag = st.fragment(run_every=f'{interval}s')(render_body)

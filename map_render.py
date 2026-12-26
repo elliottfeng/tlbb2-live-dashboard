@@ -81,7 +81,7 @@ def _get(row, name):
     return None
 
 
-def build_scene_groups(df, flip_y=False):
+def build_scene_groups(df, flip_y=True):
     info_map = load_scene_info()
     groups = {}
     for _, row in df.iterrows():
@@ -157,7 +157,7 @@ def build_scene_groups(df, flip_y=False):
     return scenes
 
 
-def render_maps_html(df, show_labels=True, flip_y=False, canvas_size=720):
+def render_maps_html(df, show_labels=True, flip_y=True, canvas_size=720):
     scenes = build_scene_groups(df, flip_y=flip_y)
     if not scenes:
         return '<div style="font-family:sans-serif;color:#64748b;padding:12px;">选中角色缺少坐标或场景数据，无法显示地图。</div>'
