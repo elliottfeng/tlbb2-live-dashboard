@@ -177,6 +177,32 @@ def build_scene_groups(df, flip_y=True):
         width = float(sinfo.get('width') or 400.0)
         length = float(sinfo.get('length') or 400.0)
         texture = sinfo.get('texture')
+        try:
+            wsx = float(sinfo.get('walk_start_x') if sinfo.get('walk_start_x') is not None else 0.0)
+            wex = float(sinfo.get('walk_end_x') if sinfo.get('walk_end_x') is not None else width)
+            wsy = float(sinfo.get('walk_start_y') if sinfo.get('walk_start_y') is not None else 0.0)
+            wey = float(sinfo.get('walk_end_y') if sinfo.get('walk_end_y') is not None else length)
+        except Exception:
+            wsx, wex, wsy, wey = 0.0, width, 0.0, length
+        if wex <= wsx:
+            wsx, wex = 0.0, width
+        if wey <= wsy:
+            wsy, wey = 0.0, length
+        try:
+            offer_x = max(0.0, float(sinfo.get('offer_x') or 0.0))
+            offer_y = max(0.0, float(sinfo.get('offer_y') or 0.0))
+            tex_w = float(sinfo.get('texture_width') or 0.0)
+            tex_h = float(sinfo.get('texture_height') or 0.0)
+        except Exception:
+            offer_x = offer_y = tex_w = tex_h = 0.0
+        if tex_w <= 0:
+            tex_w = (wex - wsx) + 2.0 * offer_x if offer_x > 0 else (wex - wsx)
+        if tex_h <= 0:
+            tex_h = (wey - wsy) + 2.0 * offer_y if offer_y > 0 else (wey - wsy)
+        margin_x = min(0.49, max(0.0, offer_x / tex_w)) if tex_w > 0 else 0.0
+        margin_y = min(0.49, max(0.0, offer_y / tex_h)) if tex_h > 0 else 0.0
+        inner_w = max(0.01, 1.0 - 2.0 * margin_x)
+        inner_h = max(0.01, 1.0 - 2.0 * margin_y)
         # 同坐标做微偏移
         coord_counts = {}
         for p in g['points']:
@@ -186,10 +212,12 @@ def build_scene_groups(df, flip_y=True):
         for ck, items in coord_counts.items():
             n = len(items)
             for j, p in enumerate(items):
-                fx = max(0.0, min(1.0, p['pos_x'] / width))
-                fz = max(0.0, min(1.0, p['pos_z'] / length))
-                clamped = (p['pos_x'] < 0 or p['pos_x'] > width or p['pos_z'] < 0 or p['pos_z'] > length)
-                y_frac = (1.0 - fz) if flip_y else fz
+                raw_fx = (p['pos_x'] - wsx) / (wex - wsx)
+                raw_fz = (p['pos_z'] - wsy) / (wey - wsy)
+                clamped = raw_fx < 0 or raw_fx > 1 or raw_fz < 0 or raw_fz > 1
+                fx = margin_x + max(0.0, min(1.0, raw_fx)) * inner_w
+                fz_c = max(0.0, min(1.0, raw_fz))
+                y_frac = ((1.0 - margin_y) - fz_c * inner_h) if flip_y else (margin_y + fz_c * inner_h)
                 ox = oy = 0.0
                 if n > 1:
                     ang = 2 * math.pi * j / n
