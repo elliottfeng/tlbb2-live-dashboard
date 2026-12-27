@@ -38,7 +38,7 @@ def get_filter_options(src):
     guilds = []
     scenes = []
     if src.get('mode') in ('supabase', 'sqlite'):
-        r = db.run_query('SELECT DISTINCT guild FROM players WHERE guild IS NOT NULL AND guild <> \'\' ORDER BY guild', limit=500)
+        r = db.run_query("SELECT DISTINCT guild FROM players WHERE guild IS NOT NULL AND guild <> '' AND guild <> '天下無雙' ORDER BY guild", limit=500)
         if r.get('ok') and len(r['df']):
             guilds = [str(x) for x in r['df'].iloc[:, 0].tolist()]
         r2 = db.run_query("SELECT DISTINCT scene_name FROM player_locations WHERE scene_name IS NOT NULL AND scene_name <> '' ORDER BY scene_name", limit=500)
@@ -55,7 +55,21 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
         idx = st.selectbox('选择内置查询', list(range(len(queries))), index=0,
                            format_func=lambda i: names[i], key='preset_query')
         q = queries[idx]
-        res = db.run_query(q['sql'], limit=20000)
+        sql = q['sql']
+        params = None
+        selected_guild = None
+        if q.get('guild_param'):
+            guild_options = get_filter_options(src)[0]
+            if not guild_options:
+                st.warning('players 表中没有可选帮会（已排除天下無雙）')
+                return
+            default_index = guild_options.index('名扬天下') if '名扬天下' in guild_options else 0
+            selected_guild = st.selectbox('选择帮会', guild_options, index=default_index,
+                                          key='query_guild_' + q.get('id', str(idx)))
+            placeholder = '?' if src.get('mode') == 'sqlite' else '%s'
+            sql = sql.replace('{guild}', placeholder)
+            params = (selected_guild,)
+        res = db.run_query(sql, limit=20000, params=params)
         if not res.get('ok'):
             st.error('查询失败：' + res.get('error', ''))
             return
@@ -63,10 +77,12 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
         cap = f"显示 {len(df)} / 共 {res.get('row_count', 0)} 行 · 查询耗时 {res.get('elapsed_ms', 0):.1f} ms"
         if res.get('truncated'):
             cap += '（已截断）'
-        st.caption(q['name'] + ' · ' + cap + ' · 点击表头可排序')
+        title = q['name'] + (f' · 帮会：{selected_guild}' if selected_guild else '')
+        st.caption(title + ' · ' + cap + ' · 点击表头可排序')
         st.dataframe(df, width='stretch', hide_index=True, height=600)
+        file_suffix = ('_' + selected_guild) if selected_guild else ''
         st.download_button('导出当前结果 CSV', data=df.to_csv(index=False).encode('utf-8-sig'),
-                           file_name=q.get('id', 'query') + '.csv', mime='text/csv', key='dl_' + q.get('id', str(idx)))
+                           file_name=q.get('id', 'query') + file_suffix + '.csv', mime='text/csv', key='dl_' + q.get('id', str(idx)))
         return
 
     # 在线位置地图

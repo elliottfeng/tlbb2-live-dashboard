@@ -88,7 +88,7 @@ def validate_readonly_sql(sql):
     return True, ''
 
 
-def run_query(sql, limit=20000):
+def run_query(sql, limit=20000, params=None):
     ok, msg = validate_readonly_sql(sql)
     if not ok:
         return {'ok': False, 'error': msg, 'columns': [], 'df': pd.DataFrame(), 'elapsed_ms': 0, 'truncated': False}
@@ -104,7 +104,10 @@ def run_query(sql, limit=20000):
                 except Exception:
                     pass
                 with conn.cursor() as cur:
-                    cur.execute(sql)
+                    if params is None:
+                        cur.execute(sql)
+                    else:
+                        cur.execute(sql, params)
                     cols = [d.name for d in (cur.description or [])]
                     rows = cur.fetchmany(limit + 1)
                 truncated = len(rows) > limit
@@ -115,7 +118,10 @@ def run_query(sql, limit=20000):
             con = sqlite3.connect(f'file:{src["sqlite_path"]}?mode=ro', uri=True, timeout=5)
             try:
                 con.execute('PRAGMA busy_timeout=5000')
-                cur = con.execute(sql)
+                if params is None:
+                    cur = con.execute(sql)
+                else:
+                    cur = con.execute(sql, params)
                 cols = [d[0] for d in (cur.description or [])]
                 fetched = cur.fetchmany(limit + 1)
                 truncated = len(fetched) > limit

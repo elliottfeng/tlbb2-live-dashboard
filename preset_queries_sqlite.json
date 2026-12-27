@@ -1,23 +1,26 @@
 [
   {
     "id": "guild_members",
-    "name": "① 天下無雙帮会成员",
-    "sql": "SELECT name, profession_name, combat_value\nFROM players\nWHERE guild = '天下無雙'"
+    "name": "① 帮会成员",
+    "sql": "SELECT name, profession_name, combat_value\nFROM players\nWHERE guild = {guild}",
+    "guild_param": true
   },
   {
     "id": "guild_brotherhood_members",
-    "name": "② 天下無雙结拜成员",
-    "sql": "SELECT\n    bm.name,\n    bm.brotherhood_name,\n    bm.profession_name,\n    bm.combat_value,\n    p.guild\nFROM brotherhood_members bm\nJOIN players p ON bm.guid = p.guid\nWHERE p.guild = '天下無雙'\nORDER by brotherhood_name"
+    "name": "② 帮会结拜成员",
+    "sql": "SELECT\n    bm.name,\n    bm.brotherhood_name,\n    bm.profession_name,\n    bm.combat_value,\n    p.guild,\n    COUNT(*) OVER (PARTITION BY bm.brotherhood_name) AS brotherhood_count\nFROM brotherhood_members bm\nJOIN players p ON bm.guid = p.guid\nWHERE p.guild = {guild}\nORDER BY bm.brotherhood_name",
+    "guild_param": true
   },
   {
     "id": "max_element_attack_defence",
-    "name": "③ 名扬天下最高元素攻防",
-    "sql": "SELECT\n    p.name,\n    p.combat_value,\n\n    MAX(p.ice_attack, p.fire_attack, p.xuan_attack, p.yin_attack, p.poison_attack) AS max_attack,\n    CASE MAX(p.ice_attack, p.fire_attack, p.xuan_attack, p.yin_attack, p.poison_attack)\n        WHEN p.ice_attack    THEN 'ice_attack'\n        WHEN p.fire_attack   THEN 'fire_attack'\n        WHEN p.xuan_attack   THEN 'xuan_attack'\n        WHEN p.yin_attack    THEN 'yin_attack'\n        WHEN p.poison_attack THEN 'poison_attack'\n    END AS max_attack_field,\n\n    MAX(p.ice_defence, p.fire_defence, p.xuan_defence, p.yin_defence, p.poison_defence) AS max_defence,\n    CASE MAX(p.ice_defence, p.fire_defence, p.xuan_defence, p.yin_defence, p.poison_defence)\n        WHEN p.ice_defence    THEN 'ice_defence'\n        WHEN p.fire_defence   THEN 'fire_defence'\n        WHEN p.xuan_defence   THEN 'xuan_defence'\n        WHEN p.yin_defence    THEN 'yin_defence'\n        WHEN p.poison_defence THEN 'poison_defence'\n    END AS max_defence_field\n\nFROM players p\nWHERE p.guild = '名扬天下'"
+    "name": "③ 帮会最高元素攻防",
+    "sql": "SELECT\n    p.name,\n    p.combat_value,\n\n    MAX(p.ice_attack, p.fire_attack, p.xuan_attack, p.yin_attack, p.poison_attack) AS max_attack,\n    CASE MAX(p.ice_attack, p.fire_attack, p.xuan_attack, p.yin_attack, p.poison_attack)\n        WHEN p.ice_attack    THEN '冰攻击'\n        WHEN p.fire_attack   THEN '火攻击'\n        WHEN p.xuan_attack   THEN '阳攻击'\n        WHEN p.yin_attack    THEN '阴攻击'\n        WHEN p.poison_attack THEN '毒攻击'\n    END AS max_attack_field,\n\n    MAX(p.ice_defence, p.fire_defence, p.xuan_defence, p.yin_defence, p.poison_defence) AS max_defence,\n    CASE MAX(p.ice_defence, p.fire_defence, p.xuan_defence, p.yin_defence, p.poison_defence)\n        WHEN p.ice_defence    THEN '冰抗性'\n        WHEN p.fire_defence   THEN '火抗性'\n        WHEN p.xuan_defence   THEN '阳抗性'\n        WHEN p.yin_defence    THEN '阴抗性'\n        WHEN p.poison_defence THEN '毒抗性'\n    END AS max_defence_field,\n\n    MAX(p.ice_defence_dec, p.fire_defence_dec, p.xuan_defence_dec, p.poison_defence_dec, p.yin_defence_dec) AS max_defence_dec,\n    CASE MAX(p.ice_defence_dec, p.fire_defence_dec, p.xuan_defence_dec, p.poison_defence_dec, p.yin_defence_dec)\n        WHEN p.ice_defence_dec    THEN '冰减抗'\n        WHEN p.fire_defence_dec   THEN '火减抗'\n        WHEN p.xuan_defence_dec   THEN '阳减抗'\n        WHEN p.poison_defence_dec THEN '毒减抗'\n        WHEN p.yin_defence_dec    THEN '阴减抗'\n    END AS max_defence_dec_field\n\nFROM players p\nWHERE p.guild = {guild}",
+    "guild_param": true
   },
   {
     "id": "guild_scene_distribution",
-    "name": "④ 帮会场景分布（名扬天下/涅槃）",
-    "sql": "SELECT\n    guild,\n    scene_name,\n    COUNT(scene_name) AS player_count\nFROM players\nWHERE guild IN ('名扬天下', '涅槃')\nGROUP BY guild, scene_name"
+    "name": "④ 敌对帮会场景分布（名扬天下/涅槃/烟雨江南/天下）",
+    "sql": "SELECT\n    p.guild,\n    p.scene_name,\n    COUNT(p.scene_name) OVER (PARTITION BY p.guild, p.scene_name) || '人' AS player_count,\n    p.name,\n    CONCAT(r.board, ':', r.rank_no) AS rank_info\nFROM players p\nLEFT JOIN ranks r\n    ON r.guid = p.guid\n   AND r.board LIKE '%功力榜%'\nWHERE p.guild IN ('名扬天下', '涅槃', '烟雨江南', '天下')\nORDER BY p.guild, COUNT(p.scene_name) OVER (PARTITION BY p.guild, p.scene_name) DESC, p.name"
   },
   {
     "id": "guild_scene_members",
