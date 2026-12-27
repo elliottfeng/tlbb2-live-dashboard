@@ -20,12 +20,12 @@
   {
     "id": "guild_scene_distribution",
     "name": "④ 敌对帮会场景分布（名扬天下/涅槃/烟雨江南/天下）",
-    "sql": "SELECT\n    p.guild,\n    p.scene_name,\n    COUNT(p.scene_name) OVER (PARTITION BY p.guild, p.scene_name) || '人' AS player_count,\n    p.name,\n    CONCAT(r.board, ':', r.rank_no) AS rank_info\nFROM players p\nLEFT JOIN ranks r\n    ON r.guid = p.guid\n   AND r.board LIKE '%功力榜%'\nWHERE p.guild IN ('名扬天下', '涅槃', '烟雨江南', '天下')\nORDER BY p.guild, COUNT(p.scene_name) OVER (PARTITION BY p.guild, p.scene_name) DESC, p.name"
+    "sql": "SELECT\n    guild,\n    scene_name,\n    COUNT(scene_name) AS player_count\nFROM players\nWHERE guild IN ('名扬天下', '涅槃', '烟雨江南', '天下')\nGROUP BY guild, scene_name\nORDER BY guild, player_count DESC"
   },
   {
     "id": "guild_scene_members",
     "name": "⑤ 帮会场景成员明细（含功力榜排名）",
-    "sql": "SELECT\n    p.guild,\n    p.scene_name,\n    p.name,\n    COUNT(p.scene_name) OVER (PARTITION BY p.guild, p.scene_name) AS player_count,\n    CONCAT(r.board, ':', r.rank_no) AS rank_info\nFROM players p\nLEFT JOIN ranks r \n    ON r.guid = p.guid \n   AND r.board LIKE '%功力榜%'\nWHERE p.guild IN ('名扬天下', '涅槃')"
+    "sql": "SELECT\n    p.guild,\n    p.scene_name,\n    COUNT(p.scene_name) OVER (PARTITION BY p.guild, p.scene_name) || '人' AS player_count,\n    p.name,\n    CONCAT(r.board, ':', r.rank_no) AS rank_info\nFROM players p\nLEFT JOIN ranks r\n    ON r.guid = p.guid\n   AND r.board LIKE '%功力榜%'\nWHERE p.guild IN ('名扬天下', '涅槃', '烟雨江南', '天下')\nORDER BY p.guild, COUNT(p.scene_name) OVER (PARTITION BY p.guild, p.scene_name) DESC, p.name"
   },
   {
     "id": "online_locations",

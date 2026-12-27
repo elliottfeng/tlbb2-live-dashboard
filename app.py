@@ -15,6 +15,39 @@ HERE = Path(__file__).resolve().parent
 QUERIES_PG = json.load(open(HERE / 'preset_queries_pg.json', encoding='utf-8'))
 QUERIES_SQLITE = json.load(open(HERE / 'preset_queries_sqlite.json', encoding='utf-8'))
 
+COLUMN_WIDTHS = {
+    '选择': 60,
+    'name': 150,
+    '名字': 150,
+    'guild': 120,
+    '帮会': 120,
+    'profession_name': 90,
+    '职业': 90,
+    'scene_name': 110,
+    '场景': 110,
+    'brotherhood_name': 200,
+    'brotherhood_count': 120,
+    'combat_value': 120,
+    'rank_info': 170,
+    '功力榜': 170,
+    'player_count': 90,
+    '线路': 80,
+    'query_time': 170,
+    '时间': 170,
+    'max_attack': 105,
+    'max_attack_field': 105,
+    'max_defence': 105,
+    'max_defence_field': 105,
+    'max_defence_dec': 110,
+    'max_defence_dec_field': 110,
+    'pos_x': 80,
+    'pos_z': 80,
+}
+
+
+def column_config_for(columns):
+    return {str(c): st.column_config.Column(width=COLUMN_WIDTHS.get(str(c), 120)) for c in columns}
+
 
 def apply_filters(df, keyword='', guilds=None, scenes=None):
     if df is None or df.empty:
@@ -79,7 +112,8 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
             cap += '（已截断）'
         title = q['name'] + (f' · 帮会：{selected_guild}' if selected_guild else '')
         st.caption(title + ' · ' + cap + ' · 点击表头可排序')
-        st.dataframe(df, width='stretch', hide_index=True, height=600)
+        st.dataframe(df, width='stretch', hide_index=True, height=600,
+                     column_config=column_config_for(df.columns))
         file_suffix = ('_' + selected_guild) if selected_guild else ''
         st.download_button('导出当前结果 CSV', data=df.to_csv(index=False).encode('utf-8-sig'),
                            file_name=q.get('id', 'query') + file_suffix + '.csv', mime='text/csv', key='dl_' + q.get('id', str(idx)))
@@ -116,12 +150,13 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
               'scene_name': '场景', '线路': '线路', 'pos_x': 'X', 'pos_z': 'Z', 'query_time': '时间'}
     col_cfg = {}
     for c in display_df.columns:
+        width = COLUMN_WIDTHS.get(str(c), 120)
         if c == '选择':
-            col_cfg[c] = st.column_config.CheckboxColumn('选择', help='勾选后在地图中显示红点')
+            col_cfg[c] = st.column_config.CheckboxColumn('选择', help='勾选后在地图中显示红点', width=width)
         elif c in ('pos_x', 'pos_z'):
-            col_cfg[c] = st.column_config.NumberColumn(labels.get(c, c), format='%.1f')
+            col_cfg[c] = st.column_config.NumberColumn(labels.get(c, c), format='%.1f', width=width)
         else:
-            col_cfg[c] = st.column_config.TextColumn(labels.get(c, c))
+            col_cfg[c] = st.column_config.TextColumn(labels.get(c, c), width=width)
     t1, t2, t3, t4 = st.columns([1.1, 0.9, 0.9, 2.6])
     with t1:
         show_all_unselected = st.checkbox('未勾选时显示全部', value=True, key='show_all_unselected')
