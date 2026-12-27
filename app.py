@@ -90,10 +90,14 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
     if time_col:
         display_cols.append(time_col)
     display_df = edit_df[display_cols].copy()
+    if 'scene_inst' in edit_df.columns and 'scene_name' in display_df.columns:
+        line_values = edit_df['scene_inst'].map(map_render.line_label)
+        line_pos = list(display_df.columns).index('scene_name') + 1
+        display_df.insert(line_pos, '线路', line_values)
     if time_col and time_col != 'query_time':
         display_df = display_df.rename(columns={time_col: 'query_time'})
     labels = {'选择': '选择', 'name': '名字', 'guild': '帮会', 'rank_info': '功力榜', 'profession_name': '职业',
-              'scene_name': '场景', 'pos_x': 'X', 'pos_z': 'Z', 'query_time': '时间'}
+              'scene_name': '场景', '线路': '线路', 'pos_x': 'X', 'pos_z': 'Z', 'query_time': '时间'}
     col_cfg = {}
     for c in display_df.columns:
         if c == '选择':

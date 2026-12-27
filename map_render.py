@@ -14,6 +14,46 @@ MAPS = RES / 'maps'
 
 _scene_cache = {}
 
+_CN_DIGITS = '零一二三四五六七八九'
+
+
+def _chinese_number(value):
+    try:
+        n = int(value)
+    except Exception:
+        return str(value)
+    if n < 0:
+        return '-' + _chinese_number(-n)
+    if n < 10:
+        return _CN_DIGITS[n]
+    if n < 20:
+        return '十' + ('' if n == 10 else _CN_DIGITS[n % 10])
+    if n < 100:
+        tens, ones = divmod(n, 10)
+        return _CN_DIGITS[tens] + '十' + ('' if ones == 0 else _CN_DIGITS[ones])
+    if n < 1000:
+        hundreds, rem = divmod(n, 100)
+        prefix = _CN_DIGITS[hundreds] + '百'
+        if rem == 0:
+            return prefix
+        if rem < 10:
+            return prefix + '零' + _CN_DIGITS[rem]
+        return prefix + _chinese_number(rem)
+    return str(n)
+
+
+def line_label(scene_inst=0):
+    if scene_inst is None or (isinstance(scene_inst, float) and math.isnan(scene_inst)) or scene_inst == '':
+        inst = 0
+    else:
+        try:
+            inst = int(scene_inst)
+        except Exception:
+            return '线路未知'
+    if inst < 0:
+        return f'{inst}线'
+    return f'{_chinese_number(inst + 1)}线'
+
 
 def load_scene_info():
     if 'info' not in _scene_cache:
@@ -93,6 +133,12 @@ def build_scene_groups(df, flip_y=True):
         scene_name = _get(row, 'scene_name') or ''
         scene_class = _get(row, 'scene_class')
         scene_inst = _get(row, 'scene_inst')
+        if scene_inst in (None, '') or (isinstance(scene_inst, float) and math.isnan(scene_inst)):
+            scene_inst = 0
+        try:
+            scene_inst = int(scene_inst)
+        except Exception:
+            pass
         if scene_class is None or (isinstance(scene_class, float) and math.isnan(scene_class)):
             scene_class = scene_id_by_name(str(scene_name))
         try:
@@ -107,17 +153,25 @@ def build_scene_groups(df, flip_y=True):
         key = (str(scene_class), str(scene_name), str(scene_inst))
         if key not in groups:
             groups[key] = {'scene_id': scene_class, 'scene_name': scene_name,
-                           'scene_inst': scene_inst, 'points': []}
+                           'scene_inst': scene_inst, 'line_label': line_label(scene_inst), 'points': []}
         groups[key]['points'].append({
             'name': str(_get(row, 'name') or ''),
             'guild': str(_get(row, 'guild') or ''),
             'profession_name': str(_get(row, 'profession_name') or ''),
             'rank_info': str(_get(row, 'rank_info') or ''),
             'level': _get(row, 'level'),
+            'line_label': groups[key]['line_label'],
             'pos_x': px, 'pos_z': pz,
         })
     scenes = []
-    for key, g in sorted(groups.items(), key=lambda kv: (str(kv[1].get('scene_name') or ''), str(kv[1].get('scene_id')))):
+    def _scene_sort_key(kv):
+        g = kv[1]
+        try:
+            inst = int(g.get('scene_inst') or 0)
+        except Exception:
+            inst = 0
+        return (str(g.get('scene_name') or ''), str(g.get('scene_id')), inst)
+    for key, g in sorted(groups.items(), key=_scene_sort_key):
         scene_id = g['scene_id']; scene_name = g['scene_name']
         sinfo = info_map.get(str(scene_id)) or {}
         width = float(sinfo.get('width') or 400.0)
@@ -144,11 +198,13 @@ def build_scene_groups(df, flip_y=True):
                 points.append({
                     'name': p['name'], 'guild': p['guild'], 'profession_name': p['profession_name'],
                     'rank_info': p['rank_info'], 'level': p['level'],
+                    'line_label': p.get('line_label') or g.get('line_label') or line_label(g.get('scene_inst')),
                     'x_frac': fx, 'y_frac': y_frac, 'ox': ox, 'oy': oy,
                     'pos_x': p['pos_x'], 'pos_z': p['pos_z'], 'clamped': clamped,
                 })
         scenes.append({
             'scene_id': scene_id, 'scene_name': scene_name,
+            'scene_inst': g.get('scene_inst'), 'line_label': g.get('line_label') or line_label(g.get('scene_inst')),
             'texture': texture, 'has_image': bool(_map_data_uri(texture)),
             'image': _map_data_uri(texture),
             'width': width, 'length': length,
@@ -210,7 +266,7 @@ function drawTabs(){
   DATA.scenes.forEach((s,i)=>{
     const d=document.createElement('div');
     d.className='tab'+(i===cur?' active':'');
-    d.textContent=s.scene_name+' ['+s.scene_id+'] ('+s.points.length+')';
+    d.textContent=s.scene_name+' · '+s.line_label+' ['+s.scene_id+'] ('+s.points.length+')';
     d.onclick=()=>{ cur=i; drawTabs(); drawScene(); };
     tabs.appendChild(d);
   });
@@ -221,7 +277,7 @@ async function drawScene(){
   const margin = 18, area = size - margin*2;
   ctx.clearRect(0,0,size,size);
   ctx.fillStyle='#f8fafc'; ctx.fillRect(0,0,size,size);
-  document.getElementById('head').textContent = S.scene_name+'（场景ID '+S.scene_id+'） · 角色 '+S.points.length+' 人'+(S.has_image?' · 地图贴图 '+S.texture:' · 无贴图，使用坐标网格');
+  document.getElementById('head').textContent = S.scene_name+' · '+S.line_label+'（场景ID '+S.scene_id+'） · 角色 '+S.points.length+' 人'+(S.has_image?' · 地图贴图 '+S.texture:' · 无贴图，使用坐标网格');
   let img = await loadImage(S);
   if(img){
     ctx.drawImage(img, margin, margin, area, area);
@@ -275,6 +331,7 @@ canvas.addEventListener('mousemove',(e)=>{
     if(p.guild) lines.push('帮会：'+p.guild);
     if(p.profession_name) lines.push('职业：'+p.profession_name);
     if(p.rank_info) lines.push('功力榜：'+p.rank_info);
+    if(p.line_label) lines.push('线路：'+p.line_label);
     lines.push('坐标：X='+Number(p.pos_x).toFixed(1)+' Z='+Number(p.pos_z).toFixed(1));
     if(p.clamped) lines.push('（坐标超出地图范围，已贴边显示）');
     tip.innerHTML=lines.map(x=>x.replace(/</g,'&lt;')).join('<br>');

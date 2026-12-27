@@ -38,4 +38,4 @@ cd C:\Users\yf387\tlbb_work\desktop
    ```toml
    SUPABASE_DB_URL = "postgresql://...pooler.supabase.com:6543/postgres?sslmode=require"
    ```
-4. 部署后即可查看 6 条内置查询看板与在线位置地图；网页端不提供自定义 SQL 编辑。
+4. 部署后即可查看 6 条内置查询看板与在线位置地图；在线位置表格在“场景”后显示“线路”列（0 显示一线），地图标签/标题/悬浮详情同样显示线路；网页端不提供自定义 SQL 编辑。
