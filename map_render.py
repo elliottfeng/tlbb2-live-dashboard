@@ -665,6 +665,24 @@ async function draw(){
     ctx.fillRect(x+4,y+4,tw+5,16);
     ctx.fillStyle='#1e293b';
     ctx.fillText(name, x+6, y+6);
+    let tagTop=y+4;
+    const levels=[];
+    (c.resources||[]).forEach((r)=>{
+      const m=String(r.resource_name||'').match(/(\d+)级/);
+      if(m && !levels.includes(m[1]+'级')) levels.push(m[1]+'级');
+    });
+    if(levels.length){
+      const lvText=levels.join('/');
+      ctx.font='bold 12px "Microsoft YaHei",sans-serif';
+      const lw=ctx.measureText(lvText).width;
+      ctx.fillStyle='rgba(255,255,255,0.88)';
+      ctx.fillRect(x+cw-lw-13,y+4,lw+8,18);
+      ctx.strokeStyle='rgba(148,163,184,0.8)'; ctx.lineWidth=1;
+      ctx.strokeRect(x+cw-lw-13+0.5,y+4.5,lw+7,17);
+      ctx.fillStyle='#b45309';
+      ctx.fillText(lvText, x+cw-lw-9, y+6);
+      tagTop=y+26;
+    }
     let tag='';
     if(st.in_war) tag='受攻击';
     else if(st.declare_count || st.offer_guild) tag='宣战'+((st.declare_count)?' '+st.declare_count:'');
@@ -672,8 +690,8 @@ async function draw(){
       ctx.font='bold 12px "Microsoft YaHei",sans-serif';
       const w=ctx.measureText(tag).width;
       ctx.fillStyle=st.in_war?'rgba(220,38,38,0.9)':'rgba(234,88,12,0.9)';
-      ctx.fillRect(x+cw-w-9,y+4,w+7,18);
-      ctx.fillStyle='#fff'; ctx.fillText(tag, x+cw-w-5, y+6);
+      ctx.fillRect(x+cw-w-9,tagTop,w+7,18);
+      ctx.fillStyle='#fff'; ctx.fillText(tag, x+cw-w-5, tagTop+2);
     }
     if(st.owner_guild){
       ctx.font='bold 11px "Microsoft YaHei",sans-serif';
