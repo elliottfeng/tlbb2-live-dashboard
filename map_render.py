@@ -379,3 +379,334 @@ drawScene();
 </body>
 </html>'''
     return html.replace('__PAYLOAD__', payload)
+
+
+
+@lru_cache(maxsize=1)
+def load_longcheng_layout():
+    try:
+        return json.load(open(RES / 'longcheng_layout.json', encoding='utf-8'))
+    except Exception:
+        return {}
+
+
+@lru_cache(maxsize=1)
+def _longcheng_data_uri():
+    p = MAPS / 'Map_LongCheng_Full.png'
+    if not p.exists():
+        return None
+    raw = p.read_bytes()
+    try:
+        from PIL import Image
+        img = Image.open(io.BytesIO(raw)).convert('RGB')
+        w, h = img.size
+        if max(w, h) > 1500:
+            sc = 1500.0 / max(w, h)
+            img = img.resize((max(1, int(w * sc)), max(1, int(h * sc))), Image.LANCZOS)
+        buf = io.BytesIO()
+        img.save(buf, format='JPEG', quality=82)
+        return 'data:image/jpeg;base64,' + base64.b64encode(buf.getvalue()).decode('ascii')
+    except Exception:
+        return 'data:image/png;base64,' + base64.b64encode(raw).decode('ascii')
+
+
+def _ts_text(v):
+    try:
+        n = int(v or 0)
+        if n <= 0:
+            return ''
+        import datetime
+        return datetime.datetime.fromtimestamp(n).strftime('%m-%d %H:%M:%S')
+    except Exception:
+        return ''
+
+
+def _cell_local_frac(cell, pos_x, pos_z, flip_y=True):
+    width = float(cell.get('width') or 400.0)
+    length = float(cell.get('length') or 400.0)
+    wsx = float(cell.get('walk_start_x') if cell.get('walk_start_x') is not None else 0.0)
+    wex = float(cell.get('walk_end_x') if cell.get('walk_end_x') is not None else width)
+    wsy = float(cell.get('walk_start_y') if cell.get('walk_start_y') is not None else 0.0)
+    wey = float(cell.get('walk_end_y') if cell.get('walk_end_y') is not None else length)
+    if wex <= wsx:
+        wsx, wex = 0.0, width
+    if wey <= wsy:
+        wsy, wey = 0.0, length
+    offer_x = max(0.0, float(cell.get('offer_x') or 0.0))
+    offer_y = max(0.0, float(cell.get('offer_y') or 0.0))
+    tex_w = float(cell.get('texture_width') or 0.0)
+    tex_h = float(cell.get('texture_height') or 0.0)
+    if tex_w <= 0:
+        tex_w = (wex - wsx) + 2.0 * offer_x
+    if tex_h <= 0:
+        tex_h = (wey - wsy) + 2.0 * offer_y
+    mx = min(0.49, max(0.0, offer_x / tex_w)) if tex_w > 0 else 0.0
+    my = min(0.49, max(0.0, offer_y / tex_h)) if tex_h > 0 else 0.0
+    inner_w = max(0.01, 1.0 - 2.0 * mx)
+    inner_h = max(0.01, 1.0 - 2.0 * my)
+    fx = (float(pos_x) - wsx) / (wex - wsx)
+    fz = (float(pos_z) - wsy) / (wey - wsy)
+    clamped = fx < 0 or fx > 1 or fz < 0 or fz > 1
+    fx = max(0.0, min(1.0, fx))
+    fz = max(0.0, min(1.0, fz))
+    lx = mx + fx * inner_w
+    ly = ((1.0 - my) - fz * inner_h) if flip_y else (my + fz * inner_h)
+    return lx, ly, clamped
+
+
+def _truthy(v):
+    if isinstance(v, bool):
+        return v
+    if isinstance(v, (int, float)):
+        return v != 0
+    return str(v or '').strip().lower() in ('1', 'true', 'yes')
+
+
+def build_longcheng_payload(df, cities_df=None, flip_y=True):
+    layout = load_longcheng_layout()
+    cells = layout.get('cells') or {}
+    if not cells:
+        return None
+    cols = int(layout.get('cols') or 11)
+    rows = int(layout.get('rows') or 11)
+    status_by_scene = {}
+    if cities_df is not None and not cities_df.empty:
+        for _, r in cities_df.iterrows():
+            try:
+                sid = int(r.get('city_id'))
+            except Exception:
+                continue
+            declares = []
+            raw_decl = r.get('declare_guilds')
+            if isinstance(raw_decl, str) and raw_decl.strip():
+                try:
+                    declared = json.loads(raw_decl)
+                    declares = [x.get('name') or x.get('short_name') or '' for x in declared if isinstance(x, dict)]
+                except Exception:
+                    pass
+            declares = [x for x in declares if x]
+            owner = str(r.get('owner_guild') or '')
+            owner_server = str(r.get('owner_server') or '')
+            offer = str(r.get('offer_guild') or '')
+            offer_server = str(r.get('offer_server') or '')
+            in_war = _truthy(r.get('in_war'))
+            in_protect = _truthy(r.get('in_protect'))
+            declare_count = int(r.get('declare_count') or 0)
+            if not owner and not in_war and not in_protect and not declare_count and not offer:
+                continue
+            state = '受攻击' if in_war else ('免战中' if in_protect else ('已宣战' if (declare_count or offer) else '已占领'))
+            status_by_scene[sid] = {
+                'state': state, 'in_war': in_war, 'in_protect': in_protect,
+                'owner_guild': owner, 'owner_server': owner_server,
+                'offer_guild': offer, 'offer_server': offer_server,
+                'declare_count': declare_count, 'declare_names': declares,
+                'last_attack_time': _ts_text(r.get('last_attack_time')),
+                'protect_end_time': _ts_text(r.get('protect_end_time')),
+                'collected_at': _ts_text(r.get('collected_at')),
+            }
+    cell_payload = []
+    for sid_s, c in cells.items():
+        try:
+            sid = int(sid_s)
+        except Exception:
+            continue
+        st = status_by_scene.get(sid) or {}
+        cell_payload.append({
+            'scene_id': sid, 'col': int(c.get('col') or 0), 'row': int(c.get('row') or 0),
+            'name': c.get('name') or '', 'city_type': int(c.get('city_type') or 0),
+            'area_type': int(c.get('area_type') or 0), 'map_level': int(c.get('map_level') or 0),
+            'status': st,
+        })
+    points = []
+    if df is not None and not df.empty:
+        raw_points = []
+        for _, row in df.iterrows():
+            try:
+                sid = int(row.get('scene_class'))
+            except Exception:
+                continue
+            cell = cells.get(str(sid))
+            if not cell:
+                continue
+            try:
+                px = float(row.get('pos_x'))
+                pz = float(row.get('pos_z'))
+            except Exception:
+                continue
+            lx, ly, clamped = _cell_local_frac(cell, px, pz, flip_y=flip_y)
+            gx = (int(cell.get('col') or 0) + lx) / cols
+            gy = (int(cell.get('row') or 0) + ly) / rows
+            key = (round(gx, 4), round(gy, 4))
+            raw_points.append((key, {
+                'name': str(_get(row, 'name') or ''), 'guild': str(_get(row, 'guild') or ''),
+                'profession_name': str(_get(row, 'profession_name') or ''),
+                'rank_info': str(_get(row, 'rank_info') or ''),
+                'level': _get(row, 'level'),
+                'line_label': line_label(_get(row, 'scene_inst')),
+                'scene_name': str(_get(row, 'scene_name') or ''),
+                'scene_id': sid, 'pos_x': px, 'pos_z': pz,
+                'gx': gx, 'gy': gy, 'clamped': clamped,
+            }))
+        groups = {}
+        for key, p in raw_points:
+            groups.setdefault(key, []).append(p)
+        for key, items in groups.items():
+            n = len(items)
+            for j, p in enumerate(items):
+                ox = oy = 0.0
+                if n > 1:
+                    ang = 2 * math.pi * j / n
+                    ox = math.cos(ang) * 4.0
+                    oy = math.sin(ang) * 4.0
+                p['ox'] = ox; p['oy'] = oy
+                points.append(p)
+    img_uri = _longcheng_data_uri()
+    return {
+        'cols': cols, 'rows': rows, 'cells': cell_payload, 'points': points,
+        'image': img_uri, 'has_image': bool(img_uri),
+    }
+
+
+def render_longcheng_html(df, cities_df=None, show_labels=True, flip_y=True, canvas_size=1400):
+    payload = build_longcheng_payload(df, cities_df=cities_df, flip_y=flip_y)
+    if not payload:
+        return '<div style="font-family:sans-serif;color:#64748b;padding:12px;">缺少龙城地图布局资源，请先运行 build_longcheng_map.py。</div>'
+    payload['showLabels'] = bool(show_labels)
+    payload['size'] = canvas_size
+    data_json = json.dumps(payload, ensure_ascii=False).replace('</', '<\\/')
+    html = r"""<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body{margin:0;font-family:"Microsoft YaHei",Arial,sans-serif;background:#fff;}
+  #head{font-weight:bold;color:#334155;margin-bottom:4px;font-size:13px;}
+  #wrap{position:relative;display:inline-block;max-width:100%;}
+  canvas{border-radius:4px;cursor:crosshair;width:100%;max-width:100%;height:auto;display:block;background:#eef2f7;}
+  #tip{position:fixed;display:none;background:rgba(15,23,42,0.94);color:#fff;padding:6px 9px;border-radius:4px;
+       font-size:12px;line-height:1.55;pointer-events:none;z-index:9999;white-space:nowrap;}
+  #foot{color:#64748b;font-size:11px;margin-top:4px;}
+</style>
+</head>
+<body>
+<div id="head"></div>
+<div id="wrap"><canvas id="map"></canvas><div id="tip"></div></div>
+<div id="foot">红点为龙城争霸在线角色；橙色=有帮会宣战，红色=交战中/受攻击，绿色=已有占领帮会；悬停查看城池与角色详情。</div>
+<script>
+const DATA = __PAYLOAD__;
+const canvas=document.getElementById('map'), ctx=canvas.getContext('2d'), tip=document.getElementById('tip');
+let img=null, hits=[];
+function loadImage(){
+  return new Promise((resolve)=>{
+    if(!DATA.image){resolve(null);return;}
+    const im=new Image(); im.onload=()=>{img=im;resolve(im);}; im.onerror=()=>resolve(null); im.src=DATA.image;
+  });
+}
+function cellAt(mx,my){
+  const cw=DATA.size/DATA.cols, ch=DATA.size/DATA.rows;
+  const col=Math.floor(mx/cw), row=Math.floor(my/ch);
+  return DATA.cells.find(c=>c.col===col && c.row===row) || null;
+}
+async function draw(){
+  const size=DATA.size; canvas.width=size; canvas.height=size;
+  document.getElementById('head').textContent='龙城争霸沙盘 · 在线角色 '+DATA.points.length+' 人 · 城池 '+DATA.cells.filter(c=>c.city_type>0).length+' 座';
+  ctx.clearRect(0,0,size,size);
+  if(!img){ await loadImage(); }
+  if(img){ ctx.drawImage(img,0,0,size,size); }
+  else { ctx.fillStyle='#eef2f7'; ctx.fillRect(0,0,size,size); }
+  const cw=size/DATA.cols, ch=size/DATA.rows;
+  ctx.strokeStyle='rgba(148,163,184,0.55)'; ctx.lineWidth=1;
+  for(let c=0;c<=DATA.cols;c++){ ctx.beginPath(); ctx.moveTo(c*cw,0); ctx.lineTo(c*cw,size); ctx.stroke(); }
+  for(let r=0;r<=DATA.rows;r++){ ctx.beginPath(); ctx.moveTo(0,r*ch); ctx.lineTo(size,r*ch); ctx.stroke(); }
+  DATA.cells.forEach((c)=>{
+    const x=c.col*cw, y=c.row*ch, st=c.status||{};
+    if(st.in_war){
+      ctx.fillStyle='rgba(239,68,68,0.22)'; ctx.fillRect(x,y,cw,ch);
+      ctx.strokeStyle='#ef4444'; ctx.lineWidth=4; ctx.strokeRect(x+2,y+2,cw-4,ch-4);
+    }else if(st.in_protect){
+      ctx.fillStyle='rgba(245,158,11,0.14)'; ctx.fillRect(x,y,cw,ch);
+      ctx.strokeStyle='#f59e0b'; ctx.lineWidth=2; ctx.strokeRect(x+2,y+2,cw-4,ch-4);
+    }else if(st.owner_guild){
+      ctx.strokeStyle='#16a34a'; ctx.lineWidth=2; ctx.strokeRect(x+2,y+2,cw-4,ch-4);
+    }else if(st.declare_count || st.offer_guild){
+      ctx.strokeStyle='#f97316'; ctx.lineWidth=2; ctx.strokeRect(x+2,y+2,cw-4,ch-4);
+    }
+    ctx.font='11px "Microsoft YaHei",sans-serif';
+    ctx.textAlign='left'; ctx.textBaseline='top';
+    ctx.fillStyle='rgba(255,255,255,0.82)';
+    const name=c.name||''; const tw=ctx.measureText(name).width;
+    ctx.fillRect(x+4,y+4,tw+5,16);
+    ctx.fillStyle='#1e293b';
+    ctx.fillText(name, x+6, y+6);
+    let tag='';
+    if(st.in_war) tag='受攻击';
+    else if(st.declare_count || st.offer_guild) tag='宣战'+((st.declare_count)?' '+st.declare_count:'');
+    if(tag){
+      ctx.font='bold 12px "Microsoft YaHei",sans-serif';
+      const w=ctx.measureText(tag).width;
+      ctx.fillStyle=st.in_war?'rgba(220,38,38,0.9)':'rgba(234,88,12,0.9)';
+      ctx.fillRect(x+cw-w-9,y+4,w+7,18);
+      ctx.fillStyle='#fff'; ctx.fillText(tag, x+cw-w-5, y+6);
+    }
+    if(st.owner_guild){
+      ctx.font='bold 11px "Microsoft YaHei",sans-serif';
+      const owner=st.owner_guild.length>10?st.owner_guild.slice(0,10)+'…':st.owner_guild;
+      const ow=ctx.measureText(owner).width;
+      ctx.fillStyle='rgba(255,255,255,0.86)'; ctx.fillRect(x+4,y+ch-22,ow+6,17);
+      ctx.fillStyle='#166534'; ctx.fillText(owner, x+6, y+ch-20);
+    }
+  });
+  hits=[];
+  DATA.points.forEach((p)=>{
+    const sx=p.gx*size+p.ox, sy=p.gy*size+p.oy;
+    ctx.beginPath(); ctx.arc(sx,sy,6.0,0,Math.PI*2);
+    ctx.fillStyle='#ef4444'; ctx.fill(); ctx.lineWidth=1.8; ctx.strokeStyle='#fff'; ctx.stroke();
+    if(DATA.showLabels && DATA.points.length<=150 && p.name){
+      ctx.font='11px "Microsoft YaHei",sans-serif'; ctx.textAlign='left'; ctx.textBaseline='alphabetic';
+      const tw=ctx.measureText(p.name).width;
+      let tx=sx+8, ty=sy-5;
+      if(tx+tw+4>size){ tx=sx-tw-8; }
+      if(ty<12){ ty=sy+15; }
+      ctx.fillStyle='rgba(255,255,255,0.84)'; ctx.fillRect(tx-2,ty-11,tw+4,14);
+      ctx.fillStyle='#111827'; ctx.fillText(p.name,tx,ty);
+    }
+    hits.push({sx,sy,p});
+  });
+}
+canvas.addEventListener('mousemove',(e)=>{
+  const rect=canvas.getBoundingClientRect();
+  const sx=canvas.width/rect.width, sy=canvas.height/rect.height;
+  const mx=(e.clientX-rect.left)*sx, my=(e.clientY-rect.top)*sy;
+  let best=null,bd=15;
+  for(const h of hits){ const d=Math.hypot(h.sx-mx,h.sy-my); if(d<bd){bd=d;best=h;} }
+  if(best){
+    const p=best.p; let lines=[p.name];
+    if(p.guild) lines.push('帮会：'+p.guild);
+    if(p.profession_name) lines.push('职业：'+p.profession_name);
+    if(p.scene_name) lines.push('地块：'+p.scene_name);
+    lines.push('坐标：X='+Number(p.pos_x).toFixed(1)+' Z='+Number(p.pos_z).toFixed(1));
+    tip.innerHTML=lines.map(x=>String(x).replace(/</g,'&lt;')).join('<br>');
+  }else{
+    const cell=cellAt(mx,my);
+    if(!cell){ tip.style.display='none'; canvas.style.cursor='crosshair'; return; }
+    const st=cell.status||{};
+    let lines=[cell.name || ('场景 '+cell.scene_id)];
+    if(cell.city_type>0) lines.push('城池等级：'+({1:'关隘',2:'初级城',3:'高级城',4:'龙城'}[cell.city_type]||cell.city_type));
+    if(st.owner_guild) lines.push('占领方：'+st.owner_guild+(st.owner_server?' · '+st.owner_server:''));
+    if(st.offer_guild) lines.push('进攻方：'+st.offer_guild+(st.offer_server?' · '+st.offer_server:''));
+    if(st.declare_count) lines.push('宣战帮会数：'+st.declare_count+(st.declare_names&&st.declare_names.length?'（'+st.declare_names.join('、')+'）':''));
+    if(st.state) lines.push('状态：'+st.state);
+    if(st.last_attack_time) lines.push('最近受攻击：'+st.last_attack_time);
+    if(st.protect_end_time) lines.push('保护结束：'+st.protect_end_time);
+    if(st.collected_at) lines.push('采集时间：'+st.collected_at);
+    tip.innerHTML=lines.map(x=>String(x).replace(/</g,'&lt;')).join('<br>');
+  }
+  tip.style.display='block'; tip.style.left=(e.clientX+14)+'px'; tip.style.top=(e.clientY+12)+'px';
+  canvas.style.cursor=best?'pointer':'help';
+});
+canvas.addEventListener('mouseleave',()=>{ tip.style.display='none'; });
+draw();
+</script>
+</body>
+</html>"""
+    return html.replace('__PAYLOAD__', data_json)

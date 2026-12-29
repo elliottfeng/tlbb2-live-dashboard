@@ -31,5 +31,20 @@
     "id": "online_locations",
     "name": "⑥ 在线位置一览",
     "sql": "SELECT\n    l.name,\n    COALESCE(p.guild, sm.guild) AS guild,\n    (\n        SELECT CONCAT(r.board, ':', r.rank_no)\n        FROM ranks r\n        WHERE r.guid = l.guid\n          AND r.board LIKE '%功力榜%'\n        LIMIT 1\n    ) AS rank_info,\n    COALESCE(l.profession_name, sm.profession_name) AS profession_name,\n    l.scene_name,\n    l.scene_class,\n    l.scene_inst,\n    l.pos_x,\n    l.pos_y,\n    l.pos_z,\n    datetime(l.query_time, 'unixepoch', '+8 hours')\nFROM player_locations l\nLEFT JOIN players p ON p.guid = l.guid\nLEFT JOIN sword_team_members sm ON sm.guid = l.guid\nWHERE l.scene_name NOT IN (\n    '帮会属地', '洛阳', '大理',\n    '燕子坞', '珍珑棋局', '大辽金帐', '西夏冰窖',\n    '星宿海', '辽国天牢', '醉轩楼', '镇邪殿',\n    '灵胄秘境', '灵胄宝殿',\n    '追击宵小', '聚贤庄', '勇闯山寨', '宗师殿', '参合庄', '决战少室山'\n)\n  AND l.query_time >= CAST(strftime('%s', 'now') AS INTEGER) - 600\n  AND COALESCE(p.guild, sm.guild, '') <> '天下無雙'\nORDER BY l.query_time DESC, COALESCE(p.guild, sm.guild), l.combat_value DESC, l.name"
+  },
+  {
+    "id": "longcheng_locations",
+    "name": "⑦ 龙城争霸在线位置",
+    "sql": "SELECT\n    l.name,\n    COALESCE(p.guild, sm.guild) AS guild,\n    (\n        SELECT CONCAT(r.board, ':', r.rank_no)\n        FROM ranks r\n        WHERE r.guid = l.guid\n          AND r.board LIKE '%功力榜%'\n        LIMIT 1\n    ) AS rank_info,\n    COALESCE(l.profession_name, sm.profession_name) AS profession_name,\n    l.scene_name,\n    l.scene_class,\n    l.scene_inst,\n    l.pos_x,\n    l.pos_y,\n    l.pos_z,\n    datetime(l.query_time, 'unixepoch', '+8 hours') AS query_time\nFROM player_locations l\nLEFT JOIN players p ON p.guid = l.guid\nLEFT JOIN sword_team_members sm ON sm.guid = l.guid\nWHERE l.scene_class BETWEEN 4701 AND 4821\n  AND l.query_time >= CAST(strftime('%s', 'now') AS INTEGER) - 600\n  AND COALESCE(p.guild, sm.guild, '') <> '天下無雙'\nORDER BY l.query_time DESC, l.scene_class, l.name"
+  },
+  {
+    "id": "longcheng_cities",
+    "name": "⑧ 龙城争霸城池状态",
+    "sql": "SELECT\n    city_id,\n    name,\n    owner_guild,\n    owner_server,\n    offer_guild,\n    offer_server,\n    declare_count,\n    in_war,\n    in_protect,\n    last_attack_time,\n    protect_end_time,\n    declare_guilds,\n    collected_at\nFROM longcheng_cities\nORDER BY city_id"
+  },
+  {
+    "id": "longcheng_schedule",
+    "name": "⑨ 龙城争霸周历",
+    "sql": "SELECT name, slots\nFROM longcheng_schedule\nORDER BY sort"
   }
 ]

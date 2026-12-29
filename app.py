@@ -81,7 +81,7 @@ def get_filter_options(src):
 
 
 def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip_y):
-    page = st.radio('页面', ['实时看板', '在线位置地图'], horizontal=True, key='page_select', label_visibility='collapsed')
+    page = st.radio('页面', ['实时看板', '在线位置地图', '龙城争霸地图'], horizontal=True, key='page_select', label_visibility='collapsed')
 
     if page == '实时看板':
         names = [q['name'] for q in queries]
@@ -119,6 +119,9 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
                            file_name=q.get('id', 'query') + file_suffix + '.csv', mime='text/csv', key='dl_' + q.get('id', str(idx)))
         return
 
+    if page == '龙城争霸地图':
+        render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip_y)
+        return
     # 在线位置地图
     loc_q = next((q for q in queries if q.get('id') == 'online_locations'), None)
     if loc_q is None:
@@ -190,6 +193,62 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
         else:
             html = map_render.render_maps_html(chosen, show_labels=show_labels, flip_y=flip_y, canvas_size=640)
             st_html(html, height=740, scrolling=False)
+
+def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip_y):
+    by_id = {q.get('id'): q for q in queries}
+    sched_q = by_id.get('longcheng_schedule')
+    sched_rows = []
+    if sched_q:
+        r = db.run_query(sched_q['sql'], limit=500)
+        if r.get('ok') and not r['df'].empty:
+            for _, row in r['df'].iterrows():
+                try:
+                    slots = json.loads(row.get('slots') or '[]')
+                except Exception:
+                    slots = []
+                stxt = '、'.join(f"{x.get('weekday_name', '')} {x.get('start', '')}-{x.get('end', '')}" for x in slots)
+                sched_rows.append(f"{row.get('name', '')}：{stxt}")
+    if not sched_rows:
+        try:
+            raw = json.load(open(HERE / 'resources' / 'longcheng_schedule.json', encoding='utf-8'))
+            for item in raw:
+                stxt = '、'.join(f"{x.get('weekday_name', '')} {x.get('start', '')}-{x.get('end', '')}" for x in item.get('slots') or [])
+                sched_rows.append(f"{item.get('name', '')}：{stxt}")
+        except Exception:
+            pass
+    if sched_rows:
+        st.info('龙城争霸周历  ' + ' ｜ '.join(sched_rows))
+    cities_df = pd.DataFrame()
+    cq = by_id.get('longcheng_cities')
+    if cq:
+        cr = db.run_query(cq['sql'], limit=500)
+        if cr.get('ok'):
+            cities_df = cr['df']
+        else:
+            st.warning('城池状态表尚未同步（请先运行采集助手的“龙城争霸”模块并同步）：' + str(cr.get('error', '')))
+    lq = by_id.get('longcheng_locations')
+    if not lq:
+        st.warning('未找到龙城争霸在线位置查询')
+        return
+    lr = db.run_query(lq['sql'], limit=20000)
+    if not lr.get('ok'):
+        st.error('龙城争霸在线位置查询失败：' + str(lr.get('error', '')))
+        return
+    df = apply_filters(lr['df'], keyword, sel_guilds, sel_scenes)
+    st.caption(f'龙城争霸在线位置 {len(df)} 行 · 城池状态 {len(cities_df)} 行 · 红点为玩家，城池格显示占领/宣战/受攻击状态')
+    html = map_render.render_longcheng_html(df, cities_df=cities_df, show_labels=show_labels,
+                                            flip_y=flip_y, canvas_size=1400)
+    st_html(html, height=960, scrolling=False)
+    if not df.empty:
+        show_cols = [c for c in ['name', 'guild', 'profession_name', 'scene_name', 'scene_inst', 'pos_x', 'pos_z', 'query_time'] if c in df.columns]
+        st.subheader('龙城争霸在线角色')
+        st.dataframe(df[show_cols], width='stretch', hide_index=True, height=360,
+                     column_config=column_config_for(show_cols))
+    if not cities_df.empty:
+        st.subheader('城池状态（最新采集）')
+        st.dataframe(cities_df, width='stretch', hide_index=True, height=420,
+                     column_config=column_config_for(cities_df.columns))
+
 
 def main():
     src = db.get_source_info()
