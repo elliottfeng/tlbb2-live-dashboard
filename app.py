@@ -257,18 +257,18 @@ def render_longcheng_calendar_html(sched_items):
 
     html_out = """<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 body{margin:0;background:#f7f1e7;font-family:"Microsoft YaHei",Arial,sans-serif;}
-.calendar-wrap{background:#f3eadc;border:1px solid #d9c6a8;border-radius:16px;padding:10px;overflow:hidden;box-shadow:0 2px 6px rgba(90,60,30,0.10);}
+.calendar-wrap{background:#f3eadc;border:1px solid #d9c6a8;border-radius:16px;padding:8px;overflow:hidden;box-shadow:0 2px 6px rgba(90,60,30,0.10);}
 .cal-section{margin-bottom:8px;}
 .cal-section:last-child{margin-bottom:0;}
-.cal-title{background:linear-gradient(180deg,#9a7a55,#755738);color:#fff;text-align:center;font-weight:bold;font-size:16px;padding:5px;border-radius:10px;letter-spacing:2px;}
+.cal-title{background:linear-gradient(180deg,#9a7a55,#755738);color:#fff;text-align:center;font-weight:bold;font-size:16px;line-height:22px;padding:5px;border-radius:10px;letter-spacing:2px;}
 .cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:4px;}
-.cal-head{background:linear-gradient(180deg,#f5b35a,#d4892d);color:#5b2f08;text-align:center;font-weight:bold;font-size:13px;padding:5px 0;border-radius:8px;}
+.cal-head{background:linear-gradient(180deg,#f5b35a,#d4892d);color:#5b2f08;text-align:center;font-weight:bold;font-size:13px;line-height:18px;padding:5px 0;border-radius:8px;}
 .cal-head.today{background:linear-gradient(180deg,#e36b4d,#b83f2b);color:#fff;}
 .cal-col{background:#e4d7c2;border:1px solid #c7b291;border-radius:10px;padding:4px;min-height:76px;display:flex;flex-direction:column;gap:4px;box-sizing:border-box;}
 .cal-col.today{background:#efe0cf;box-shadow:inset 0 0 0 2px #c65a40;}
 .cal-card{background:linear-gradient(180deg,#9e9587,#81786c);color:#fff;border-radius:8px;padding:4px 2px;text-align:center;font-size:11px;line-height:1.35;box-shadow:0 1px 0 rgba(0,0,0,0.18);}
-.cal-name{font-weight:bold;font-size:12px;margin-bottom:2px;}
-.cal-time{font-size:10px;opacity:.96;}
+.cal-name{font-weight:bold;font-size:12px;line-height:16px;margin-bottom:2px;}
+.cal-time{font-size:10px;line-height:14px;opacity:.96;}
 </style></head><body><div class="calendar-wrap">""" + section('战斗周历', battle_cards) + section('资源周历', resource_cards) + "</div></body></html>"
     return html_out
 
@@ -295,40 +295,53 @@ def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_la
             sched_items = json.load(open(HERE / 'resources' / 'longcheng_schedule.json', encoding='utf-8'))
         except Exception:
             sched_items = []
-    if sched_items:
-        st.subheader('龙城争霸周历')
-        st_html(render_longcheng_calendar_html(sched_items), height=470, scrolling=False)
     cities_df = pd.DataFrame()
+    cities_err = ''
     cq = by_id.get('longcheng_cities')
     if cq:
         cr = db.run_query(cq['sql'], limit=500)
         if cr.get('ok'):
             cities_df = cr['df']
         else:
-            st.warning('城池状态表尚未同步（请先运行采集助手的“龙城争霸”模块并同步）：' + str(cr.get('error', '')))
+            cities_err = str(cr.get('error', ''))
     lq = by_id.get('longcheng_locations')
-    if not lq:
-        st.warning('未找到龙城争霸在线位置查询')
-        return
-    lr = db.run_query(lq['sql'], limit=20000)
-    if not lr.get('ok'):
-        st.error('龙城争霸在线位置查询失败：' + str(lr.get('error', '')))
-        return
-    df = apply_filters(lr['df'], keyword, sel_guilds, sel_scenes)
-    st.caption(f'龙城争霸在线位置 {len(df)} 行 · 城池状态 {len(cities_df)} 行 · 红点为玩家，城池格显示占领/宣战/受攻击状态')
-    html = map_render.render_longcheng_html(df, cities_df=cities_df, show_labels=show_labels,
-                                            flip_y=flip_y, canvas_size=1400)
-    st_html(html, height=960, scrolling=False)
-    if not df.empty:
-        show_cols = [c for c in ['name', 'guild', 'profession_name', 'scene_name', 'scene_inst', 'pos_x', 'pos_z', 'query_time'] if c in df.columns]
-        st.subheader('龙城争霸在线角色')
-        st.dataframe(df[show_cols], width='stretch', hide_index=True, height=360,
-                     column_config=column_config_for(show_cols))
-    if not cities_df.empty:
-        st.subheader('城池状态（最新采集）')
-        st.dataframe(cities_df, width='stretch', hide_index=True, height=420,
-                     column_config=column_config_for(cities_df.columns))
+    lr = None
+    df = pd.DataFrame()
+    if lq:
+        lr = db.run_query(lq['sql'], limit=20000)
+        if lr.get('ok'):
+            df = apply_filters(lr['df'], keyword, sel_guilds, sel_scenes)
 
+    tab_cal, tab_map, tab_status = st.tabs(['周历', '沙盘', '城池状态'])
+    with tab_cal:
+        if sched_items:
+            st_html(render_longcheng_calendar_html(sched_items), height=392, scrolling=False)
+        else:
+            st.info('暂无龙城争霸周历数据')
+    with tab_map:
+        if not lq:
+            st.warning('未找到龙城争霸在线位置查询')
+        elif lr is None or not lr.get('ok'):
+            st.error('龙城争霸在线位置查询失败：' + (str((lr or {}).get('error', '')) if isinstance(lr, dict) else ''))
+        else:
+            st.caption(f'龙城争霸在线位置 {len(df)} 行 · 城池状态 {len(cities_df)} 行 · 红点为玩家，蓝点为传送点，城池格显示占领/宣战/受攻击状态')
+            html = map_render.render_longcheng_html(df, cities_df=cities_df, show_labels=show_labels,
+                                                    flip_y=flip_y, canvas_size=1400)
+            st_html(html, height=960, scrolling=False)
+            if not df.empty:
+                show_cols = [c for c in ['name', 'guild', 'profession_name', 'scene_name', 'scene_inst', 'pos_x', 'pos_z', 'query_time'] if c in df.columns]
+                st.subheader('龙城争霸在线角色')
+                st.dataframe(df[show_cols], width='stretch', hide_index=True, height=360,
+                             column_config=column_config_for(show_cols))
+    with tab_status:
+        if cities_err:
+            st.warning('城池状态表尚未同步（请先运行采集助手的“龙城争霸”模块并同步）：' + cities_err)
+        elif cities_df.empty:
+            st.info('暂无城池状态数据，请先运行采集助手的“龙城争霸”模块并同步。')
+        else:
+            st.caption(f'城池状态 {len(cities_df)} 行（最新采集）')
+            st.dataframe(cities_df, width='stretch', hide_index=True, height=520,
+                         column_config=column_config_for(cities_df.columns))
 
 def main():
     src = db.get_source_info()
