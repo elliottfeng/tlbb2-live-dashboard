@@ -284,7 +284,7 @@ def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_la
             sched_items = []
     if sched_items:
         st.subheader('龙城争霸周历')
-        st_html(render_longcheng_calendar_html(sched_items), height=520, scrolling=False)
+        st_html(render_longcheng_calendar_html(sched_items), height=360, scrolling=False)
     cities_df = pd.DataFrame()
     cq = by_id.get('longcheng_cities')
     if cq:
