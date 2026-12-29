@@ -244,16 +244,16 @@ def render_longcheng_calendar_html(sched_items):
 
     html_out = """<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 body{margin:0;background:#f7f1e7;font-family:"Microsoft YaHei",Arial,sans-serif;}
-.calendar-wrap{background:#f3eadc;border:1px solid #d9c6a8;border-radius:6px;padding:8px;}
+.calendar-wrap{background:#f3eadc;border:1px solid #d9c6a8;border-radius:16px;padding:10px;overflow:hidden;box-shadow:0 2px 6px rgba(90,60,30,0.10);}
 .cal-section{margin-bottom:8px;}
 .cal-section:last-child{margin-bottom:0;}
-.cal-title{background:linear-gradient(180deg,#9a7a55,#755738);color:#fff;text-align:center;font-weight:bold;font-size:16px;padding:5px;border-radius:3px;letter-spacing:2px;}
+.cal-title{background:linear-gradient(180deg,#9a7a55,#755738);color:#fff;text-align:center;font-weight:bold;font-size:16px;padding:5px;border-radius:10px;letter-spacing:2px;}
 .cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:4px;}
-.cal-head{background:linear-gradient(180deg,#f5b35a,#d4892d);color:#5b2f08;text-align:center;font-weight:bold;font-size:13px;padding:5px 0;border-radius:3px;}
+.cal-head{background:linear-gradient(180deg,#f5b35a,#d4892d);color:#5b2f08;text-align:center;font-weight:bold;font-size:13px;padding:5px 0;border-radius:8px;}
 .cal-head.today{background:linear-gradient(180deg,#e36b4d,#b83f2b);color:#fff;}
-.cal-col{background:#e4d7c2;border:1px solid #c7b291;border-radius:3px;padding:4px;min-height:76px;display:flex;flex-direction:column;gap:4px;box-sizing:border-box;}
+.cal-col{background:#e4d7c2;border:1px solid #c7b291;border-radius:10px;padding:4px;min-height:76px;display:flex;flex-direction:column;gap:4px;box-sizing:border-box;}
 .cal-col.today{background:#efe0cf;box-shadow:inset 0 0 0 2px #c65a40;}
-.cal-card{background:linear-gradient(180deg,#9e9587,#81786c);color:#fff;border-radius:2px;padding:4px 2px;text-align:center;font-size:11px;line-height:1.35;box-shadow:0 1px 0 rgba(0,0,0,0.18);}
+.cal-card{background:linear-gradient(180deg,#9e9587,#81786c);color:#fff;border-radius:8px;padding:4px 2px;text-align:center;font-size:11px;line-height:1.35;box-shadow:0 1px 0 rgba(0,0,0,0.18);}
 .cal-name{font-weight:bold;font-size:12px;margin-bottom:2px;}
 .cal-time{font-size:10px;opacity:.96;}
 </style></head><body><div class="calendar-wrap">""" + section('战斗周历', battle_cards) + section('资源周历', resource_cards) + "</div></body></html>"
