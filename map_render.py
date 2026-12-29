@@ -511,11 +511,24 @@ def build_longcheng_payload(df, cities_df=None, flip_y=True):
         except Exception:
             continue
         st = status_by_scene.get(sid) or {}
+        portals = []
+        for pt in c.get('portals') or []:
+            try:
+                ppx = float(pt.get('pos_x'))
+                ppz = float(pt.get('pos_z'))
+            except Exception:
+                continue
+            lx, ly, _clamped = _cell_local_frac(c, ppx, ppz, flip_y=flip_y)
+            portals.append({
+                'target_scene_id': pt.get('target_scene_id'),
+                'target_name': pt.get('target_name') or str(pt.get('target_scene_id') or ''),
+                'pos_x': ppx, 'pos_z': ppz, 'x_frac': lx, 'y_frac': ly,
+            })
         cell_payload.append({
             'scene_id': sid, 'col': int(c.get('col') or 0), 'row': int(c.get('row') or 0),
             'name': c.get('name') or '', 'city_type': int(c.get('city_type') or 0),
             'area_type': int(c.get('area_type') or 0), 'map_level': int(c.get('map_level') or 0),
-            'status': st, 'resources': c.get('resources') or [],
+            'status': st, 'resources': c.get('resources') or [], 'portals': portals,
         })
     points = []
     if df is not None and not df.empty:
@@ -605,7 +618,7 @@ def render_longcheng_html(df, cities_df=None, show_labels=True, flip_y=True, can
   <span style="color:#64748b;font-size:11px;">滚轮缩放，按住拖动平移</span>
 </div>
 <div id="wrap"><div id="scroll"><canvas id="map"></canvas></div><div id="tip"></div></div>
-<div id="foot">红点为龙城争霸在线角色；橙色=有帮会宣战，红色=交战中/受攻击，绿色=已有占领帮会；悬停地块可查看城池状态、资源点、守卫、刷新时间与掉落。</div>
+<div id="foot">红点=在线角色，蓝点=有效传送点；橙色=有帮会宣战，红色=交战中/受攻击，绿色=已有占领帮会；悬停地块可查看传送目标、城池状态、资源点、守卫、刷新时间与掉落。</div>
 <script>
 const DATA = __PAYLOAD__;
 const canvas=document.getElementById('map'), ctx=canvas.getContext('2d'), tip=document.getElementById('tip');
@@ -700,6 +713,12 @@ async function draw(){
       ctx.fillStyle='rgba(255,255,255,0.86)'; ctx.fillRect(x+4,y+ch-22,ow+6,17);
       ctx.fillStyle='#166534'; ctx.fillText(owner, x+6, y+ch-20);
     }
+    (c.portals||[]).forEach((pt)=>{
+      const px=x+pt.x_frac*cw, py=y+pt.y_frac*ch;
+      ctx.beginPath(); ctx.arc(px,py,6.0,0,Math.PI*2);
+      ctx.fillStyle='#2563eb'; ctx.fill();
+      ctx.lineWidth=2.0; ctx.strokeStyle='#ffffff'; ctx.stroke();
+    });
   });
   hits=[];
   DATA.points.forEach((p)=>{
@@ -774,6 +793,12 @@ canvas.addEventListener('mousemove',(e)=>{
     if(st.last_attack_time) lines.push('最近受攻击：'+st.last_attack_time);
     if(st.protect_end_time) lines.push('保护结束：'+st.protect_end_time);
     if(st.collected_at) lines.push('采集时间：'+st.collected_at);
+    if(cell.portals && cell.portals.length){
+      lines.push('—— 传送点 ——');
+      cell.portals.forEach((pt)=>{
+        lines.push('→ ' + (pt.target_name || pt.target_scene_id) + '（X=' + Number(pt.pos_x).toFixed(1) + ' Z=' + Number(pt.pos_z).toFixed(1) + '）');
+      });
+    }
     if(cell.resources && cell.resources.length){
       lines.push('—— 资源点 ——');
       cell.resources.forEach((r)=>{

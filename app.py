@@ -194,6 +194,72 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
             html = map_render.render_maps_html(chosen, show_labels=show_labels, flip_y=flip_y, canvas_size=640)
             st_html(html, height=740, scrolling=False)
 
+def render_longcheng_calendar_html(sched_items):
+    import datetime, html as html_lib
+    weekday_order = ['周一', '周二', '周三', '周四', '周五', '周六', '周日']
+    today_idx = datetime.date.today().weekday()
+    battle_cards = {d: {} for d in weekday_order}
+    resource_cards = {d: {} for d in weekday_order}
+    for item in sched_items or []:
+        name = item.get('name') or ''
+        if not name:
+            continue
+        panel = item.get('panel_type')
+        gid = item.get('group_id')
+        target = battle_cards if (str(panel) == '1' or (panel is None and str(gid) in ('1', '2', '3'))) else resource_cards
+        slots = {}
+        for sl in item.get('slots') or []:
+            wd = sl.get('weekday_name') or ''
+            if wd not in weekday_order:
+                continue
+            st = sl.get('start') or ''
+            en = sl.get('end') or ''
+            slots.setdefault(wd, []).append((st, en))
+        for wd, times in slots.items():
+            unique = sorted(set(times))
+            rec = target[wd].get(name)
+            if rec is None:
+                rec = {'name': name, 'sort': int(item.get('sort') or 999), 'times': set()}
+                target[wd][name] = rec
+            for st, en in unique:
+                rec['times'].add(f'{st}-{en}')
+
+    def section(title, cards):
+        cols = []
+        for idx, wd in enumerate(weekday_order):
+            cls = 'cal-head' + (' today' if idx == today_idx else '')
+            col_cls = 'cal-col' + (' today' if idx == today_idx else '')
+            col_cards = []
+            for rec in sorted(cards[wd].values(), key=lambda r: (r['sort'], r['name'])):
+                times = sorted(rec['times'])
+                time_html = '<br>'.join(html_lib.escape(t) for t in times)
+                col_cards.append(
+                    '<div class="cal-card"><div class="cal-name">' + html_lib.escape(rec['name']) +
+                    '</div><div class="cal-time">' + time_html + '</div></div>')
+            cols.append('<div class="' + col_cls + '">' + ''.join(col_cards) + '</div>')
+        heads = ''.join('<div class="' + ('cal-head today' if i == today_idx else 'cal-head') +
+                        '">' + wd + '</div>' for i, wd in enumerate(weekday_order))
+        return ('<div class="cal-section"><div class="cal-title">' + title + '</div>' +
+                '<div class="cal-grid">' + heads + ''.join(cols) + '</div></div>')
+
+    html_out = """<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+body{margin:0;background:#f7f1e7;font-family:"Microsoft YaHei",Arial,sans-serif;}
+.calendar-wrap{background:#f3eadc;border:1px solid #d9c6a8;border-radius:6px;padding:8px;}
+.cal-section{margin-bottom:8px;}
+.cal-section:last-child{margin-bottom:0;}
+.cal-title{background:linear-gradient(180deg,#9a7a55,#755738);color:#fff;text-align:center;font-weight:bold;font-size:16px;padding:5px;border-radius:3px;letter-spacing:2px;}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:4px;}
+.cal-head{background:linear-gradient(180deg,#f5b35a,#d4892d);color:#5b2f08;text-align:center;font-weight:bold;font-size:13px;padding:5px 0;border-radius:3px;}
+.cal-head.today{background:linear-gradient(180deg,#e36b4d,#b83f2b);color:#fff;}
+.cal-col{background:#e4d7c2;border:1px solid #c7b291;border-radius:3px;padding:4px;min-height:76px;display:flex;flex-direction:column;gap:4px;box-sizing:border-box;}
+.cal-col.today{background:#efe0cf;box-shadow:inset 0 0 0 2px #c65a40;}
+.cal-card{background:linear-gradient(180deg,#9e9587,#81786c);color:#fff;border-radius:2px;padding:4px 2px;text-align:center;font-size:11px;line-height:1.35;box-shadow:0 1px 0 rgba(0,0,0,0.18);}
+.cal-name{font-weight:bold;font-size:12px;margin-bottom:2px;}
+.cal-time{font-size:10px;opacity:.96;}
+</style></head><body><div class="calendar-wrap">""" + section('战斗周历', battle_cards) + section('资源周历', resource_cards) + "</div></body></html>"
+    return html_out
+
+
 def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip_y):
     by_id = {q.get('id'): q for q in queries}
     sched_q = by_id.get('longcheng_schedule')
@@ -206,36 +272,19 @@ def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_la
                     slots = json.loads(row.get('slots') or '[]')
                 except Exception:
                     slots = []
-                sched_items.append({'name': row.get('name') or '', 'slots': slots})
+                sched_items.append({
+                    'name': row.get('name') or '', 'slots': slots,
+                    'group_id': row.get('group_id'), 'event_type': row.get('event_type'),
+                    'panel_type': row.get('panel_type'), 'sort': row.get('sort'),
+                })
     if not sched_items:
         try:
             sched_items = json.load(open(HERE / 'resources' / 'longcheng_schedule.json', encoding='utf-8'))
         except Exception:
             sched_items = []
-    sched_rows = []
-    weekday_order = ['周一', '周二', '周三', '周四', '周五', '周六', '周日']
-    for item in sched_items or []:
-        grouped = {}
-        for x in item.get('slots') or []:
-            key = (x.get('start') or '', x.get('end') or '')
-            grouped.setdefault(key, []).append(x.get('weekday_name') or '')
-        for (start, end), days in sorted(grouped.items(), key=lambda kv: kv[0]):
-            seen = []
-            for d in weekday_order:
-                if d in days and d not in seen:
-                    seen.append(d)
-            for d in days:
-                if d and d not in seen:
-                    seen.append(d)
-            if seen == weekday_order:
-                day_text = '周一至周日'
-            else:
-                day_text = '、'.join(seen)
-            sched_rows.append({'活动': item.get('name') or '', '星期': day_text,
-                               '时间': f'{start}-{end}'})
-    if sched_rows:
+    if sched_items:
         st.subheader('龙城争霸周历')
-        st.dataframe(pd.DataFrame(sched_rows), width='stretch', hide_index=True, height=330)
+        st_html(render_longcheng_calendar_html(sched_items), height=520, scrolling=False)
     cities_df = pd.DataFrame()
     cq = by_id.get('longcheng_cities')
     if cq:

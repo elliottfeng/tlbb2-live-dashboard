@@ -45,6 +45,6 @@
   {
     "id": "longcheng_schedule",
     "name": "⑨ 龙城争霸周历",
-    "sql": "SELECT name, slots\nFROM longcheng_schedule\nORDER BY sort"
+    "sql": "SELECT name, slots, group_id, event_type, panel_type, sort\nFROM longcheng_schedule\nORDER BY sort"
   }
 ]

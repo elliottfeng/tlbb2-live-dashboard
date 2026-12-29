@@ -82,6 +82,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4702,
+     "target_name": "据点北2区",
+     "pos_x": 366.69,
+     "pos_y": 307.58,
+     "pos_z": 208.76
+    },
+    {
+     "target_scene_id": 4709,
+     "target_name": "据点北9区",
+     "pos_x": 219.66,
+     "pos_y": 308.34,
+     "pos_z": 33.41
+    }
    ]
   },
   "4702": {
@@ -172,6 +188,29 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4703,
+     "target_name": "据点北3区",
+     "pos_x": 374.02,
+     "pos_y": 307.78,
+     "pos_z": 195.62
+    },
+    {
+     "target_scene_id": 4701,
+     "target_name": "安全区",
+     "pos_x": 57.39,
+     "pos_y": 301.86,
+     "pos_z": 189.06
+    },
+    {
+     "target_scene_id": 4710,
+     "target_name": "得胜寨",
+     "pos_x": 195.39,
+     "pos_y": 308.17,
+     "pos_z": 47.61
+    }
    ]
   },
   "4703": {
@@ -237,6 +276,29 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4704,
+     "target_name": "据点北4区",
+     "pos_x": 374.02,
+     "pos_y": 307.78,
+     "pos_z": 195.62
+    },
+    {
+     "target_scene_id": 4702,
+     "target_name": "据点北2区",
+     "pos_x": 57.39,
+     "pos_y": 301.86,
+     "pos_z": 189.06
+    },
+    {
+     "target_scene_id": 4711,
+     "target_name": "据点北11区",
+     "pos_x": 195.39,
+     "pos_y": 308.17,
+     "pos_z": 47.61
     }
    ]
   },
@@ -316,6 +378,29 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4705,
+     "target_name": "安边镇",
+     "pos_x": 374.02,
+     "pos_y": 307.78,
+     "pos_z": 195.62
+    },
+    {
+     "target_scene_id": 4703,
+     "target_name": "据点北3区",
+     "pos_x": 57.39,
+     "pos_y": 301.86,
+     "pos_z": 189.06
+    },
+    {
+     "target_scene_id": 4712,
+     "target_name": "雄武镇",
+     "pos_x": 195.39,
+     "pos_y": 308.17,
+     "pos_z": 47.61
+    }
    ]
   },
   "4705": {
@@ -348,7 +433,30 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4706,
+     "target_name": "据点北6区",
+     "pos_x": 363.26,
+     "pos_y": 299.58,
+     "pos_z": 201.97
+    },
+    {
+     "target_scene_id": 4704,
+     "target_name": "据点北4区",
+     "pos_x": 46.39,
+     "pos_y": 307.23,
+     "pos_z": 242.58
+    },
+    {
+     "target_scene_id": 4713,
+     "target_name": "据点北13区",
+     "pos_x": 202.62,
+     "pos_y": 304.23,
+     "pos_z": 34.68
+    }
+   ]
   },
   "4706": {
    "scene_id": 4706,
@@ -438,6 +546,29 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4707,
+     "target_name": "定羌寨",
+     "pos_x": 374.02,
+     "pos_y": 307.78,
+     "pos_z": 195.62
+    },
+    {
+     "target_scene_id": 4705,
+     "target_name": "安边镇",
+     "pos_x": 57.39,
+     "pos_y": 301.86,
+     "pos_z": 189.06
+    },
+    {
+     "target_scene_id": 4714,
+     "target_name": "据点北14区",
+     "pos_x": 195.39,
+     "pos_y": 308.17,
+     "pos_z": 47.61
+    }
    ]
   },
   "4707": {
@@ -470,7 +601,30 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4708,
+     "target_name": "据点北8区",
+     "pos_x": 363.26,
+     "pos_y": 299.58,
+     "pos_z": 201.97
+    },
+    {
+     "target_scene_id": 4706,
+     "target_name": "据点北6区",
+     "pos_x": 46.39,
+     "pos_y": 307.23,
+     "pos_z": 242.58
+    },
+    {
+     "target_scene_id": 4715,
+     "target_name": "据点北15区",
+     "pos_x": 202.62,
+     "pos_y": 304.23,
+     "pos_z": 34.68
+    }
+   ]
   },
   "4708": {
    "scene_id": 4708,
@@ -547,6 +701,22 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4707,
+     "target_name": "定羌寨",
+     "pos_x": 57.39,
+     "pos_y": 301.86,
+     "pos_z": 189.06
+    },
+    {
+     "target_scene_id": 4716,
+     "target_name": "据点北16区",
+     "pos_x": 195.39,
+     "pos_y": 308.17,
+     "pos_z": 47.61
     }
    ]
   },
@@ -626,6 +796,15 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4750,
+     "target_name": "据点东2区",
+     "pos_x": 359.28,
+     "pos_y": 299.38,
+     "pos_z": 194.41
+    }
    ]
   },
   "4750": {
@@ -691,6 +870,29 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4751,
+     "target_name": "安全区",
+     "pos_x": 359.28,
+     "pos_y": 299.38,
+     "pos_z": 194.41
+    },
+    {
+     "target_scene_id": 4749,
+     "target_name": "据点东1区",
+     "pos_x": 52.43,
+     "pos_y": 301.67,
+     "pos_z": 181.83
+    },
+    {
+     "target_scene_id": 4753,
+     "target_name": "靖海镇",
+     "pos_x": 217.12,
+     "pos_y": 301.47,
+     "pos_z": 35.5
     }
    ]
   },
@@ -770,6 +972,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4750,
+     "target_name": "据点东2区",
+     "pos_x": 58.86,
+     "pos_y": 302.22,
+     "pos_z": 186.74
+    },
+    {
+     "target_scene_id": 4754,
+     "target_name": "据点东6区",
+     "pos_x": 220.22,
+     "pos_y": 308.2,
+     "pos_z": 37.82
+    }
    ]
   },
   "4709": {
@@ -836,6 +1054,29 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4710,
+     "target_name": "得胜寨",
+     "pos_x": 374.02,
+     "pos_y": 307.78,
+     "pos_z": 195.62
+    },
+    {
+     "target_scene_id": 4717,
+     "target_name": "据点北17区",
+     "pos_x": 195.39,
+     "pos_y": 308.17,
+     "pos_z": 47.61
+    },
+    {
+     "target_scene_id": 4701,
+     "target_name": "安全区",
+     "pos_x": 219.46,
+     "pos_y": 308.36,
+     "pos_z": 328.44
+    }
    ]
   },
   "4710": {
@@ -868,7 +1109,37 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4711,
+     "target_name": "据点北11区",
+     "pos_x": 363.26,
+     "pos_y": 299.58,
+     "pos_z": 201.97
+    },
+    {
+     "target_scene_id": 4709,
+     "target_name": "据点北9区",
+     "pos_x": 46.39,
+     "pos_y": 307.23,
+     "pos_z": 242.58
+    },
+    {
+     "target_scene_id": 4718,
+     "target_name": "镇龙关",
+     "pos_x": 202.62,
+     "pos_y": 304.23,
+     "pos_z": 34.68
+    },
+    {
+     "target_scene_id": 4702,
+     "target_name": "据点北2区",
+     "pos_x": 189.74,
+     "pos_y": 313.53,
+     "pos_z": 353.41
+    }
+   ]
   },
   "4711": {
    "scene_id": 4711,
@@ -970,6 +1241,36 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4712,
+     "target_name": "雄武镇",
+     "pos_x": 374.02,
+     "pos_y": 307.78,
+     "pos_z": 195.62
+    },
+    {
+     "target_scene_id": 4710,
+     "target_name": "得胜寨",
+     "pos_x": 57.39,
+     "pos_y": 301.86,
+     "pos_z": 189.06
+    },
+    {
+     "target_scene_id": 4719,
+     "target_name": "据点北19区",
+     "pos_x": 195.39,
+     "pos_y": 308.17,
+     "pos_z": 47.61
+    },
+    {
+     "target_scene_id": 4703,
+     "target_name": "据点北3区",
+     "pos_x": 219.46,
+     "pos_y": 308.36,
+     "pos_z": 328.44
+    }
    ]
   },
   "4712": {
@@ -1002,7 +1303,37 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4713,
+     "target_name": "据点北13区",
+     "pos_x": 363.26,
+     "pos_y": 299.58,
+     "pos_z": 201.97
+    },
+    {
+     "target_scene_id": 4711,
+     "target_name": "据点北11区",
+     "pos_x": 46.39,
+     "pos_y": 307.23,
+     "pos_z": 242.58
+    },
+    {
+     "target_scene_id": 4720,
+     "target_name": "据点北20区",
+     "pos_x": 202.62,
+     "pos_y": 304.23,
+     "pos_z": 34.68
+    },
+    {
+     "target_scene_id": 4704,
+     "target_name": "据点北4区",
+     "pos_x": 173.92,
+     "pos_y": 301.05,
+     "pos_z": 335.91
+    }
+   ]
   },
   "4713": {
    "scene_id": 4713,
@@ -1104,6 +1435,36 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4714,
+     "target_name": "据点北14区",
+     "pos_x": 374.02,
+     "pos_y": 307.78,
+     "pos_z": 195.62
+    },
+    {
+     "target_scene_id": 4712,
+     "target_name": "雄武镇",
+     "pos_x": 57.39,
+     "pos_y": 301.86,
+     "pos_z": 189.06
+    },
+    {
+     "target_scene_id": 4721,
+     "target_name": "据点北21区",
+     "pos_x": 195.39,
+     "pos_y": 308.17,
+     "pos_z": 47.61
+    },
+    {
+     "target_scene_id": 4705,
+     "target_name": "安边镇",
+     "pos_x": 219.46,
+     "pos_y": 308.36,
+     "pos_z": 328.44
+    }
    ]
   },
   "4714": {
@@ -1169,6 +1530,36 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4715,
+     "target_name": "据点北15区",
+     "pos_x": 374.02,
+     "pos_y": 307.78,
+     "pos_z": 195.62
+    },
+    {
+     "target_scene_id": 4713,
+     "target_name": "据点北13区",
+     "pos_x": 57.39,
+     "pos_y": 301.86,
+     "pos_z": 189.06
+    },
+    {
+     "target_scene_id": 4722,
+     "target_name": "御龙北城",
+     "pos_x": 195.39,
+     "pos_y": 308.17,
+     "pos_z": 47.61
+    },
+    {
+     "target_scene_id": 4706,
+     "target_name": "据点北6区",
+     "pos_x": 219.46,
+     "pos_y": 308.36,
+     "pos_z": 328.44
     }
    ]
   },
@@ -1272,6 +1663,36 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4716,
+     "target_name": "据点北16区",
+     "pos_x": 374.02,
+     "pos_y": 307.78,
+     "pos_z": 195.62
+    },
+    {
+     "target_scene_id": 4714,
+     "target_name": "据点北14区",
+     "pos_x": 57.39,
+     "pos_y": 301.86,
+     "pos_z": 189.06
+    },
+    {
+     "target_scene_id": 4723,
+     "target_name": "据点北23区",
+     "pos_x": 195.39,
+     "pos_y": 308.17,
+     "pos_z": 47.61
+    },
+    {
+     "target_scene_id": 4707,
+     "target_name": "定羌寨",
+     "pos_x": 219.46,
+     "pos_y": 308.36,
+     "pos_z": 328.44
+    }
    ]
   },
   "4716": {
@@ -1338,6 +1759,36 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4752,
+     "target_name": "锁云关",
+     "pos_x": 374.02,
+     "pos_y": 307.78,
+     "pos_z": 195.62
+    },
+    {
+     "target_scene_id": 4715,
+     "target_name": "据点北15区",
+     "pos_x": 57.39,
+     "pos_y": 301.86,
+     "pos_z": 189.06
+    },
+    {
+     "target_scene_id": 4724,
+     "target_name": "据点北24区",
+     "pos_x": 195.39,
+     "pos_y": 308.17,
+     "pos_z": 47.61
+    },
+    {
+     "target_scene_id": 4708,
+     "target_name": "据点北8区",
+     "pos_x": 219.46,
+     "pos_y": 308.36,
+     "pos_z": 328.44
+    }
    ]
   },
   "4752": {
@@ -1370,7 +1821,23 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4753,
+     "target_name": "靖海镇",
+     "pos_x": 350.33,
+     "pos_y": 298.13,
+     "pos_z": 202.53
+    },
+    {
+     "target_scene_id": 4716,
+     "target_name": "据点北16区",
+     "pos_x": 38.12,
+     "pos_y": 299.96,
+     "pos_z": 201.15
+    }
+   ]
   },
   "4753": {
    "scene_id": 4753,
@@ -1402,7 +1869,37 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4754,
+     "target_name": "据点东6区",
+     "pos_x": 359.91,
+     "pos_y": 299.63,
+     "pos_z": 202.03
+    },
+    {
+     "target_scene_id": 4752,
+     "target_name": "锁云关",
+     "pos_x": 51.26,
+     "pos_y": 302.88,
+     "pos_z": 184.37
+    },
+    {
+     "target_scene_id": 4756,
+     "target_name": "据点东8区",
+     "pos_x": 200.8,
+     "pos_y": 302.51,
+     "pos_z": 41.25
+    },
+    {
+     "target_scene_id": 4750,
+     "target_name": "据点东2区",
+     "pos_x": 145.29,
+     "pos_y": 300.47,
+     "pos_z": 362.3
+    }
+   ]
   },
   "4754": {
    "scene_id": 4754,
@@ -1492,6 +1989,29 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4753,
+     "target_name": "靖海镇",
+     "pos_x": 52.43,
+     "pos_y": 301.67,
+     "pos_z": 181.83
+    },
+    {
+     "target_scene_id": 4757,
+     "target_name": "据点东9区",
+     "pos_x": 217.12,
+     "pos_y": 301.47,
+     "pos_z": 35.5
+    },
+    {
+     "target_scene_id": 4751,
+     "target_name": "安全区",
+     "pos_x": 200.68,
+     "pos_y": 307.43,
+     "pos_z": 330.3
+    }
    ]
   },
   "4717": {
@@ -1570,6 +2090,15 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4709,
+     "target_name": "据点北9区",
+     "pos_x": 219.46,
+     "pos_y": 308.36,
+     "pos_z": 328.44
+    }
    ]
   },
   "4718": {
@@ -1602,7 +2131,23 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4726,
+     "target_name": "据点西2区",
+     "pos_x": 200.16,
+     "pos_y": 300.21,
+     "pos_z": 34.66
+    },
+    {
+     "target_scene_id": 4710,
+     "target_name": "得胜寨",
+     "pos_x": 194.15,
+     "pos_y": 299.99,
+     "pos_z": 380.8
+    }
+   ]
   },
   "4719": {
    "scene_id": 4719,
@@ -1692,6 +2237,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4720,
+     "target_name": "据点北20区",
+     "pos_x": 374.02,
+     "pos_y": 307.78,
+     "pos_z": 195.62
+    },
+    {
+     "target_scene_id": 4711,
+     "target_name": "据点北11区",
+     "pos_x": 219.46,
+     "pos_y": 308.36,
+     "pos_z": 328.44
+    }
    ]
   },
   "4720": {
@@ -1757,6 +2318,29 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4721,
+     "target_name": "据点北21区",
+     "pos_x": 374.02,
+     "pos_y": 307.78,
+     "pos_z": 195.62
+    },
+    {
+     "target_scene_id": 4719,
+     "target_name": "据点北19区",
+     "pos_x": 57.39,
+     "pos_y": 301.86,
+     "pos_z": 189.06
+    },
+    {
+     "target_scene_id": 4712,
+     "target_name": "雄武镇",
+     "pos_x": 219.46,
+     "pos_y": 308.36,
+     "pos_z": 328.44
     }
    ]
   },
@@ -1860,6 +2444,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4720,
+     "target_name": "据点北20区",
+     "pos_x": 57.39,
+     "pos_y": 301.86,
+     "pos_z": 189.06
+    },
+    {
+     "target_scene_id": 4713,
+     "target_name": "据点北13区",
+     "pos_x": 219.46,
+     "pos_y": 308.36,
+     "pos_z": 328.44
+    }
    ]
   },
   "4722": {
@@ -1892,7 +2492,23 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4799,
+     "target_name": "外城3区",
+     "pos_x": 202.29,
+     "pos_y": 303.52,
+     "pos_z": 40.89
+    },
+    {
+     "target_scene_id": 4714,
+     "target_name": "据点北14区",
+     "pos_x": 201.05,
+     "pos_y": 299.57,
+     "pos_z": 340.64
+    }
+   ]
   },
   "4723": {
    "scene_id": 4723,
@@ -1969,6 +2585,22 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4724,
+     "target_name": "据点北24区",
+     "pos_x": 374.02,
+     "pos_y": 307.78,
+     "pos_z": 195.62
+    },
+    {
+     "target_scene_id": 4715,
+     "target_name": "据点北15区",
+     "pos_x": 219.46,
+     "pos_y": 308.36,
+     "pos_z": 328.44
     }
    ]
   },
@@ -2060,6 +2692,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4723,
+     "target_name": "据点北23区",
+     "pos_x": 57.39,
+     "pos_y": 301.86,
+     "pos_z": 189.06
+    },
+    {
+     "target_scene_id": 4716,
+     "target_name": "据点北16区",
+     "pos_x": 219.46,
+     "pos_y": 308.36,
+     "pos_z": 328.44
+    }
    ]
   },
   "4755": {
@@ -2149,6 +2797,22 @@
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4756,
+     "target_name": "据点东8区",
+     "pos_x": 359.28,
+     "pos_y": 299.38,
+     "pos_z": 194.41
+    },
+    {
+     "target_scene_id": 4758,
+     "target_name": "据点东10区",
+     "pos_x": 217.12,
+     "pos_y": 301.47,
+     "pos_z": 35.5
     }
    ]
   },
@@ -2252,6 +2916,36 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4757,
+     "target_name": "据点东9区",
+     "pos_x": 359.28,
+     "pos_y": 299.38,
+     "pos_z": 194.41
+    },
+    {
+     "target_scene_id": 4755,
+     "target_name": "据点东7区",
+     "pos_x": 52.43,
+     "pos_y": 301.67,
+     "pos_z": 181.83
+    },
+    {
+     "target_scene_id": 4759,
+     "target_name": "澄海寨",
+     "pos_x": 217.12,
+     "pos_y": 301.47,
+     "pos_z": 35.5
+    },
+    {
+     "target_scene_id": 4753,
+     "target_name": "靖海镇",
+     "pos_x": 200.68,
+     "pos_y": 307.43,
+     "pos_z": 330.3
+    }
    ]
   },
   "4757": {
@@ -2317,6 +3011,29 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4756,
+     "target_name": "据点东8区",
+     "pos_x": 52.43,
+     "pos_y": 301.67,
+     "pos_z": 181.83
+    },
+    {
+     "target_scene_id": 4760,
+     "target_name": "据点东12区",
+     "pos_x": 217.12,
+     "pos_y": 301.47,
+     "pos_z": 35.5
+    },
+    {
+     "target_scene_id": 4754,
+     "target_name": "据点东6区",
+     "pos_x": 200.68,
+     "pos_y": 307.43,
+     "pos_z": 330.3
     }
    ]
   },
@@ -2396,6 +3113,22 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4726,
+     "target_name": "据点西2区",
+     "pos_x": 371.92,
+     "pos_y": 307.58,
+     "pos_z": 215.13
+    },
+    {
+     "target_scene_id": 4728,
+     "target_name": "镇戎镇",
+     "pos_x": 219.28,
+     "pos_y": 308.31,
+     "pos_z": 37.13
+    }
    ]
   },
   "4726": {
@@ -2461,6 +3194,36 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4727,
+     "target_name": "据点西3区",
+     "pos_x": 371.92,
+     "pos_y": 307.58,
+     "pos_z": 215.13
+    },
+    {
+     "target_scene_id": 4725,
+     "target_name": "据点西1区",
+     "pos_x": 56.91,
+     "pos_y": 302.22,
+     "pos_z": 186.24
+    },
+    {
+     "target_scene_id": 4729,
+     "target_name": "据点西5区",
+     "pos_x": 219.28,
+     "pos_y": 308.31,
+     "pos_z": 37.13
+    },
+    {
+     "target_scene_id": 4718,
+     "target_name": "镇龙关",
+     "pos_x": 227.69,
+     "pos_y": 306.94,
+     "pos_z": 326.14
     }
    ]
   },
@@ -2551,6 +3314,22 @@
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4726,
+     "target_name": "据点西2区",
+     "pos_x": 56.91,
+     "pos_y": 302.22,
+     "pos_z": 186.24
+    },
+    {
+     "target_scene_id": 4730,
+     "target_name": "据点西6区",
+     "pos_x": 219.28,
+     "pos_y": 308.31,
+     "pos_z": 37.13
     }
    ]
   },
@@ -2654,6 +3433,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4798,
+     "target_name": "外城2区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4802,
+     "target_name": "外城6区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    }
    ]
   },
   "4798": {
@@ -2755,6 +3550,22 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4799,
+     "target_name": "外城3区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4797,
+     "target_name": "外城1区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
     }
    ]
   },
@@ -2858,6 +3669,36 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4800,
+     "target_name": "外城4区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4798,
+     "target_name": "外城2区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4804,
+     "target_name": "内城2区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4722,
+     "target_name": "御龙北城",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4800": {
@@ -2959,6 +3800,22 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4801,
+     "target_name": "外城5区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4799,
+     "target_name": "外城3区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
     }
    ]
   },
@@ -3062,6 +3919,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4800,
+     "target_name": "外城4区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4806,
+     "target_name": "外城7区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    }
    ]
   },
   "4758": {
@@ -3128,6 +4001,29 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4759,
+     "target_name": "澄海寨",
+     "pos_x": 359.28,
+     "pos_y": 299.38,
+     "pos_z": 194.41
+    },
+    {
+     "target_scene_id": 4761,
+     "target_name": "据点东13区",
+     "pos_x": 217.12,
+     "pos_y": 301.47,
+     "pos_z": 35.5
+    },
+    {
+     "target_scene_id": 4755,
+     "target_name": "据点东7区",
+     "pos_x": 200.68,
+     "pos_y": 307.43,
+     "pos_z": 330.3
+    }
    ]
   },
   "4759": {
@@ -3160,7 +4056,37 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4760,
+     "target_name": "据点东12区",
+     "pos_x": 359.91,
+     "pos_y": 299.63,
+     "pos_z": 202.03
+    },
+    {
+     "target_scene_id": 4758,
+     "target_name": "据点东10区",
+     "pos_x": 51.26,
+     "pos_y": 302.88,
+     "pos_z": 184.37
+    },
+    {
+     "target_scene_id": 4762,
+     "target_name": "据点东14区",
+     "pos_x": 200.8,
+     "pos_y": 302.51,
+     "pos_z": 41.25
+    },
+    {
+     "target_scene_id": 4756,
+     "target_name": "据点东8区",
+     "pos_x": 145.29,
+     "pos_y": 300.47,
+     "pos_z": 362.3
+    }
+   ]
   },
   "4760": {
    "scene_id": 4760,
@@ -3238,6 +4164,29 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4759,
+     "target_name": "澄海寨",
+     "pos_x": 52.43,
+     "pos_y": 301.67,
+     "pos_z": 181.83
+    },
+    {
+     "target_scene_id": 4763,
+     "target_name": "横江镇",
+     "pos_x": 217.12,
+     "pos_y": 301.47,
+     "pos_z": 35.5
+    },
+    {
+     "target_scene_id": 4757,
+     "target_name": "据点东9区",
+     "pos_x": 200.68,
+     "pos_y": 307.43,
+     "pos_z": 330.3
+    }
    ]
   },
   "4728": {
@@ -3270,7 +4219,30 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4729,
+     "target_name": "据点西5区",
+     "pos_x": 338.51,
+     "pos_y": 403.69,
+     "pos_z": 192.28
+    },
+    {
+     "target_scene_id": 4731,
+     "target_name": "据点西7区",
+     "pos_x": 201.24,
+     "pos_y": 409.26,
+     "pos_z": 68.8
+    },
+    {
+     "target_scene_id": 4725,
+     "target_name": "据点西1区",
+     "pos_x": 207.3,
+     "pos_y": 402.85,
+     "pos_z": 367.3
+    }
+   ]
   },
   "4729": {
    "scene_id": 4729,
@@ -3372,6 +4344,36 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4730,
+     "target_name": "据点西6区",
+     "pos_x": 371.92,
+     "pos_y": 307.58,
+     "pos_z": 215.13
+    },
+    {
+     "target_scene_id": 4728,
+     "target_name": "镇戎镇",
+     "pos_x": 56.91,
+     "pos_y": 302.22,
+     "pos_z": 186.24
+    },
+    {
+     "target_scene_id": 4732,
+     "target_name": "据点西8区",
+     "pos_x": 219.28,
+     "pos_y": 308.31,
+     "pos_z": 37.13
+    },
+    {
+     "target_scene_id": 4726,
+     "target_name": "据点西2区",
+     "pos_x": 227.69,
+     "pos_y": 306.94,
+     "pos_z": 326.14
+    }
    ]
   },
   "4730": {
@@ -3449,6 +4451,22 @@
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4729,
+     "target_name": "据点西5区",
+     "pos_x": 56.91,
+     "pos_y": 302.22,
+     "pos_z": 186.24
+    },
+    {
+     "target_scene_id": 4727,
+     "target_name": "据点西3区",
+     "pos_x": 227.69,
+     "pos_y": 306.94,
+     "pos_z": 326.14
     }
    ]
   },
@@ -3552,6 +4570,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4807,
+     "target_name": "外城8区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4797,
+     "target_name": "外城1区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4803": {
@@ -3653,6 +4687,22 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4804,
+     "target_name": "内城2区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4808,
+     "target_name": "内城4区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
     }
    ]
   },
@@ -3756,6 +4806,36 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4805,
+     "target_name": "内城3区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4803,
+     "target_name": "内城1区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4809,
+     "target_name": "天龙龙城",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4799,
+     "target_name": "外城3区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4805": {
@@ -3857,6 +4937,22 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4804,
+     "target_name": "内城2区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4810,
+     "target_name": "内城5区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
     }
    ]
   },
@@ -3960,6 +5056,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4811,
+     "target_name": "外城9区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4801,
+     "target_name": "外城5区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4761": {
@@ -4061,6 +5173,22 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4762,
+     "target_name": "据点东14区",
+     "pos_x": 359.28,
+     "pos_y": 299.38,
+     "pos_z": 194.41
+    },
+    {
+     "target_scene_id": 4758,
+     "target_name": "据点东10区",
+     "pos_x": 200.68,
+     "pos_y": 307.43,
+     "pos_z": 330.3
     }
    ]
   },
@@ -4164,6 +5292,36 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4763,
+     "target_name": "横江镇",
+     "pos_x": 359.28,
+     "pos_y": 299.38,
+     "pos_z": 194.41
+    },
+    {
+     "target_scene_id": 4761,
+     "target_name": "据点东13区",
+     "pos_x": 52.43,
+     "pos_y": 301.67,
+     "pos_z": 181.83
+    },
+    {
+     "target_scene_id": 4765,
+     "target_name": "据点东17区",
+     "pos_x": 217.12,
+     "pos_y": 301.47,
+     "pos_z": 35.5
+    },
+    {
+     "target_scene_id": 4759,
+     "target_name": "澄海寨",
+     "pos_x": 200.68,
+     "pos_y": 307.43,
+     "pos_z": 330.3
+    }
    ]
   },
   "4763": {
@@ -4196,7 +5354,30 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4762,
+     "target_name": "据点东14区",
+     "pos_x": 51.26,
+     "pos_y": 302.88,
+     "pos_z": 184.37
+    },
+    {
+     "target_scene_id": 4766,
+     "target_name": "据点东18区",
+     "pos_x": 200.8,
+     "pos_y": 302.51,
+     "pos_z": 41.25
+    },
+    {
+     "target_scene_id": 4760,
+     "target_name": "据点东12区",
+     "pos_x": 145.29,
+     "pos_y": 300.47,
+     "pos_z": 362.3
+    }
+   ]
   },
   "4731": {
    "scene_id": 4731,
@@ -4286,6 +5467,29 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4732,
+     "target_name": "据点西8区",
+     "pos_x": 371.92,
+     "pos_y": 307.58,
+     "pos_z": 215.13
+    },
+    {
+     "target_scene_id": 4734,
+     "target_name": "清平寨",
+     "pos_x": 219.28,
+     "pos_y": 308.31,
+     "pos_z": 37.13
+    },
+    {
+     "target_scene_id": 4728,
+     "target_name": "镇戎镇",
+     "pos_x": 227.69,
+     "pos_y": 306.94,
+     "pos_z": 326.14
+    }
    ]
   },
   "4732": {
@@ -4352,6 +5556,36 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4733,
+     "target_name": "御龙西城",
+     "pos_x": 371.92,
+     "pos_y": 307.58,
+     "pos_z": 215.13
+    },
+    {
+     "target_scene_id": 4731,
+     "target_name": "据点西7区",
+     "pos_x": 56.91,
+     "pos_y": 302.22,
+     "pos_z": 186.24
+    },
+    {
+     "target_scene_id": 4735,
+     "target_name": "据点西11区",
+     "pos_x": 219.28,
+     "pos_y": 308.31,
+     "pos_z": 37.13
+    },
+    {
+     "target_scene_id": 4729,
+     "target_name": "据点西5区",
+     "pos_x": 227.69,
+     "pos_y": 306.94,
+     "pos_z": 326.14
+    }
    ]
   },
   "4733": {
@@ -4384,7 +5618,23 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4807,
+     "target_name": "外城8区",
+     "pos_x": 360.26,
+     "pos_y": 303.73,
+     "pos_z": 259.31
+    },
+    {
+     "target_scene_id": 4732,
+     "target_name": "据点西8区",
+     "pos_x": 42.68,
+     "pos_y": 304.03,
+     "pos_z": 228.73
+    }
+   ]
   },
   "4807": {
    "scene_id": 4807,
@@ -4485,6 +5735,36 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4808,
+     "target_name": "内城4区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4733,
+     "target_name": "御龙西城",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4812,
+     "target_name": "外城10区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4802,
+     "target_name": "外城6区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
     }
    ]
   },
@@ -4588,6 +5868,36 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4809,
+     "target_name": "天龙龙城",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4807,
+     "target_name": "外城8区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4813,
+     "target_name": "内城6区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4803,
+     "target_name": "内城1区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4809": {
@@ -4620,7 +5930,37 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4810,
+     "target_name": "内城5区",
+     "pos_x": 379.52,
+     "pos_y": 309.01,
+     "pos_z": 27.48
+    },
+    {
+     "target_scene_id": 4808,
+     "target_name": "内城4区",
+     "pos_x": 20.45,
+     "pos_y": 309.12,
+     "pos_z": 378.2
+    },
+    {
+     "target_scene_id": 4814,
+     "target_name": "内城7区",
+     "pos_x": 33.37,
+     "pos_y": 309.32,
+     "pos_z": 12.27
+    },
+    {
+     "target_scene_id": 4804,
+     "target_name": "内城2区",
+     "pos_x": 366.21,
+     "pos_y": 309.04,
+     "pos_z": 384.29
+    }
+   ]
   },
   "4810": {
    "scene_id": 4810,
@@ -4721,6 +6061,36 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4811,
+     "target_name": "外城9区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4809,
+     "target_name": "天龙龙城",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4815,
+     "target_name": "内城8区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4805,
+     "target_name": "内城3区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
     }
    ]
   },
@@ -4824,6 +6194,36 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4764,
+     "target_name": "御龙东城",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4810,
+     "target_name": "内城5区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4816,
+     "target_name": "外城11区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4806,
+     "target_name": "外城7区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4764": {
@@ -4856,7 +6256,23 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4765,
+     "target_name": "据点东17区",
+     "pos_x": 360.26,
+     "pos_y": 303.73,
+     "pos_z": 259.31
+    },
+    {
+     "target_scene_id": 4811,
+     "target_name": "外城9区",
+     "pos_x": 42.68,
+     "pos_y": 304.03,
+     "pos_z": 228.73
+    }
+   ]
   },
   "4765": {
    "scene_id": 4765,
@@ -4921,6 +6337,36 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4766,
+     "target_name": "据点东18区",
+     "pos_x": 359.28,
+     "pos_y": 299.38,
+     "pos_z": 194.41
+    },
+    {
+     "target_scene_id": 4764,
+     "target_name": "御龙东城",
+     "pos_x": 52.43,
+     "pos_y": 301.67,
+     "pos_z": 181.83
+    },
+    {
+     "target_scene_id": 4768,
+     "target_name": "据点东20区",
+     "pos_x": 217.12,
+     "pos_y": 301.47,
+     "pos_z": 35.5
+    },
+    {
+     "target_scene_id": 4762,
+     "target_name": "据点东14区",
+     "pos_x": 200.68,
+     "pos_y": 307.43,
+     "pos_z": 330.3
     }
    ]
   },
@@ -5012,6 +6458,29 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4765,
+     "target_name": "据点东17区",
+     "pos_x": 52.43,
+     "pos_y": 301.67,
+     "pos_z": 181.83
+    },
+    {
+     "target_scene_id": 4769,
+     "target_name": "平蛮寨",
+     "pos_x": 217.12,
+     "pos_y": 301.47,
+     "pos_z": 35.5
+    },
+    {
+     "target_scene_id": 4763,
+     "target_name": "横江镇",
+     "pos_x": 200.68,
+     "pos_y": 307.43,
+     "pos_z": 330.3
+    }
    ]
   },
   "4734": {
@@ -5044,7 +6513,30 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4735,
+     "target_name": "据点西11区",
+     "pos_x": 338.51,
+     "pos_y": 403.69,
+     "pos_z": 192.28
+    },
+    {
+     "target_scene_id": 4737,
+     "target_name": "据点西13区",
+     "pos_x": 201.24,
+     "pos_y": 409.26,
+     "pos_z": 68.8
+    },
+    {
+     "target_scene_id": 4731,
+     "target_name": "据点西7区",
+     "pos_x": 207.3,
+     "pos_y": 402.85,
+     "pos_z": 367.3
+    }
+   ]
   },
   "4735": {
    "scene_id": 4735,
@@ -5145,6 +6637,36 @@
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4736,
+     "target_name": "据点西12区",
+     "pos_x": 371.92,
+     "pos_y": 307.58,
+     "pos_z": 215.13
+    },
+    {
+     "target_scene_id": 4734,
+     "target_name": "清平寨",
+     "pos_x": 56.91,
+     "pos_y": 302.22,
+     "pos_z": 186.24
+    },
+    {
+     "target_scene_id": 4738,
+     "target_name": "怀远镇",
+     "pos_x": 219.28,
+     "pos_y": 308.31,
+     "pos_z": 37.13
+    },
+    {
+     "target_scene_id": 4732,
+     "target_name": "据点西8区",
+     "pos_x": 227.69,
+     "pos_y": 306.94,
+     "pos_z": 326.14
     }
    ]
   },
@@ -5248,6 +6770,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4735,
+     "target_name": "据点西11区",
+     "pos_x": 56.91,
+     "pos_y": 302.22,
+     "pos_z": 186.24
+    },
+    {
+     "target_scene_id": 4739,
+     "target_name": "据点西15区",
+     "pos_x": 219.28,
+     "pos_y": 308.31,
+     "pos_z": 37.13
+    }
    ]
   },
   "4812": {
@@ -5349,6 +6887,22 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4817,
+     "target_name": "外城12区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4807,
+     "target_name": "外城8区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
     }
    ]
   },
@@ -5452,6 +7006,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4814,
+     "target_name": "内城7区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4808,
+     "target_name": "内城4区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4814": {
@@ -5553,6 +7123,36 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4815,
+     "target_name": "内城8区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4813,
+     "target_name": "内城6区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4819,
+     "target_name": "外城14区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4809,
+     "target_name": "天龙龙城",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
     }
    ]
   },
@@ -5656,6 +7256,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4814,
+     "target_name": "内城7区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4810,
+     "target_name": "内城5区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4816": {
@@ -5758,6 +7374,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4821,
+     "target_name": "外城16区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4811,
+     "target_name": "外城9区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4767": {
@@ -5835,6 +7467,22 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4768,
+     "target_name": "据点东20区",
+     "pos_x": 359.28,
+     "pos_y": 299.38,
+     "pos_z": 194.41
+    },
+    {
+     "target_scene_id": 4770,
+     "target_name": "据点东22区",
+     "pos_x": 217.12,
+     "pos_y": 301.47,
+     "pos_z": 35.5
     }
    ]
   },
@@ -5938,6 +7586,36 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4769,
+     "target_name": "平蛮寨",
+     "pos_x": 359.28,
+     "pos_y": 299.38,
+     "pos_z": 194.41
+    },
+    {
+     "target_scene_id": 4767,
+     "target_name": "据点东19区",
+     "pos_x": 52.43,
+     "pos_y": 301.67,
+     "pos_z": 181.83
+    },
+    {
+     "target_scene_id": 4771,
+     "target_name": "据点东23区",
+     "pos_x": 217.12,
+     "pos_y": 301.47,
+     "pos_z": 35.5
+    },
+    {
+     "target_scene_id": 4765,
+     "target_name": "据点东17区",
+     "pos_x": 200.68,
+     "pos_y": 307.43,
+     "pos_z": 330.3
+    }
    ]
   },
   "4769": {
@@ -5970,7 +7648,30 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4768,
+     "target_name": "据点东20区",
+     "pos_x": 51.26,
+     "pos_y": 302.88,
+     "pos_z": 184.37
+    },
+    {
+     "target_scene_id": 4772,
+     "target_name": "据点东24区",
+     "pos_x": 200.8,
+     "pos_y": 302.51,
+     "pos_z": 41.25
+    },
+    {
+     "target_scene_id": 4766,
+     "target_name": "据点东18区",
+     "pos_x": 145.29,
+     "pos_y": 300.47,
+     "pos_z": 362.3
+    }
+   ]
   },
   "4737": {
    "scene_id": 4737,
@@ -6048,6 +7749,29 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4738,
+     "target_name": "怀远镇",
+     "pos_x": 371.92,
+     "pos_y": 307.58,
+     "pos_z": 215.13
+    },
+    {
+     "target_scene_id": 4740,
+     "target_name": "据点西16区",
+     "pos_x": 219.28,
+     "pos_y": 308.31,
+     "pos_z": 37.13
+    },
+    {
+     "target_scene_id": 4734,
+     "target_name": "清平寨",
+     "pos_x": 227.69,
+     "pos_y": 306.94,
+     "pos_z": 326.14
+    }
    ]
   },
   "4738": {
@@ -6080,7 +7804,37 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4739,
+     "target_name": "据点西15区",
+     "pos_x": 338.51,
+     "pos_y": 403.69,
+     "pos_z": 192.28
+    },
+    {
+     "target_scene_id": 4737,
+     "target_name": "据点西13区",
+     "pos_x": 46.61,
+     "pos_y": 403.74,
+     "pos_z": 188.5
+    },
+    {
+     "target_scene_id": 4741,
+     "target_name": "据点西17区",
+     "pos_x": 201.24,
+     "pos_y": 409.26,
+     "pos_z": 68.8
+    },
+    {
+     "target_scene_id": 4735,
+     "target_name": "据点西11区",
+     "pos_x": 207.3,
+     "pos_y": 402.85,
+     "pos_z": 367.3
+    }
+   ]
   },
   "4739": {
    "scene_id": 4739,
@@ -6145,6 +7899,29 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4738,
+     "target_name": "怀远镇",
+     "pos_x": 56.91,
+     "pos_y": 302.22,
+     "pos_z": 186.24
+    },
+    {
+     "target_scene_id": 4742,
+     "target_name": "据点西18区",
+     "pos_x": 219.28,
+     "pos_y": 308.31,
+     "pos_z": 37.13
+    },
+    {
+     "target_scene_id": 4736,
+     "target_name": "据点西12区",
+     "pos_x": 227.69,
+     "pos_y": 306.94,
+     "pos_z": 326.14
     }
    ]
   },
@@ -6248,6 +8025,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4818,
+     "target_name": "外城13区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4812,
+     "target_name": "外城10区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4818": {
@@ -6349,6 +8142,22 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4819,
+     "target_name": "外城14区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4817,
+     "target_name": "外城12区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
     }
    ]
   },
@@ -6452,6 +8261,36 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4820,
+     "target_name": "外城15区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4818,
+     "target_name": "外城13区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4775,
+     "target_name": "御龙南城",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4814,
+     "target_name": "内城7区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4820": {
@@ -6553,6 +8392,22 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4821,
+     "target_name": "外城16区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4819,
+     "target_name": "外城14区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
     }
    ]
   },
@@ -6656,6 +8511,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4820,
+     "target_name": "外城15区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4816,
+     "target_name": "外城11区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4770": {
@@ -6746,6 +8617,22 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4771,
+     "target_name": "据点东23区",
+     "pos_x": 359.28,
+     "pos_y": 299.38,
+     "pos_z": 194.41
+    },
+    {
+     "target_scene_id": 4767,
+     "target_name": "据点东19区",
+     "pos_x": 200.68,
+     "pos_y": 307.43,
+     "pos_z": 330.3
+    }
    ]
   },
   "4771": {
@@ -6811,6 +8698,36 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4772,
+     "target_name": "据点东24区",
+     "pos_x": 359.28,
+     "pos_y": 299.38,
+     "pos_z": 194.41
+    },
+    {
+     "target_scene_id": 4770,
+     "target_name": "据点东22区",
+     "pos_x": 52.43,
+     "pos_y": 301.67,
+     "pos_z": 181.83
+    },
+    {
+     "target_scene_id": 4779,
+     "target_name": "断岳关",
+     "pos_x": 217.12,
+     "pos_y": 301.47,
+     "pos_z": 35.5
+    },
+    {
+     "target_scene_id": 4768,
+     "target_name": "据点东20区",
+     "pos_x": 200.68,
+     "pos_y": 307.43,
+     "pos_z": 330.3
     }
    ]
   },
@@ -6890,6 +8807,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4771,
+     "target_name": "据点东23区",
+     "pos_x": 52.43,
+     "pos_y": 301.67,
+     "pos_z": 181.83
+    },
+    {
+     "target_scene_id": 4769,
+     "target_name": "平蛮寨",
+     "pos_x": 200.68,
+     "pos_y": 307.43,
+     "pos_z": 330.3
+    }
    ]
   },
   "4740": {
@@ -6955,6 +8888,29 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4741,
+     "target_name": "据点西17区",
+     "pos_x": 371.92,
+     "pos_y": 307.58,
+     "pos_z": 215.13
+    },
+    {
+     "target_scene_id": 4743,
+     "target_name": "据点西19区",
+     "pos_x": 219.28,
+     "pos_y": 308.31,
+     "pos_z": 37.13
+    },
+    {
+     "target_scene_id": 4737,
+     "target_name": "据点西13区",
+     "pos_x": 227.69,
+     "pos_y": 306.94,
+     "pos_z": 326.14
     }
    ]
   },
@@ -7058,6 +9014,36 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4742,
+     "target_name": "据点西18区",
+     "pos_x": 371.92,
+     "pos_y": 307.58,
+     "pos_z": 215.13
+    },
+    {
+     "target_scene_id": 4740,
+     "target_name": "据点西16区",
+     "pos_x": 56.91,
+     "pos_y": 302.22,
+     "pos_z": 186.24
+    },
+    {
+     "target_scene_id": 4744,
+     "target_name": "广信寨",
+     "pos_x": 219.28,
+     "pos_y": 308.31,
+     "pos_z": 37.13
+    },
+    {
+     "target_scene_id": 4738,
+     "target_name": "怀远镇",
+     "pos_x": 227.69,
+     "pos_y": 306.94,
+     "pos_z": 326.14
+    }
    ]
   },
   "4742": {
@@ -7147,6 +9133,22 @@
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4741,
+     "target_name": "据点西17区",
+     "pos_x": 56.91,
+     "pos_y": 302.22,
+     "pos_z": 186.24
+    },
+    {
+     "target_scene_id": 4739,
+     "target_name": "据点西15区",
+     "pos_x": 227.69,
+     "pos_y": 306.94,
+     "pos_z": 326.14
     }
    ]
   },
@@ -7238,6 +9240,22 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4774,
+     "target_name": "据点南2区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4781,
+     "target_name": "据点南9区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    }
    ]
   },
   "4774": {
@@ -7316,6 +9334,22 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4773,
+     "target_name": "据点南1区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4782,
+     "target_name": "据点南10区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    }
    ]
   },
   "4775": {
@@ -7348,7 +9382,23 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4783,
+     "target_name": "据点南11区",
+     "pos_x": 202.29,
+     "pos_y": 303.52,
+     "pos_z": 40.89
+    },
+    {
+     "target_scene_id": 4819,
+     "target_name": "外城14区",
+     "pos_x": 200.18,
+     "pos_y": 303.73,
+     "pos_z": 399.62
+    }
+   ]
   },
   "4776": {
    "scene_id": 4776,
@@ -7450,6 +9500,22 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4777,
+     "target_name": "据点南5区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4784,
+     "target_name": "据点南12区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    }
    ]
   },
   "4777": {
@@ -7515,6 +9581,29 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4778,
+     "target_name": "据点南6区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4776,
+     "target_name": "据点南4区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4785,
+     "target_name": "安肃镇",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
     }
    ]
   },
@@ -7606,6 +9695,22 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4777,
+     "target_name": "据点南5区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4786,
+     "target_name": "据点南14区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    }
    ]
   },
   "4779": {
@@ -7638,7 +9743,23 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4787,
+     "target_name": "顺安寨",
+     "pos_x": 200.16,
+     "pos_y": 300.21,
+     "pos_z": 34.66
+    },
+    {
+     "target_scene_id": 4771,
+     "target_name": "据点东23区",
+     "pos_x": 194.15,
+     "pos_y": 299.99,
+     "pos_z": 380.8
+    }
+   ]
   },
   "4780": {
    "scene_id": 4780,
@@ -7715,6 +9836,15 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4788,
+     "target_name": "据点南16区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
     }
    ]
   },
@@ -7806,6 +9936,29 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4744,
+     "target_name": "广信寨",
+     "pos_x": 371.92,
+     "pos_y": 307.58,
+     "pos_z": 215.13
+    },
+    {
+     "target_scene_id": 4746,
+     "target_name": "安全区",
+     "pos_x": 219.28,
+     "pos_y": 308.31,
+     "pos_z": 37.13
+    },
+    {
+     "target_scene_id": 4740,
+     "target_name": "据点西16区",
+     "pos_x": 227.69,
+     "pos_y": 306.94,
+     "pos_z": 326.14
+    }
    ]
   },
   "4744": {
@@ -7838,7 +9991,37 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4745,
+     "target_name": "裂风关",
+     "pos_x": 338.51,
+     "pos_y": 403.69,
+     "pos_z": 192.28
+    },
+    {
+     "target_scene_id": 4743,
+     "target_name": "据点西19区",
+     "pos_x": 46.61,
+     "pos_y": 403.74,
+     "pos_z": 188.5
+    },
+    {
+     "target_scene_id": 4747,
+     "target_name": "据点西23区",
+     "pos_x": 201.24,
+     "pos_y": 409.26,
+     "pos_z": 68.8
+    },
+    {
+     "target_scene_id": 4741,
+     "target_name": "据点西17区",
+     "pos_x": 207.3,
+     "pos_y": 402.85,
+     "pos_z": 367.3
+    }
+   ]
   },
   "4745": {
    "scene_id": 4745,
@@ -7870,7 +10053,23 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4781,
+     "target_name": "据点南9区",
+     "pos_x": 350.33,
+     "pos_y": 298.13,
+     "pos_z": 202.53
+    },
+    {
+     "target_scene_id": 4744,
+     "target_name": "广信寨",
+     "pos_x": 38.12,
+     "pos_y": 299.96,
+     "pos_z": 201.15
+    }
+   ]
   },
   "4781": {
    "scene_id": 4781,
@@ -7935,6 +10134,36 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4782,
+     "target_name": "据点南10区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4745,
+     "target_name": "裂风关",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4789,
+     "target_name": "据点南17区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4773,
+     "target_name": "据点南1区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
     }
    ]
   },
@@ -8038,6 +10267,36 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4783,
+     "target_name": "据点南11区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4781,
+     "target_name": "据点南9区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4790,
+     "target_name": "石门镇",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4774,
+     "target_name": "据点南2区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4783": {
@@ -8103,6 +10362,36 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4784,
+     "target_name": "据点南12区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4782,
+     "target_name": "据点南10区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4791,
+     "target_name": "据点南19区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4775,
+     "target_name": "御龙南城",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
     }
    ]
   },
@@ -8206,6 +10495,36 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4785,
+     "target_name": "安肃镇",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4783,
+     "target_name": "据点南11区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4792,
+     "target_name": "永宁寨",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4776,
+     "target_name": "据点南4区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4785": {
@@ -8238,7 +10557,37 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4786,
+     "target_name": "据点南14区",
+     "pos_x": 377.12,
+     "pos_y": 413.63,
+     "pos_z": 204.2
+    },
+    {
+     "target_scene_id": 4784,
+     "target_name": "据点南12区",
+     "pos_x": 64.04,
+     "pos_y": 406.24,
+     "pos_z": 193.88
+    },
+    {
+     "target_scene_id": 4793,
+     "target_name": "据点南21区",
+     "pos_x": 214.89,
+     "pos_y": 412.28,
+     "pos_z": 45.34
+    },
+    {
+     "target_scene_id": 4777,
+     "target_name": "据点南5区",
+     "pos_x": 218.31,
+     "pos_y": 413.37,
+     "pos_z": 330.28
+    }
+   ]
   },
   "4786": {
    "scene_id": 4786,
@@ -8340,6 +10689,36 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4787,
+     "target_name": "顺安寨",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4785,
+     "target_name": "安肃镇",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4794,
+     "target_name": "据点南22区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4778,
+     "target_name": "据点南6区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4787": {
@@ -8372,7 +10751,37 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4788,
+     "target_name": "据点南16区",
+     "pos_x": 377.12,
+     "pos_y": 413.63,
+     "pos_z": 204.2
+    },
+    {
+     "target_scene_id": 4786,
+     "target_name": "据点南14区",
+     "pos_x": 64.04,
+     "pos_y": 406.24,
+     "pos_z": 193.88
+    },
+    {
+     "target_scene_id": 4795,
+     "target_name": "据点南23区",
+     "pos_x": 214.89,
+     "pos_y": 412.28,
+     "pos_z": 45.34
+    },
+    {
+     "target_scene_id": 4779,
+     "target_name": "断岳关",
+     "pos_x": 218.31,
+     "pos_y": 413.37,
+     "pos_z": 330.28
+    }
+   ]
   },
   "4788": {
    "scene_id": 4788,
@@ -8437,6 +10846,29 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4787,
+     "target_name": "顺安寨",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4796,
+     "target_name": "安全区",
+     "pos_x": 199.41,
+     "pos_y": 301.52,
+     "pos_z": 45.21
+    },
+    {
+     "target_scene_id": 4780,
+     "target_name": "据点南8区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
     }
    ]
   },
@@ -8516,6 +10948,22 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4747,
+     "target_name": "据点西23区",
+     "pos_x": 358.36,
+     "pos_y": 298.96,
+     "pos_z": 203.23
+    },
+    {
+     "target_scene_id": 4743,
+     "target_name": "据点西19区",
+     "pos_x": 211.7,
+     "pos_y": 306.34,
+     "pos_z": 328.9
+    }
    ]
   },
   "4747": {
@@ -8581,6 +11029,29 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4748,
+     "target_name": "据点西24区",
+     "pos_x": 371.92,
+     "pos_y": 307.58,
+     "pos_z": 215.13
+    },
+    {
+     "target_scene_id": 4746,
+     "target_name": "安全区",
+     "pos_x": 56.91,
+     "pos_y": 302.22,
+     "pos_z": 186.24
+    },
+    {
+     "target_scene_id": 4744,
+     "target_name": "广信寨",
+     "pos_x": 227.69,
+     "pos_y": 306.94,
+     "pos_z": 326.14
     }
    ]
   },
@@ -8660,6 +11131,15 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4747,
+     "target_name": "据点西23区",
+     "pos_x": 56.91,
+     "pos_y": 302.22,
+     "pos_z": 186.24
+    }
    ]
   },
   "4789": {
@@ -8738,6 +11218,22 @@
      "rewards": [],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4790,
+     "target_name": "石门镇",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4781,
+     "target_name": "据点南9区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4790": {
@@ -8770,7 +11266,30 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4791,
+     "target_name": "据点南19区",
+     "pos_x": 377.12,
+     "pos_y": 413.63,
+     "pos_z": 204.2
+    },
+    {
+     "target_scene_id": 4789,
+     "target_name": "据点南17区",
+     "pos_x": 64.04,
+     "pos_y": 406.24,
+     "pos_z": 193.88
+    },
+    {
+     "target_scene_id": 4782,
+     "target_name": "据点南10区",
+     "pos_x": 218.31,
+     "pos_y": 413.37,
+     "pos_z": 330.28
+    }
+   ]
   },
   "4791": {
    "scene_id": 4791,
@@ -8860,6 +11379,29 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4792,
+     "target_name": "永宁寨",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4790,
+     "target_name": "石门镇",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4783,
+     "target_name": "据点南11区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4792": {
@@ -8892,7 +11434,30 @@
    "offer_y": 1.0,
    "texture_width": 511,
    "texture_height": 511,
-   "resources": []
+   "resources": [],
+   "portals": [
+    {
+     "target_scene_id": 4793,
+     "target_name": "据点南21区",
+     "pos_x": 377.12,
+     "pos_y": 413.63,
+     "pos_z": 204.2
+    },
+    {
+     "target_scene_id": 4791,
+     "target_name": "据点南19区",
+     "pos_x": 64.04,
+     "pos_y": 406.24,
+     "pos_z": 193.88
+    },
+    {
+     "target_scene_id": 4784,
+     "target_name": "据点南12区",
+     "pos_x": 218.31,
+     "pos_y": 413.37,
+     "pos_z": 330.28
+    }
+   ]
   },
   "4793": {
    "scene_id": 4793,
@@ -8970,6 +11535,29 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4794,
+     "target_name": "据点南22区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4792,
+     "target_name": "永宁寨",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4785,
+     "target_name": "安肃镇",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4794": {
@@ -9035,6 +11623,29 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4795,
+     "target_name": "据点南23区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4793,
+     "target_name": "据点南21区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4786,
+     "target_name": "据点南14区",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
     }
    ]
   },
@@ -9126,6 +11737,29 @@
      ],
      "repeat": 1
     }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4796,
+     "target_name": "安全区",
+     "pos_x": 357.8,
+     "pos_y": 299.05,
+     "pos_z": 205.15
+    },
+    {
+     "target_scene_id": 4794,
+     "target_name": "据点南22区",
+     "pos_x": 55.07,
+     "pos_y": 301.43,
+     "pos_z": 177.75
+    },
+    {
+     "target_scene_id": 4787,
+     "target_name": "顺安寨",
+     "pos_x": 211.59,
+     "pos_y": 306.65,
+     "pos_z": 331.99
+    }
    ]
   },
   "4796": {
@@ -9202,6 +11836,22 @@
       }
      ],
      "repeat": 1
+    }
+   ],
+   "portals": [
+    {
+     "target_scene_id": 4795,
+     "target_name": "据点南23区",
+     "pos_x": 53.09,
+     "pos_y": 301.46,
+     "pos_z": 178.53
+    },
+    {
+     "target_scene_id": 4788,
+     "target_name": "据点南16区",
+     "pos_x": 211.1,
+     "pos_y": 306.34,
+     "pos_z": 328.83
     }
    ],
    "texture_fallback": "Map_Mini_changgui01"
