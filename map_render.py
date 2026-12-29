@@ -618,12 +618,13 @@ def render_longcheng_html(df, cities_df=None, show_labels=True, flip_y=True, can
   <span style="color:#64748b;font-size:11px;">滚轮缩放，按住拖动平移</span>
 </div>
 <div id="wrap"><div id="scroll"><canvas id="map"></canvas></div><div id="tip"></div></div>
-<div id="foot">红点=在线角色，蓝点=有效传送点；橙色=有帮会宣战，红色=交战中/受攻击，绿色=已有占领帮会；悬停地块可查看传送目标、城池状态、资源点、守卫、刷新时间与掉落。</div>
+<div id="foot">红点=在线角色，蓝点=有效传送点；交叉长剑=交战中/受攻击，银色十字盾=免战保护，橙色=有帮会宣战，绿色=已有占领帮会；悬停地块可查看传送目标、城池状态、资源点、守卫、刷新时间与掉落。</div>
 <script>
 const DATA = __PAYLOAD__;
 const canvas=document.getElementById('map'), ctx=canvas.getContext('2d'), tip=document.getElementById('tip');
 const scrollEl=document.getElementById('scroll');
 let img=null, hits=[], zoom=1, fitBase=700;
+let baseCanvas=null, baseCtx=null, animRunning=false, lastAnim=0;
 function applyZoom(){
   const px=Math.max(180, Math.round(fitBase*zoom));
   canvas.style.width=px+'px'; canvas.style.height=px+'px';
@@ -646,6 +647,91 @@ function cellAt(mx,my){
   const cw=DATA.size/DATA.cols, ch=DATA.size/DATA.rows;
   const col=Math.floor(mx/cw), row=Math.floor(my/ch);
   return DATA.cells.find(c=>c.col===col && c.row===row) || null;
+}
+function drawSword(ctx, cx, cy, angle, scale){
+  ctx.save(); ctx.translate(cx, cy); ctx.rotate(angle); ctx.scale(scale, scale);
+  const bg=ctx.createLinearGradient(-6,0,6,0);
+  bg.addColorStop(0,'#e2e8f0'); bg.addColorStop(0.5,'#ffffff'); bg.addColorStop(1,'#94a3b8');
+  ctx.beginPath(); ctx.moveTo(0,-27); ctx.lineTo(5,-18); ctx.lineTo(4,8);
+  ctx.lineTo(-4,8); ctx.lineTo(-5,-18); ctx.closePath();
+  ctx.fillStyle=bg; ctx.fill(); ctx.strokeStyle='#334155'; ctx.lineWidth=1.4; ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(0,-21); ctx.lineTo(0,4); ctx.strokeStyle='rgba(71,85,105,0.65)'; ctx.lineWidth=1; ctx.stroke();
+  const gg=ctx.createLinearGradient(-10,0,10,0);
+  gg.addColorStop(0,'#d97706'); gg.addColorStop(0.5,'#fbbf24'); gg.addColorStop(1,'#92400e');
+  ctx.fillStyle=gg; ctx.fillRect(-10,8,20,4); ctx.strokeStyle='#78350f'; ctx.lineWidth=1; ctx.strokeRect(-10,8,20,4);
+  ctx.fillStyle='#78350f'; ctx.fillRect(-2.5,12,5,11);
+  ctx.beginPath(); ctx.arc(0,25,3.8,0,Math.PI*2); ctx.fillStyle='#d97706'; ctx.fill(); ctx.strokeStyle='#78350f'; ctx.stroke();
+  ctx.restore();
+}
+function drawCrossSwords(ctx, cx, cy, t, scale){
+  ctx.save(); ctx.translate(cx, cy); ctx.scale(scale, scale);
+  const glow=ctx.createRadialGradient(0,0,2,0,0,30);
+  glow.addColorStop(0,'rgba(239,68,68,0.30)'); glow.addColorStop(1,'rgba(239,68,68,0)');
+  ctx.fillStyle=glow; ctx.beginPath(); ctx.arc(0,0,30,0,Math.PI*2); ctx.fill();
+  const swing=Math.sin(t*6.0)*0.14;
+  drawSword(ctx, -4, 0, -0.72 - swing, 1.0);
+  drawSword(ctx, 4, 0, 0.72 + swing, 1.0);
+  // 撞击火花
+  const burst=0.35 + 0.65*Math.abs(Math.sin(t*5.0));
+  for(let i=0;i<7;i++){
+    const ang=t*2.3 + i*0.897;
+    const len=4 + (i%3)*2 + burst*5;
+    const x1=Math.cos(ang)*3, y1=Math.sin(ang)*3;
+    const x2=Math.cos(ang)*(3+len), y2=Math.sin(ang)*(3+len);
+    ctx.strokeStyle=i%2?'rgba(253,224,71,'+(0.55+0.4*burst)+')':'rgba(251,146,60,'+(0.55+0.4*burst)+')';
+    ctx.lineWidth=1.7; ctx.lineCap='round';
+    ctx.beginPath(); ctx.moveTo(x1,y1); ctx.lineTo(x2,y2); ctx.stroke();
+    ctx.beginPath(); ctx.arc(x2+Math.cos(ang+0.7)*2, y2+Math.sin(ang+0.7)*2, 1.2, 0, Math.PI*2);
+    ctx.fillStyle='#fef08a'; ctx.fill();
+  }
+  ctx.restore();
+}
+function drawShield(ctx, cx, cy, scale){
+  ctx.save(); ctx.translate(cx, cy); ctx.scale(scale, scale);
+  ctx.shadowColor='rgba(15,23,42,0.35)'; ctx.shadowBlur=5; ctx.shadowOffsetY=2;
+  const sg=ctx.createLinearGradient(-20,-22,20,24);
+  sg.addColorStop(0,'#ffffff'); sg.addColorStop(0.35,'#e2e8f0'); sg.addColorStop(0.7,'#94a3b8'); sg.addColorStop(1,'#64748b');
+  ctx.beginPath();
+  ctx.moveTo(0,-23);
+  ctx.bezierCurveTo(7,-20,14,-19,20,-18);
+  ctx.lineTo(20,-2);
+  ctx.bezierCurveTo(20,12,10,20,0,25);
+  ctx.bezierCurveTo(-10,20,-20,12,-20,-2);
+  ctx.lineTo(-20,-18);
+  ctx.bezierCurveTo(-14,-19,-7,-20,0,-23);
+  ctx.closePath();
+  ctx.fillStyle=sg; ctx.fill();
+  ctx.shadowColor='transparent'; ctx.shadowBlur=0; ctx.shadowOffsetY=0;
+  ctx.strokeStyle='#475569'; ctx.lineWidth=2.2; ctx.stroke();
+  ctx.strokeStyle='rgba(255,255,255,0.75)'; ctx.lineWidth=1; ctx.stroke();
+  // 银色十字
+  ctx.fillStyle='#f8fafc'; ctx.strokeStyle='#64748b'; ctx.lineWidth=1.2;
+  ctx.fillRect(-4,-14,8,28); ctx.strokeRect(-4,-14,8,28);
+  ctx.fillRect(-12,-4,24,8); ctx.strokeRect(-12,-4,24,8);
+  ctx.fillStyle='rgba(255,255,255,0.85)'; ctx.fillRect(-1.5,-12,2,10);
+  ctx.restore();
+}
+function startAnim(){
+  if(animRunning) return;
+  animRunning=true; lastAnim=0;
+  requestAnimationFrame(animFrame);
+}
+function animFrame(now){
+  if(!animRunning) return;
+  requestAnimationFrame(animFrame);
+  if(now-lastAnim<55) return;
+  lastAnim=now;
+  const size=DATA.size;
+  ctx.clearRect(0,0,size,size);
+  if(baseCanvas) ctx.drawImage(baseCanvas,0,0);
+  const cw=size/DATA.cols, ch=size/DATA.rows, t=now/1000.0;
+  const sc=Math.max(0.75, cw/150.0);
+  DATA.cells.forEach((c)=>{
+    const st=c.status||{};
+    if(st.in_war){
+      drawCrossSwords(ctx, c.col*cw+cw/2, c.row*ch+ch/2, t, sc);
+    }
+  });
 }
 async function draw(){
   const size=DATA.size; canvas.width=size; canvas.height=size;
@@ -713,6 +799,9 @@ async function draw(){
       ctx.fillStyle='rgba(255,255,255,0.86)'; ctx.fillRect(x+4,y+ch-22,ow+6,17);
       ctx.fillStyle='#166534'; ctx.fillText(owner, x+6, y+ch-20);
     }
+    if(st.in_protect && !st.in_war){
+      drawShield(ctx, x+cw/2, y+ch/2, Math.max(0.70, cw/175.0));
+    }
     (c.portals||[]).forEach((pt)=>{
       const px=x+pt.x_frac*cw, py=y+pt.y_frac*ch;
       ctx.beginPath(); ctx.arc(px,py,6.0,0,Math.PI*2);
@@ -737,6 +826,14 @@ async function draw(){
     hits.push({sx,sy,p});
   });
   calcFit();
+  const size=DATA.size;
+  if(!baseCanvas){ baseCanvas=document.createElement('canvas'); baseCtx=baseCanvas.getContext('2d'); }
+  baseCanvas.width=size; baseCanvas.height=size;
+  baseCtx.clearRect(0,0,size,size);
+  baseCtx.drawImage(canvas,0,0);
+  if(DATA.cells.some((c)=>((c.status||{}).in_war))){
+    startAnim();
+  }
 }
 const zin=document.getElementById('zin'), zout=document.getElementById('zout');
 if(zin) zin.onclick=()=>{ zoom=Math.min(4, zoom*1.25); applyZoom(); };
