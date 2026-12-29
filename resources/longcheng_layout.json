@@ -151,11 +151,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -171,7 +171,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -183,7 +183,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -264,11 +264,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -353,11 +353,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -373,7 +373,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -509,11 +509,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -529,7 +529,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -541,7 +541,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -676,7 +676,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -689,11 +689,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -771,11 +771,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -791,7 +791,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -858,11 +858,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -1041,11 +1041,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -1191,7 +1191,7 @@
      "guard_name": "4级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 1
@@ -1204,11 +1204,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+36 零件+12",
+     "reward": "库银+108 零件+12",
      "rewards": [
       {
        "name": "库银",
-       "count": 36
+       "count": 108
       },
       {
        "name": "零件",
@@ -1224,7 +1224,7 @@
      "guard_name": "4级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -1236,7 +1236,7 @@
      "guard_name": "4级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -1385,7 +1385,7 @@
      "guard_name": "4级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 1
@@ -1398,11 +1398,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+36 零件+12",
+     "reward": "库银+108 零件+12",
      "rewards": [
       {
        "name": "库银",
-       "count": 36
+       "count": 108
       },
       {
        "name": "零件",
@@ -1418,7 +1418,7 @@
      "guard_name": "4级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -1430,7 +1430,7 @@
      "guard_name": "4级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -1518,11 +1518,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -1613,7 +1613,7 @@
      "guard_name": "4级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 1
@@ -1626,11 +1626,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+36 零件+12",
+     "reward": "库银+108 零件+12",
      "rewards": [
       {
        "name": "库银",
-       "count": 36
+       "count": 108
       },
       {
        "name": "零件",
@@ -1646,7 +1646,7 @@
      "guard_name": "4级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -1658,7 +1658,7 @@
      "guard_name": "4级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -1746,11 +1746,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -1951,7 +1951,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -1964,11 +1964,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -1984,7 +1984,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -2065,11 +2065,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -2085,7 +2085,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -2187,7 +2187,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -2211,7 +2211,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -2224,11 +2224,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -2306,11 +2306,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -2382,7 +2382,7 @@
      "guard_name": "5级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -2406,7 +2406,7 @@
      "guard_name": "5级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -2418,7 +2418,7 @@
      "guard_name": "5级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -2431,11 +2431,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+72 零件+15",
+     "reward": "库银+135 零件+15",
      "rewards": [
       {
        "name": "库银",
-       "count": 72
+       "count": 135
       },
       {
        "name": "零件",
@@ -2560,7 +2560,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -2573,11 +2573,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -2642,7 +2642,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -2666,7 +2666,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -2679,11 +2679,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -2760,7 +2760,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -2773,11 +2773,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -2793,7 +2793,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -2866,7 +2866,7 @@
      "guard_name": "4级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -2878,7 +2878,7 @@
      "guard_name": "4级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 1
@@ -2891,11 +2891,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+36 零件+12",
+     "reward": "库银+108 零件+12",
      "rewards": [
       {
        "name": "库银",
-       "count": 36
+       "count": 108
       },
       {
        "name": "零件",
@@ -2911,7 +2911,7 @@
      "guard_name": "4级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -2999,11 +2999,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -3088,11 +3088,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -3108,7 +3108,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -3182,11 +3182,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -3277,7 +3277,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -3290,11 +3290,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -3310,7 +3310,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -3371,7 +3371,7 @@
      "guard_name": "8级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -3395,7 +3395,7 @@
      "guard_name": "8级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -3407,7 +3407,7 @@
      "guard_name": "8级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -3420,11 +3420,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+120 零件+18",
+     "reward": "库银+162 零件+18",
      "rewards": [
       {
        "name": "库银",
-       "count": 120
+       "count": 162
       },
       {
        "name": "零件",
@@ -3489,7 +3489,7 @@
      "guard_name": "6级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -3513,7 +3513,7 @@
      "guard_name": "6级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -3525,7 +3525,7 @@
      "guard_name": "6级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -3538,11 +3538,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+84 零件+15",
+     "reward": "库银+135 零件+15",
      "rewards": [
       {
        "name": "库银",
-       "count": 84
+       "count": 135
       },
       {
        "name": "零件",
@@ -3607,7 +3607,7 @@
      "guard_name": "6级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -3631,7 +3631,7 @@
      "guard_name": "6级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -3643,7 +3643,7 @@
      "guard_name": "6级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -3656,11 +3656,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+84 零件+15",
+     "reward": "库银+135 零件+15",
      "rewards": [
       {
        "name": "库银",
-       "count": 84
+       "count": 135
       },
       {
        "name": "零件",
@@ -3739,7 +3739,7 @@
      "guard_name": "7级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -3763,7 +3763,7 @@
      "guard_name": "7级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -3775,7 +3775,7 @@
      "guard_name": "7级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -3788,11 +3788,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+96 零件+16",
+     "reward": "库银+144 零件+16",
      "rewards": [
       {
        "name": "库银",
-       "count": 96
+       "count": 144
       },
       {
        "name": "零件",
@@ -3857,7 +3857,7 @@
      "guard_name": "7级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -3881,7 +3881,7 @@
      "guard_name": "7级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -3893,7 +3893,7 @@
      "guard_name": "7级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -3906,11 +3906,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+96 零件+16",
+     "reward": "库银+144 零件+16",
      "rewards": [
       {
        "name": "库银",
-       "count": 96
+       "count": 144
       },
       {
        "name": "零件",
@@ -3988,11 +3988,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -4139,11 +4139,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -4159,7 +4159,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -4282,7 +4282,7 @@
      "guard_name": "4级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -4306,7 +4306,7 @@
      "guard_name": "4级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 1
@@ -4319,11 +4319,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+36 零件+12",
+     "reward": "库银+108 零件+12",
      "rewards": [
       {
        "name": "库银",
-       "count": 36
+       "count": 108
       },
       {
        "name": "零件",
@@ -4339,7 +4339,7 @@
      "guard_name": "4级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -4427,11 +4427,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -4447,7 +4447,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -4508,7 +4508,7 @@
      "guard_name": "5级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -4532,7 +4532,7 @@
      "guard_name": "5级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -4544,7 +4544,7 @@
      "guard_name": "5级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -4557,11 +4557,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+72 零件+15",
+     "reward": "库银+135 零件+15",
      "rewards": [
       {
        "name": "库银",
-       "count": 72
+       "count": 135
       },
       {
        "name": "零件",
@@ -4626,7 +4626,7 @@
      "guard_name": "10级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -4650,7 +4650,7 @@
      "guard_name": "10级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -4662,7 +4662,7 @@
      "guard_name": "10级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -4744,7 +4744,7 @@
      "guard_name": "8级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -4768,7 +4768,7 @@
      "guard_name": "8级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -4780,7 +4780,7 @@
      "guard_name": "8级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -4793,11 +4793,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+120 零件+18",
+     "reward": "库银+162 零件+18",
      "rewards": [
       {
        "name": "库银",
-       "count": 120
+       "count": 162
       },
       {
        "name": "零件",
@@ -4876,7 +4876,7 @@
      "guard_name": "9级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -4900,7 +4900,7 @@
      "guard_name": "9级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -4912,7 +4912,7 @@
      "guard_name": "9级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -4925,11 +4925,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+140 零件+19",
+     "reward": "库银+171 零件+19",
      "rewards": [
       {
        "name": "库银",
-       "count": 140
+       "count": 171
       },
       {
        "name": "零件",
@@ -4994,7 +4994,7 @@
      "guard_name": "7级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -5018,7 +5018,7 @@
      "guard_name": "7级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -5030,7 +5030,7 @@
      "guard_name": "7级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -5043,11 +5043,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+96 零件+16",
+     "reward": "库银+144 零件+16",
      "rewards": [
       {
        "name": "库银",
-       "count": 96
+       "count": 144
       },
       {
        "name": "零件",
@@ -5112,7 +5112,7 @@
      "guard_name": "5级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -5136,7 +5136,7 @@
      "guard_name": "5级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -5148,7 +5148,7 @@
      "guard_name": "5级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -5161,11 +5161,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+72 零件+15",
+     "reward": "库银+135 零件+15",
      "rewards": [
       {
        "name": "库银",
-       "count": 72
+       "count": 135
       },
       {
        "name": "零件",
@@ -5242,7 +5242,7 @@
      "guard_name": "4级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -5254,7 +5254,7 @@
      "guard_name": "4级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 1
@@ -5267,11 +5267,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+36 零件+12",
+     "reward": "库银+108 零件+12",
      "rewards": [
       {
        "name": "库银",
-       "count": 36
+       "count": 108
       },
       {
        "name": "零件",
@@ -5287,7 +5287,7 @@
      "guard_name": "4级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -5429,7 +5429,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -5442,11 +5442,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -5462,7 +5462,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -5543,11 +5543,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -5674,7 +5674,7 @@
      "guard_name": "6级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -5698,7 +5698,7 @@
      "guard_name": "6级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -5710,7 +5710,7 @@
      "guard_name": "6级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -5723,11 +5723,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+84 零件+15",
+     "reward": "库银+135 零件+15",
      "rewards": [
       {
        "name": "库银",
-       "count": 84
+       "count": 135
       },
       {
        "name": "零件",
@@ -5806,7 +5806,7 @@
      "guard_name": "8级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -5830,7 +5830,7 @@
      "guard_name": "8级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -5842,7 +5842,7 @@
      "guard_name": "8级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -5855,11 +5855,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+120 零件+18",
+     "reward": "库银+162 零件+18",
      "rewards": [
       {
        "name": "库银",
-       "count": 120
+       "count": 162
       },
       {
        "name": "零件",
@@ -6000,7 +6000,7 @@
      "guard_name": "8级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -6024,7 +6024,7 @@
      "guard_name": "8级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -6036,7 +6036,7 @@
      "guard_name": "8级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -6049,11 +6049,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+120 零件+18",
+     "reward": "库银+162 零件+18",
      "rewards": [
       {
        "name": "库银",
-       "count": 120
+       "count": 162
       },
       {
        "name": "零件",
@@ -6132,7 +6132,7 @@
      "guard_name": "6级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -6156,7 +6156,7 @@
      "guard_name": "6级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -6168,7 +6168,7 @@
      "guard_name": "6级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -6181,11 +6181,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+84 零件+15",
+     "reward": "库银+135 零件+15",
      "rewards": [
       {
        "name": "库银",
-       "count": 84
+       "count": 135
       },
       {
        "name": "零件",
@@ -6325,11 +6325,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -6420,7 +6420,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -6433,11 +6433,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -6453,7 +6453,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -6576,7 +6576,7 @@
      "guard_name": "4级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -6600,7 +6600,7 @@
      "guard_name": "4级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 1
@@ -6613,11 +6613,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+36 零件+12",
+     "reward": "库银+108 零件+12",
      "rewards": [
       {
        "name": "库银",
-       "count": 36
+       "count": 108
       },
       {
        "name": "零件",
@@ -6633,7 +6633,7 @@
      "guard_name": "4级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -6708,7 +6708,7 @@
      "guard_name": "5级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -6732,7 +6732,7 @@
      "guard_name": "5级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -6744,7 +6744,7 @@
      "guard_name": "5级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -6757,11 +6757,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+72 零件+15",
+     "reward": "库银+135 零件+15",
      "rewards": [
       {
        "name": "库银",
-       "count": 72
+       "count": 135
       },
       {
        "name": "零件",
@@ -6826,7 +6826,7 @@
      "guard_name": "7级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -6850,7 +6850,7 @@
      "guard_name": "7级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -6862,7 +6862,7 @@
      "guard_name": "7级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -6875,11 +6875,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+96 零件+16",
+     "reward": "库银+144 零件+16",
      "rewards": [
       {
        "name": "库银",
-       "count": 96
+       "count": 144
       },
       {
        "name": "零件",
@@ -6944,7 +6944,7 @@
      "guard_name": "9级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -6968,7 +6968,7 @@
      "guard_name": "9级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -6980,7 +6980,7 @@
      "guard_name": "9级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -6993,11 +6993,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+140 零件+19",
+     "reward": "库银+171 零件+19",
      "rewards": [
       {
        "name": "库银",
-       "count": 140
+       "count": 171
       },
       {
        "name": "零件",
@@ -7062,7 +7062,7 @@
      "guard_name": "8级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -7086,7 +7086,7 @@
      "guard_name": "8级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -7098,7 +7098,7 @@
      "guard_name": "8级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -7111,11 +7111,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+120 零件+18",
+     "reward": "库银+162 零件+18",
      "rewards": [
       {
        "name": "库银",
-       "count": 120
+       "count": 162
       },
       {
        "name": "零件",
@@ -7194,7 +7194,7 @@
      "guard_name": "10级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -7218,7 +7218,7 @@
      "guard_name": "10级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -7230,7 +7230,7 @@
      "guard_name": "10级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -7312,7 +7312,7 @@
      "guard_name": "5级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -7336,7 +7336,7 @@
      "guard_name": "5级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -7348,7 +7348,7 @@
      "guard_name": "5级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -7361,11 +7361,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+72 零件+15",
+     "reward": "库银+135 零件+15",
      "rewards": [
       {
        "name": "库银",
-       "count": 72
+       "count": 135
       },
       {
        "name": "零件",
@@ -7442,7 +7442,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -7455,11 +7455,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -7536,7 +7536,7 @@
      "guard_name": "4级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -7548,7 +7548,7 @@
      "guard_name": "4级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 1
@@ -7561,11 +7561,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+36 零件+12",
+     "reward": "库银+108 零件+12",
      "rewards": [
       {
        "name": "库银",
-       "count": 36
+       "count": 108
       },
       {
        "name": "零件",
@@ -7581,7 +7581,7 @@
      "guard_name": "4级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -7723,7 +7723,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -7736,11 +7736,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -7887,11 +7887,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -7963,7 +7963,7 @@
      "guard_name": "7级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -7987,7 +7987,7 @@
      "guard_name": "7级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -7999,7 +7999,7 @@
      "guard_name": "7级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -8012,11 +8012,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+96 零件+16",
+     "reward": "库银+144 零件+16",
      "rewards": [
       {
        "name": "库银",
-       "count": 96
+       "count": 144
       },
       {
        "name": "零件",
@@ -8081,7 +8081,7 @@
      "guard_name": "7级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -8105,7 +8105,7 @@
      "guard_name": "7级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -8117,7 +8117,7 @@
      "guard_name": "7级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -8130,11 +8130,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+96 零件+16",
+     "reward": "库银+144 零件+16",
      "rewards": [
       {
        "name": "库银",
-       "count": 96
+       "count": 144
       },
       {
        "name": "零件",
@@ -8199,7 +8199,7 @@
      "guard_name": "6级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -8223,7 +8223,7 @@
      "guard_name": "6级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -8235,7 +8235,7 @@
      "guard_name": "6级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -8248,11 +8248,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+84 零件+15",
+     "reward": "库银+135 零件+15",
      "rewards": [
       {
        "name": "库银",
-       "count": 84
+       "count": 135
       },
       {
        "name": "零件",
@@ -8331,7 +8331,7 @@
      "guard_name": "6级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -8355,7 +8355,7 @@
      "guard_name": "6级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -8367,7 +8367,7 @@
      "guard_name": "6级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -8380,11 +8380,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+84 零件+15",
+     "reward": "库银+135 零件+15",
      "rewards": [
       {
        "name": "库银",
-       "count": 84
+       "count": 135
       },
       {
        "name": "零件",
@@ -8449,7 +8449,7 @@
      "guard_name": "8级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -8473,7 +8473,7 @@
      "guard_name": "8级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -8485,7 +8485,7 @@
      "guard_name": "8级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -8498,11 +8498,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+120 零件+18",
+     "reward": "库银+162 零件+18",
      "rewards": [
       {
        "name": "库银",
-       "count": 120
+       "count": 162
       },
       {
        "name": "零件",
@@ -8579,7 +8579,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -8592,11 +8592,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -8612,7 +8612,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -8686,11 +8686,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -8781,7 +8781,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -8794,11 +8794,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -8876,11 +8876,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -8952,7 +8952,7 @@
      "guard_name": "4级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -8976,7 +8976,7 @@
      "guard_name": "4级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 1
@@ -8989,11 +8989,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+36 零件+12",
+     "reward": "库银+108 零件+12",
      "rewards": [
       {
        "name": "库银",
-       "count": 36
+       "count": 108
       },
       {
        "name": "零件",
@@ -9009,7 +9009,7 @@
      "guard_name": "4级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -9096,7 +9096,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -9109,11 +9109,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -9129,7 +9129,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -9203,11 +9203,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -9223,7 +9223,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -9235,7 +9235,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -9309,11 +9309,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -9329,7 +9329,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -9438,7 +9438,7 @@
      "guard_name": "5级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 2
@@ -9462,7 +9462,7 @@
      "guard_name": "5级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 2
@@ -9474,7 +9474,7 @@
      "guard_name": "5级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 2
@@ -9487,11 +9487,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+72 零件+15",
+     "reward": "库银+135 零件+15",
      "rewards": [
       {
        "name": "库银",
-       "count": 72
+       "count": 135
       },
       {
        "name": "零件",
@@ -9569,11 +9569,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -9658,11 +9658,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -9678,7 +9678,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -9690,7 +9690,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -9811,7 +9811,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -9824,11 +9824,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -9898,7 +9898,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -9911,11 +9911,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -9931,7 +9931,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -10122,11 +10122,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -10205,7 +10205,7 @@
      "guard_name": "4级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 1
@@ -10230,11 +10230,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+36 零件+12",
+     "reward": "库银+108 零件+12",
      "rewards": [
       {
        "name": "库银",
-       "count": 36
+       "count": 108
       },
       {
        "name": "零件",
@@ -10250,7 +10250,7 @@
      "guard_name": "4级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -10262,7 +10262,7 @@
      "guard_name": "4级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -10350,11 +10350,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -10433,7 +10433,7 @@
      "guard_name": "4级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 1
@@ -10458,11 +10458,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+36 零件+12",
+     "reward": "库银+108 零件+12",
      "rewards": [
       {
        "name": "库银",
-       "count": 36
+       "count": 108
       },
       {
        "name": "零件",
@@ -10478,7 +10478,7 @@
      "guard_name": "4级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -10490,7 +10490,7 @@
      "guard_name": "4级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -10627,7 +10627,7 @@
      "guard_name": "4级精英·赤龙卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "12:00-19:00",
+     "refresh": "12:00、19:00",
      "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
      "rewards": [],
      "repeat": 1
@@ -10652,11 +10652,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+36 零件+12",
+     "reward": "库银+108 零件+12",
      "rewards": [
       {
        "name": "库银",
-       "count": 36
+       "count": 108
       },
       {
        "name": "零件",
@@ -10672,7 +10672,7 @@
      "guard_name": "4级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -10684,7 +10684,7 @@
      "guard_name": "4级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -10834,11 +10834,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -11017,11 +11017,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -11093,7 +11093,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -11118,11 +11118,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -11193,11 +11193,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -11213,7 +11213,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -11329,7 +11329,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -11353,7 +11353,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -11366,11 +11366,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",
@@ -11497,7 +11497,7 @@
      "guard_name": "2级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -11522,11 +11522,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+16 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 16
+       "count": 90
       },
       {
        "name": "零件",
@@ -11611,11 +11611,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+8 零件+10",
+     "reward": "库银+90 零件+10",
      "rewards": [
       {
        "name": "库银",
-       "count": 8
+       "count": 90
       },
       {
        "name": "零件",
@@ -11687,7 +11687,7 @@
      "guard_name": "3级金币守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "10:00-17:00",
+     "refresh": "10:00、17:00",
      "reward": "赤龙币 + 金币",
      "rewards": [],
      "repeat": 1
@@ -11711,7 +11711,7 @@
      "guard_name": "3级宝箱守卫",
      "guard_count": 20,
      "total_amount": 2000,
-     "refresh": "11:00-18:00",
+     "refresh": "11:00、18:00",
      "reward": "赤龙币 + 概率奖励箱",
      "rewards": [],
      "repeat": 1
@@ -11724,11 +11724,11 @@
      "guard_count": 0,
      "total_amount": -1,
      "refresh": "全天",
-     "reward": "库银+24 零件+11",
+     "reward": "库银+99 零件+11",
      "rewards": [
       {
        "name": "库银",
-       "count": 24
+       "count": 99
       },
       {
        "name": "零件",

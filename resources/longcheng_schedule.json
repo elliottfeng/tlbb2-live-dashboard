@@ -10,8 +10,8 @@
    {
     "weekday": 5,
     "weekday_name": "周五",
-    "start": "19:00",
-    "end": "19:59"
+    "start": "18:00",
+    "end": "18:59"
    }
   ]
  },
@@ -26,8 +26,8 @@
    {
     "weekday": 5,
     "weekday_name": "周五",
-    "start": "21:00",
-    "end": "23:00"
+    "start": "19:00",
+    "end": "21:00"
    }
   ]
  },
@@ -43,7 +43,7 @@
     "weekday": 3,
     "weekday_name": "周三",
     "start": "06:00",
-    "end": "20:59"
+    "end": "19:59"
    }
   ]
  },
@@ -58,8 +58,8 @@
    {
     "weekday": 3,
     "weekday_name": "周三",
-    "start": "21:00",
-    "end": "22:00"
+    "start": "20:00",
+    "end": "21:00"
    }
   ]
  },
@@ -308,6 +308,100 @@
     "weekday_name": "周日",
     "start": "06:00",
     "end": "23:00"
+   }
+  ]
+ },
+ {
+  "id": 999,
+  "group_id": 4,
+  "event_type": 8,
+  "panel_type": 2,
+  "name": "精英赤龙卫",
+  "sort": 7,
+  "slots": [
+   {
+    "weekday": 1,
+    "weekday_name": "周一",
+    "start": "12:00",
+    "end": "13:00"
+   },
+   {
+    "weekday": 1,
+    "weekday_name": "周一",
+    "start": "19:00",
+    "end": "20:00"
+   },
+   {
+    "weekday": 2,
+    "weekday_name": "周二",
+    "start": "12:00",
+    "end": "13:00"
+   },
+   {
+    "weekday": 2,
+    "weekday_name": "周二",
+    "start": "19:00",
+    "end": "20:00"
+   },
+   {
+    "weekday": 3,
+    "weekday_name": "周三",
+    "start": "12:00",
+    "end": "13:00"
+   },
+   {
+    "weekday": 3,
+    "weekday_name": "周三",
+    "start": "19:00",
+    "end": "20:00"
+   },
+   {
+    "weekday": 4,
+    "weekday_name": "周四",
+    "start": "12:00",
+    "end": "13:00"
+   },
+   {
+    "weekday": 4,
+    "weekday_name": "周四",
+    "start": "19:00",
+    "end": "20:00"
+   },
+   {
+    "weekday": 5,
+    "weekday_name": "周五",
+    "start": "12:00",
+    "end": "13:00"
+   },
+   {
+    "weekday": 5,
+    "weekday_name": "周五",
+    "start": "19:00",
+    "end": "20:00"
+   },
+   {
+    "weekday": 6,
+    "weekday_name": "周六",
+    "start": "12:00",
+    "end": "13:00"
+   },
+   {
+    "weekday": 6,
+    "weekday_name": "周六",
+    "start": "19:00",
+    "end": "20:00"
+   },
+   {
+    "weekday": 7,
+    "weekday_name": "周日",
+    "start": "12:00",
+    "end": "13:00"
+   },
+   {
+    "weekday": 7,
+    "weekday_name": "周日",
+    "start": "19:00",
+    "end": "20:00"
    }
   ]
  }

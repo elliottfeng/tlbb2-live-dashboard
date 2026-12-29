@@ -230,9 +230,22 @@ def render_longcheng_calendar_html(sched_items):
             cls = 'cal-head' + (' today' if idx == today_idx else '')
             col_cls = 'cal-col' + (' today' if idx == today_idx else '')
             col_cards = []
+            is_resource = cards is resource_cards
             for rec in sorted(cards[wd].values(), key=lambda r: (r['sort'], r['name'])):
                 times = sorted(rec['times'])
-                time_html = '<br>'.join(html_lib.escape(t) for t in times)
+                if is_resource:
+                    starts = []
+                    for t in times:
+                        h = str(t).split('-')[0]
+                        try:
+                            label = f'{int(h.split(":")[0])}点'
+                        except Exception:
+                            label = h
+                        if label not in starts:
+                            starts.append(label)
+                    time_html = html_lib.escape('、'.join(starts))
+                else:
+                    time_html = '<br>'.join(html_lib.escape(t) for t in times)
                 col_cards.append(
                     '<div class="cal-card"><div class="cal-name">' + html_lib.escape(rec['name']) +
                     '</div><div class="cal-time">' + time_html + '</div></div>')
@@ -284,7 +297,7 @@ def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_la
             sched_items = []
     if sched_items:
         st.subheader('龙城争霸周历')
-        st_html(render_longcheng_calendar_html(sched_items), height=390, scrolling=False)
+        st_html(render_longcheng_calendar_html(sched_items), height=470, scrolling=False)
     cities_df = pd.DataFrame()
     cq = by_id.get('longcheng_cities')
     if cq:
