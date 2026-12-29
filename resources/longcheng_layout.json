@@ -35,7 +35,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 5,
+     "category": "出生点",
+     "resource_name": "出生点",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4702": {
    "scene_id": 4702,
@@ -66,7 +113,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4703": {
    "scene_id": 4703,
@@ -97,7 +203,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4704": {
    "scene_id": 4704,
@@ -128,7 +269,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4705": {
    "scene_id": 4705,
@@ -159,7 +347,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4706": {
    "scene_id": 4706,
@@ -190,7 +379,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4707": {
    "scene_id": 4707,
@@ -221,7 +469,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4708": {
    "scene_id": 4708,
@@ -252,7 +501,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4749": {
    "scene_id": 4749,
@@ -283,7 +579,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4750": {
    "scene_id": 4750,
@@ -314,7 +657,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4751": {
    "scene_id": 4751,
@@ -345,7 +723,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 5,
+     "category": "出生点",
+     "resource_name": "出生点",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4709": {
    "scene_id": 4709,
@@ -376,7 +801,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4710": {
    "scene_id": 4710,
@@ -407,7 +867,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4711": {
    "scene_id": 4711,
@@ -438,7 +899,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "4级赤龙矿",
+     "guard_name": "4级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "4级钨金矿",
+     "guard_name": "4级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+36 零件+12",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 36
+      },
+      {
+       "name": "零件",
+       "count": 12
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "4级金币矿",
+     "guard_name": "4级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "4级宝箱",
+     "guard_name": "4级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4712": {
    "scene_id": 4712,
@@ -469,7 +1001,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4713": {
    "scene_id": 4713,
@@ -500,7 +1033,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "4级赤龙矿",
+     "guard_name": "4级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "4级钨金矿",
+     "guard_name": "4级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+36 零件+12",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 36
+      },
+      {
+       "name": "零件",
+       "count": 12
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "4级金币矿",
+     "guard_name": "4级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "4级宝箱",
+     "guard_name": "4级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4714": {
    "scene_id": 4714,
@@ -531,7 +1135,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4715": {
    "scene_id": 4715,
@@ -562,7 +1201,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "4级赤龙矿",
+     "guard_name": "4级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "4级钨金矿",
+     "guard_name": "4级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+36 零件+12",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 36
+      },
+      {
+       "name": "零件",
+       "count": 12
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "4级金币矿",
+     "guard_name": "4级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "4级宝箱",
+     "guard_name": "4级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4716": {
    "scene_id": 4716,
@@ -593,7 +1303,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4752": {
    "scene_id": 4752,
@@ -624,7 +1369,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4753": {
    "scene_id": 4753,
@@ -655,7 +1401,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4754": {
    "scene_id": 4754,
@@ -686,7 +1433,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4717": {
    "scene_id": 4717,
@@ -717,7 +1523,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4718": {
    "scene_id": 4718,
@@ -748,7 +1601,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4719": {
    "scene_id": 4719,
@@ -779,7 +1633,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4720": {
    "scene_id": 4720,
@@ -810,7 +1723,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4721": {
    "scene_id": 4721,
@@ -841,7 +1789,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "5级钨金矿",
+     "guard_name": "5级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "5级赤龙矿",
+     "guard_name": "5级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "5级金币矿",
+     "guard_name": "5级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "5级宝箱",
+     "guard_name": "5级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+72 零件+15",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 72
+      },
+      {
+       "name": "零件",
+       "count": 15
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4722": {
    "scene_id": 4722,
@@ -872,7 +1891,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4723": {
    "scene_id": 4723,
@@ -903,7 +1923,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4724": {
    "scene_id": 4724,
@@ -934,7 +2001,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4755": {
    "scene_id": 4755,
@@ -965,7 +2091,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4756": {
    "scene_id": 4756,
@@ -996,7 +2181,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "4级赤龙矿",
+     "guard_name": "4级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "4级金币矿",
+     "guard_name": "4级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "4级钨金矿",
+     "guard_name": "4级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+36 零件+12",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 36
+      },
+      {
+       "name": "零件",
+       "count": 12
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "4级宝箱",
+     "guard_name": "4级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4757": {
    "scene_id": 4757,
@@ -1027,7 +2283,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4725": {
    "scene_id": 4725,
@@ -1058,7 +2349,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4726": {
    "scene_id": 4726,
@@ -1089,7 +2427,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4727": {
    "scene_id": 4727,
@@ -1120,7 +2493,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4797": {
    "scene_id": 4797,
@@ -1151,7 +2583,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "8级钨金矿",
+     "guard_name": "8级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "8级赤龙矿",
+     "guard_name": "8级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "8级金币矿",
+     "guard_name": "8级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "8级宝箱",
+     "guard_name": "8级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+120 零件+18",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 120
+      },
+      {
+       "name": "零件",
+       "count": 18
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4798": {
    "scene_id": 4798,
@@ -1182,7 +2685,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "6级钨金矿",
+     "guard_name": "6级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "6级赤龙矿",
+     "guard_name": "6级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "6级金币矿",
+     "guard_name": "6级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "6级宝箱",
+     "guard_name": "6级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+84 零件+15",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 84
+      },
+      {
+       "name": "零件",
+       "count": 15
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4799": {
    "scene_id": 4799,
@@ -1213,7 +2787,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "6级钨金矿",
+     "guard_name": "6级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "6级赤龙矿",
+     "guard_name": "6级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "6级金币矿",
+     "guard_name": "6级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "6级宝箱",
+     "guard_name": "6级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+84 零件+15",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 84
+      },
+      {
+       "name": "零件",
+       "count": 15
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4800": {
    "scene_id": 4800,
@@ -1244,7 +2889,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "7级钨金矿",
+     "guard_name": "7级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "7级赤龙矿",
+     "guard_name": "7级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "7级金币矿",
+     "guard_name": "7级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "7级宝箱",
+     "guard_name": "7级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+96 零件+16",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 96
+      },
+      {
+       "name": "零件",
+       "count": 16
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4801": {
    "scene_id": 4801,
@@ -1275,7 +2991,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "7级钨金矿",
+     "guard_name": "7级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "7级赤龙矿",
+     "guard_name": "7级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "7级金币矿",
+     "guard_name": "7级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "7级宝箱",
+     "guard_name": "7级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+96 零件+16",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 96
+      },
+      {
+       "name": "零件",
+       "count": 16
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4758": {
    "scene_id": 4758,
@@ -1306,7 +3093,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4759": {
    "scene_id": 4759,
@@ -1337,7 +3159,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4760": {
    "scene_id": 4760,
@@ -1368,7 +3191,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4728": {
    "scene_id": 4728,
@@ -1399,7 +3269,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4729": {
    "scene_id": 4729,
@@ -1430,7 +3301,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "4级金币矿",
+     "guard_name": "4级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "4级赤龙矿",
+     "guard_name": "4级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "4级钨金矿",
+     "guard_name": "4级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+36 零件+12",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 36
+      },
+      {
+       "name": "零件",
+       "count": 12
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "4级宝箱",
+     "guard_name": "4级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4730": {
    "scene_id": 4730,
@@ -1461,7 +3403,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4802": {
    "scene_id": 4802,
@@ -1492,7 +3481,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "5级钨金矿",
+     "guard_name": "5级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "5级赤龙矿",
+     "guard_name": "5级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "5级金币矿",
+     "guard_name": "5级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "5级宝箱",
+     "guard_name": "5级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+72 零件+15",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 72
+      },
+      {
+       "name": "零件",
+       "count": 15
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4803": {
    "scene_id": 4803,
@@ -1523,7 +3583,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "10级钨金矿",
+     "guard_name": "10级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "10级赤龙矿",
+     "guard_name": "10级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "10级金币矿",
+     "guard_name": "10级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "10级宝箱",
+     "guard_name": "10级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+180 零件+20",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 180
+      },
+      {
+       "name": "零件",
+       "count": 20
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4804": {
    "scene_id": 4804,
@@ -1554,7 +3685,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "8级钨金矿",
+     "guard_name": "8级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "8级赤龙矿",
+     "guard_name": "8级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "8级金币矿",
+     "guard_name": "8级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "8级宝箱",
+     "guard_name": "8级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+120 零件+18",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 120
+      },
+      {
+       "name": "零件",
+       "count": 18
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4805": {
    "scene_id": 4805,
@@ -1585,7 +3787,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "9级钨金矿",
+     "guard_name": "9级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "9级赤龙矿",
+     "guard_name": "9级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "9级金币矿",
+     "guard_name": "9级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "9级宝箱",
+     "guard_name": "9级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+140 零件+19",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 140
+      },
+      {
+       "name": "零件",
+       "count": 19
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4806": {
    "scene_id": 4806,
@@ -1616,7 +3889,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "7级钨金矿",
+     "guard_name": "7级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "7级赤龙矿",
+     "guard_name": "7级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "7级金币矿",
+     "guard_name": "7级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "7级宝箱",
+     "guard_name": "7级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+96 零件+16",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 96
+      },
+      {
+       "name": "零件",
+       "count": 16
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4761": {
    "scene_id": 4761,
@@ -1647,7 +3991,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "5级钨金矿",
+     "guard_name": "5级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "5级赤龙矿",
+     "guard_name": "5级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "5级金币矿",
+     "guard_name": "5级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "5级宝箱",
+     "guard_name": "5级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+72 零件+15",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 72
+      },
+      {
+       "name": "零件",
+       "count": 15
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4762": {
    "scene_id": 4762,
@@ -1678,7 +4093,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "4级赤龙矿",
+     "guard_name": "4级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "4级金币矿",
+     "guard_name": "4级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "4级钨金矿",
+     "guard_name": "4级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+36 零件+12",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 36
+      },
+      {
+       "name": "零件",
+       "count": 12
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "4级宝箱",
+     "guard_name": "4级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4763": {
    "scene_id": 4763,
@@ -1709,7 +4195,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4731": {
    "scene_id": 4731,
@@ -1740,7 +4227,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4732": {
    "scene_id": 4732,
@@ -1771,7 +4317,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4733": {
    "scene_id": 4733,
@@ -1802,7 +4383,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4807": {
    "scene_id": 4807,
@@ -1833,7 +4415,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "6级钨金矿",
+     "guard_name": "6级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "6级赤龙矿",
+     "guard_name": "6级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "6级金币矿",
+     "guard_name": "6级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "6级宝箱",
+     "guard_name": "6级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+84 零件+15",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 84
+      },
+      {
+       "name": "零件",
+       "count": 15
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4808": {
    "scene_id": 4808,
@@ -1864,7 +4517,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "8级钨金矿",
+     "guard_name": "8级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "8级赤龙矿",
+     "guard_name": "8级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "8级金币矿",
+     "guard_name": "8级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "8级宝箱",
+     "guard_name": "8级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+120 零件+18",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 120
+      },
+      {
+       "name": "零件",
+       "count": 18
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4809": {
    "scene_id": 4809,
@@ -1895,7 +4619,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4810": {
    "scene_id": 4810,
@@ -1926,7 +4651,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "8级钨金矿",
+     "guard_name": "8级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "8级赤龙矿",
+     "guard_name": "8级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "8级金币矿",
+     "guard_name": "8级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "8级宝箱",
+     "guard_name": "8级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+120 零件+18",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 120
+      },
+      {
+       "name": "零件",
+       "count": 18
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4811": {
    "scene_id": 4811,
@@ -1957,7 +4753,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "6级钨金矿",
+     "guard_name": "6级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "6级赤龙矿",
+     "guard_name": "6级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "6级金币矿",
+     "guard_name": "6级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "6级宝箱",
+     "guard_name": "6级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+84 零件+15",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 84
+      },
+      {
+       "name": "零件",
+       "count": 15
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4764": {
    "scene_id": 4764,
@@ -1988,7 +4855,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4765": {
    "scene_id": 4765,
@@ -2019,7 +4887,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4766": {
    "scene_id": 4766,
@@ -2050,7 +4953,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4734": {
    "scene_id": 4734,
@@ -2081,7 +5043,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4735": {
    "scene_id": 4735,
@@ -2112,7 +5075,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "4级金币矿",
+     "guard_name": "4级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "4级赤龙矿",
+     "guard_name": "4级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "4级钨金矿",
+     "guard_name": "4级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+36 零件+12",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 36
+      },
+      {
+       "name": "零件",
+       "count": 12
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "4级宝箱",
+     "guard_name": "4级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4736": {
    "scene_id": 4736,
@@ -2143,7 +5177,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "5级钨金矿",
+     "guard_name": "5级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "5级赤龙矿",
+     "guard_name": "5级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "5级金币矿",
+     "guard_name": "5级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "5级宝箱",
+     "guard_name": "5级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+72 零件+15",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 72
+      },
+      {
+       "name": "零件",
+       "count": 15
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4812": {
    "scene_id": 4812,
@@ -2174,7 +5279,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "7级钨金矿",
+     "guard_name": "7级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "7级赤龙矿",
+     "guard_name": "7级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "7级金币矿",
+     "guard_name": "7级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "7级宝箱",
+     "guard_name": "7级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+96 零件+16",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 96
+      },
+      {
+       "name": "零件",
+       "count": 16
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4813": {
    "scene_id": 4813,
@@ -2205,7 +5381,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "9级钨金矿",
+     "guard_name": "9级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "9级赤龙矿",
+     "guard_name": "9级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "9级金币矿",
+     "guard_name": "9级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "9级宝箱",
+     "guard_name": "9级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+140 零件+19",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 140
+      },
+      {
+       "name": "零件",
+       "count": 19
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4814": {
    "scene_id": 4814,
@@ -2236,7 +5483,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "8级钨金矿",
+     "guard_name": "8级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "8级赤龙矿",
+     "guard_name": "8级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "8级金币矿",
+     "guard_name": "8级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "8级宝箱",
+     "guard_name": "8级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+120 零件+18",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 120
+      },
+      {
+       "name": "零件",
+       "count": 18
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4815": {
    "scene_id": 4815,
@@ -2267,7 +5585,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "10级钨金矿",
+     "guard_name": "10级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "10级赤龙矿",
+     "guard_name": "10级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "10级金币矿",
+     "guard_name": "10级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "10级宝箱",
+     "guard_name": "10级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+180 零件+20",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 180
+      },
+      {
+       "name": "零件",
+       "count": 20
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4816": {
    "scene_id": 4816,
@@ -2298,7 +5687,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "5级钨金矿",
+     "guard_name": "5级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "5级赤龙矿",
+     "guard_name": "5级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "5级金币矿",
+     "guard_name": "5级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "5级宝箱",
+     "guard_name": "5级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+72 零件+15",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 72
+      },
+      {
+       "name": "零件",
+       "count": 15
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4767": {
    "scene_id": 4767,
@@ -2329,7 +5789,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4768": {
    "scene_id": 4768,
@@ -2360,7 +5867,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "4级赤龙矿",
+     "guard_name": "4级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "4级金币矿",
+     "guard_name": "4级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "4级钨金矿",
+     "guard_name": "4级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+36 零件+12",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 36
+      },
+      {
+       "name": "零件",
+       "count": 12
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "4级宝箱",
+     "guard_name": "4级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4769": {
    "scene_id": 4769,
@@ -2391,7 +5969,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4737": {
    "scene_id": 4737,
@@ -2422,7 +6001,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4738": {
    "scene_id": 4738,
@@ -2453,7 +6079,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4739": {
    "scene_id": 4739,
@@ -2484,7 +6111,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4817": {
    "scene_id": 4817,
@@ -2515,7 +6177,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "7级钨金矿",
+     "guard_name": "7级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "7级赤龙矿",
+     "guard_name": "7级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "7级金币矿",
+     "guard_name": "7级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "7级宝箱",
+     "guard_name": "7级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+96 零件+16",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 96
+      },
+      {
+       "name": "零件",
+       "count": 16
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4818": {
    "scene_id": 4818,
@@ -2546,7 +6279,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "7级钨金矿",
+     "guard_name": "7级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "7级赤龙矿",
+     "guard_name": "7级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "7级金币矿",
+     "guard_name": "7级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "7级宝箱",
+     "guard_name": "7级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+96 零件+16",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 96
+      },
+      {
+       "name": "零件",
+       "count": 16
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4819": {
    "scene_id": 4819,
@@ -2577,7 +6381,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "6级钨金矿",
+     "guard_name": "6级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "6级赤龙矿",
+     "guard_name": "6级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "6级金币矿",
+     "guard_name": "6级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "6级宝箱",
+     "guard_name": "6级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+84 零件+15",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 84
+      },
+      {
+       "name": "零件",
+       "count": 15
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4820": {
    "scene_id": 4820,
@@ -2608,7 +6483,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "6级钨金矿",
+     "guard_name": "6级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "6级赤龙矿",
+     "guard_name": "6级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "6级金币矿",
+     "guard_name": "6级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "6级宝箱",
+     "guard_name": "6级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+84 零件+15",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 84
+      },
+      {
+       "name": "零件",
+       "count": 15
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4821": {
    "scene_id": 4821,
@@ -2639,7 +6585,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "8级钨金矿",
+     "guard_name": "8级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "8级赤龙矿",
+     "guard_name": "8级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "8级金币矿",
+     "guard_name": "8级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "8级宝箱",
+     "guard_name": "8级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+120 零件+18",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 120
+      },
+      {
+       "name": "零件",
+       "count": 18
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4770": {
    "scene_id": 4770,
@@ -2670,7 +6687,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4771": {
    "scene_id": 4771,
@@ -2701,7 +6777,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4772": {
    "scene_id": 4772,
@@ -2732,7 +6843,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4740": {
    "scene_id": 4740,
@@ -2763,7 +6921,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4741": {
    "scene_id": 4741,
@@ -2794,7 +6987,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "4级金币矿",
+     "guard_name": "4级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "4级赤龙矿",
+     "guard_name": "4级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "4级钨金矿",
+     "guard_name": "4级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+36 零件+12",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 36
+      },
+      {
+       "name": "零件",
+       "count": 12
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "4级宝箱",
+     "guard_name": "4级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4742": {
    "scene_id": 4742,
@@ -2825,7 +7089,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4773": {
    "scene_id": 4773,
@@ -2856,7 +7179,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4774": {
    "scene_id": 4774,
@@ -2887,7 +7269,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4775": {
    "scene_id": 4775,
@@ -2918,7 +7347,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4776": {
    "scene_id": 4776,
@@ -2949,7 +7379,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "5级钨金矿",
+     "guard_name": "5级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "5级赤龙矿",
+     "guard_name": "5级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "5级金币矿",
+     "guard_name": "5级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "5级宝箱",
+     "guard_name": "5级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 2
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+72 零件+15",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 72
+      },
+      {
+       "name": "零件",
+       "count": 15
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4777": {
    "scene_id": 4777,
@@ -2980,7 +7481,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4778": {
    "scene_id": 4778,
@@ -3011,7 +7547,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4779": {
    "scene_id": 4779,
@@ -3042,7 +7637,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4780": {
    "scene_id": 4780,
@@ -3073,7 +7669,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4743": {
    "scene_id": 4743,
@@ -3104,7 +7747,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4744": {
    "scene_id": 4744,
@@ -3135,7 +7837,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4745": {
    "scene_id": 4745,
@@ -3166,7 +7869,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4781": {
    "scene_id": 4781,
@@ -3197,7 +7901,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4782": {
    "scene_id": 4782,
@@ -3228,7 +7967,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "4级钨金矿",
+     "guard_name": "4级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "4级赤龙矿",
+     "guard_name": "4级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+36 零件+12",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 36
+      },
+      {
+       "name": "零件",
+       "count": 12
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "4级金币矿",
+     "guard_name": "4级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "4级宝箱",
+     "guard_name": "4级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4783": {
    "scene_id": 4783,
@@ -3259,7 +8069,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4784": {
    "scene_id": 4784,
@@ -3290,7 +8135,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "4级钨金矿",
+     "guard_name": "4级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "4级赤龙矿",
+     "guard_name": "4级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+36 零件+12",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 36
+      },
+      {
+       "name": "零件",
+       "count": 12
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "4级金币矿",
+     "guard_name": "4级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "4级宝箱",
+     "guard_name": "4级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4785": {
    "scene_id": 4785,
@@ -3321,7 +8237,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4786": {
    "scene_id": 4786,
@@ -3352,7 +8269,78 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "钨金矿",
+     "resource_name": "4级钨金矿",
+     "guard_name": "4级精英·赤龙卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "12:00-19:00",
+     "reward": "赤龙币（更多）+ 个人钨金等稀有掉落",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "4级赤龙矿",
+     "guard_name": "4级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+36 零件+12",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 36
+      },
+      {
+       "name": "零件",
+       "count": 12
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "4级金币矿",
+     "guard_name": "4级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "4级宝箱",
+     "guard_name": "4级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4787": {
    "scene_id": 4787,
@@ -3383,7 +8371,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4788": {
    "scene_id": 4788,
@@ -3414,7 +8403,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4746": {
    "scene_id": 4746,
@@ -3445,7 +8469,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 5,
+     "category": "出生点",
+     "resource_name": "出生点",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4747": {
    "scene_id": 4747,
@@ -3476,7 +8547,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4748": {
    "scene_id": 4748,
@@ -3507,7 +8613,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4789": {
    "scene_id": 4789,
@@ -3538,7 +8691,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    }
+   ]
   },
   "4790": {
    "scene_id": 4790,
@@ -3569,7 +8769,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4791": {
    "scene_id": 4791,
@@ -3600,7 +8801,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4792": {
    "scene_id": 4792,
@@ -3631,7 +8891,8 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": []
   },
   "4793": {
    "scene_id": 4793,
@@ -3662,7 +8923,54 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "2级宝箱",
+     "guard_name": "2级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "2级赤龙矿",
+     "guard_name": "2级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 5
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+16 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 16
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4794": {
    "scene_id": 4794,
@@ -3693,7 +9001,42 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4795": {
    "scene_id": 4795,
@@ -3724,7 +9067,66 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_width": 511,
-   "texture_height": 511
+   "texture_height": 511,
+   "resources": [
+    {
+     "type": 4,
+     "category": "金币矿",
+     "resource_name": "3级金币矿",
+     "guard_name": "3级金币守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "10:00-17:00",
+     "reward": "赤龙币 + 金币",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "3级赤龙矿",
+     "guard_name": "3级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 4
+    },
+    {
+     "type": 3,
+     "category": "宝箱点",
+     "resource_name": "3级宝箱",
+     "guard_name": "3级宝箱守卫",
+     "guard_count": 20,
+     "total_amount": 2000,
+     "refresh": "11:00-18:00",
+     "reward": "赤龙币 + 概率奖励箱",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+24 零件+11",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 24
+      },
+      {
+       "name": "零件",
+       "count": 11
+      }
+     ],
+     "repeat": 1
+    }
+   ]
   },
   "4796": {
    "scene_id": 4796,
@@ -3755,6 +9157,53 @@
    "offer_x": 1.0,
    "offer_y": 1.0,
    "texture_missing": true,
+   "resources": [
+    {
+     "type": 8,
+     "category": "赤龙矿",
+     "resource_name": "1级赤龙矿",
+     "guard_name": "1级赤龙守卫",
+     "guard_count": 20,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "赤龙币",
+     "rewards": [],
+     "repeat": 6
+    },
+    {
+     "type": 5,
+     "category": "出生点",
+     "resource_name": "出生点",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "",
+     "rewards": [],
+     "repeat": 1
+    },
+    {
+     "type": 1,
+     "category": "战旗",
+     "resource_name": "战旗",
+     "guard_name": "",
+     "guard_count": 0,
+     "total_amount": -1,
+     "refresh": "全天",
+     "reward": "库银+8 零件+10",
+     "rewards": [
+      {
+       "name": "库银",
+       "count": 8
+      },
+      {
+       "name": "零件",
+       "count": 10
+      }
+     ],
+     "repeat": 1
+    }
+   ],
    "texture_fallback": "Map_Mini_changgui01"
   }
  }

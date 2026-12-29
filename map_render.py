@@ -515,7 +515,7 @@ def build_longcheng_payload(df, cities_df=None, flip_y=True):
             'scene_id': sid, 'col': int(c.get('col') or 0), 'row': int(c.get('row') or 0),
             'name': c.get('name') or '', 'city_type': int(c.get('city_type') or 0),
             'area_type': int(c.get('area_type') or 0), 'map_level': int(c.get('map_level') or 0),
-            'status': st,
+            'status': st, 'resources': c.get('resources') or [],
         })
     points = []
     if df is not None and not df.empty:
@@ -590,7 +590,7 @@ def render_longcheng_html(df, cities_df=None, show_labels=True, flip_y=True, can
   #scroll.dragging{cursor:grabbing;}
   canvas{border-radius:4px;cursor:crosshair;display:block;margin:0 auto;background:#eef2f7;user-select:none;}
   #tip{position:fixed;display:none;background:rgba(15,23,42,0.94);color:#fff;padding:6px 9px;border-radius:4px;
-       font-size:12px;line-height:1.55;pointer-events:none;z-index:9999;white-space:nowrap;}
+       font-size:12px;line-height:1.55;pointer-events:none;z-index:9999;white-space:normal;max-width:460px;}
   #foot{color:#64748b;font-size:11px;margin-top:4px;}
 </style>
 </head>
@@ -605,7 +605,7 @@ def render_longcheng_html(df, cities_df=None, show_labels=True, flip_y=True, can
   <span style="color:#64748b;font-size:11px;">滚轮缩放，按住拖动平移</span>
 </div>
 <div id="wrap"><div id="scroll"><canvas id="map"></canvas></div><div id="tip"></div></div>
-<div id="foot">红点为龙城争霸在线角色；橙色=有帮会宣战，红色=交战中/受攻击，绿色=已有占领帮会；悬停查看城池与角色详情。</div>
+<div id="foot">红点为龙城争霸在线角色；橙色=有帮会宣战，红色=交战中/受攻击，绿色=已有占领帮会；悬停地块可查看城池状态、资源点、守卫、刷新时间与掉落。</div>
 <script>
 const DATA = __PAYLOAD__;
 const canvas=document.getElementById('map'), ctx=canvas.getContext('2d'), tip=document.getElementById('tip');
@@ -756,6 +756,17 @@ canvas.addEventListener('mousemove',(e)=>{
     if(st.last_attack_time) lines.push('最近受攻击：'+st.last_attack_time);
     if(st.protect_end_time) lines.push('保护结束：'+st.protect_end_time);
     if(st.collected_at) lines.push('采集时间：'+st.collected_at);
+    if(cell.resources && cell.resources.length){
+      lines.push('—— 资源点 ——');
+      cell.resources.forEach((r)=>{
+        const label = (r.category && r.category !== r.resource_name) ? (r.category+'·'+r.resource_name) : (r.resource_name || r.category || '资源点');
+        let s = (r.repeat > 1 ? (r.repeat + '处 ') : '') + label;
+        if(r.guard_name) s += '｜' + r.guard_name + (r.guard_count ? '×' + r.guard_count + '/处' : '');
+        if(r.refresh && r.refresh !== '全天') s += '｜刷新 ' + r.refresh;
+        if(r.reward) s += '｜' + r.reward;
+        lines.push(s);
+      });
+    }
     tip.innerHTML=lines.map(x=>String(x).replace(/</g,'&lt;')).join('<br>');
   }
   tip.style.display='block'; tip.style.left=(e.clientX+14)+'px'; tip.style.top=(e.clientY+12)+'px';
