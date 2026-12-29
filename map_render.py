@@ -502,6 +502,7 @@ def build_longcheng_payload(df, cities_df=None, flip_y=True):
                 'declare_count': declare_count, 'declare_names': declares,
                 'last_attack_time': _ts_text(r.get('last_attack_time')),
                 'protect_end_time': _ts_text(r.get('protect_end_time')),
+                'protect_end_ts': int(r.get('protect_end_time') or 0) if str(r.get('protect_end_time') or '').replace('.', '', 1).isdigit() else 0,
                 'collected_at': _ts_text(r.get('collected_at')),
             }
     cell_payload = []
@@ -711,6 +712,29 @@ function drawShield(ctx, cx, cy, scale){
   ctx.fillStyle='rgba(255,255,255,0.85)'; ctx.fillRect(-1.5,-12,2,10);
   ctx.restore();
 }
+function fmtCountdown(sec){
+  sec=Math.max(0, Math.floor(sec));
+  const h=Math.floor(sec/3600), m=Math.floor((sec%3600)/60), s=sec%60;
+  const pad=(v)=>String(v).padStart(2,'0');
+  return h>0 ? h+':'+pad(m)+':'+pad(s) : pad(m)+':'+pad(s);
+}
+function drawProtectCountdown(ctx, cx, cy, sec, scale){
+  if(sec<=0) return;
+  const text=fmtCountdown(sec);
+  ctx.save();
+  ctx.font='bold 10px "Microsoft YaHei",sans-serif';
+  ctx.textAlign='center'; ctx.textBaseline='top';
+  const tw=ctx.measureText(text).width;
+  const bw=tw+10, bh=15;
+  const bx=cx-bw/2, by=cy+24*scale;
+  ctx.fillStyle='rgba(15,23,42,0.72)';
+  ctx.fillRect(bx,by,bw,bh);
+  ctx.strokeStyle='rgba(226,232,240,0.85)'; ctx.lineWidth=1;
+  ctx.strokeRect(bx+0.5,by+0.5,bw-1,bh-1);
+  ctx.fillStyle='#ffffff';
+  ctx.fillText(text, cx, by+2);
+  ctx.restore();
+}
 function startAnim(){
   if(animRunning) return;
   animRunning=true; lastAnim=0;
@@ -726,10 +750,14 @@ function animFrame(now){
   if(baseCanvas) ctx.drawImage(baseCanvas,0,0);
   const cw=size/DATA.cols, ch=size/DATA.rows, t=now/1000.0;
   const sc=Math.max(0.75, cw/150.0);
+  const nowSec=Date.now()/1000;
   DATA.cells.forEach((c)=>{
     const st=c.status||{};
+    const cx=c.col*cw+cw/2, cy=c.row*ch+ch/2;
     if(st.in_war){
-      drawCrossSwords(ctx, c.col*cw+cw/2, c.row*ch+ch/2, t, sc);
+      drawCrossSwords(ctx, cx, cy, t, sc);
+    }else if(st.in_protect && st.protect_end_ts>nowSec){
+      drawProtectCountdown(ctx, cx, cy, st.protect_end_ts-nowSec, Math.max(0.70, cw/175.0));
     }
   });
 }
@@ -799,7 +827,8 @@ async function draw(){
       ctx.fillStyle='rgba(255,255,255,0.86)'; ctx.fillRect(x+4,y+ch-22,ow+6,17);
       ctx.fillStyle='#166534'; ctx.fillText(owner, x+6, y+ch-20);
     }
-    if(st.in_protect && !st.in_war){
+    const nowSecDraw=Date.now()/1000;
+    if(st.in_protect && !st.in_war && !(st.protect_end_ts>0 && st.protect_end_ts<=nowSecDraw)){
       drawShield(ctx, x+cw/2, y+ch/2, Math.max(0.70, cw/175.0));
     }
     (c.portals||[]).forEach((pt)=>{
@@ -830,7 +859,11 @@ async function draw(){
   baseCanvas.width=size; baseCanvas.height=size;
   baseCtx.clearRect(0,0,size,size);
   baseCtx.drawImage(canvas,0,0);
-  if(DATA.cells.some((c)=>((c.status||{}).in_war))){
+  const nowSecStart=Date.now()/1000;
+  if(DATA.cells.some((c)=>{
+    const st=c.status||{};
+    return st.in_war || (st.in_protect && st.protect_end_ts>nowSecStart);
+  })){
     startAnim();
   }
 }
@@ -888,6 +921,10 @@ canvas.addEventListener('mousemove',(e)=>{
     if(st.state) lines.push('状态：'+st.state);
     if(st.last_attack_time) lines.push('最近受攻击：'+st.last_attack_time);
     if(st.protect_end_time) lines.push('保护结束：'+st.protect_end_time);
+    if(st.protect_end_ts){
+      const rem=st.protect_end_ts-Date.now()/1000;
+      lines.push(rem>0 ? ('保护剩余：'+fmtCountdown(rem)) : '保护已结束');
+    }
     if(st.collected_at) lines.push('采集时间：'+st.collected_at);
     if(cell.portals && cell.portals.length){
       lines.push('—— 传送点 ——');

@@ -339,9 +339,28 @@ def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_la
         elif cities_df.empty:
             st.info('暂无城池状态数据，请先运行采集助手的“龙城争霸”模块并同步。')
         else:
-            st.caption(f'城池状态 {len(cities_df)} 行（最新采集）')
-            st.dataframe(cities_df, width='stretch', hide_index=True, height=520,
-                         column_config=column_config_for(cities_df.columns))
+            import time as _time
+            status_df = cities_df.copy()
+            if 'protect_end_time' in status_df.columns:
+                now_ts = _time.time()
+                def _fmt_remaining(v):
+                    try:
+                        end = int(float(v or 0))
+                    except Exception:
+                        end = 0
+                    if end <= 0:
+                        return ''
+                    rem = int(end - now_ts)
+                    if rem <= 0:
+                        return '已结束'
+                    h, m, sec = rem // 3600, (rem % 3600) // 60, rem % 60
+                    return f'{h}:{m:02d}:{sec:02d}' if h > 0 else f'{m:02d}:{sec:02d}'
+                if '保护剩余' not in status_df.columns:
+                    pos = list(status_df.columns).index('protect_end_time') + 1
+                    status_df.insert(pos, '保护剩余', status_df['protect_end_time'].map(_fmt_remaining))
+            st.caption(f'城池状态 {len(status_df)} 行（最新采集）')
+            st.dataframe(status_df, width='stretch', hide_index=True, height=520,
+                         column_config=column_config_for(status_df.columns))
 
 def main():
     src = db.get_source_info()
