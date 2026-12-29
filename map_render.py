@@ -826,7 +826,6 @@ async function draw(){
     hits.push({sx,sy,p});
   });
   calcFit();
-  const size=DATA.size;
   if(!baseCanvas){ baseCanvas=document.createElement('canvas'); baseCtx=baseCanvas.getContext('2d'); }
   baseCanvas.width=size; baseCanvas.height=size;
   baseCtx.clearRect(0,0,size,size);
