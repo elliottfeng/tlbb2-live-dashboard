@@ -581,8 +581,14 @@ def render_longcheng_html(df, cities_df=None, show_labels=True, flip_y=True, can
 <style>
   body{margin:0;font-family:"Microsoft YaHei",Arial,sans-serif;background:#fff;}
   #head{font-weight:bold;color:#334155;margin-bottom:4px;font-size:13px;}
-  #wrap{position:relative;display:inline-block;max-width:100%;}
-  canvas{border-radius:4px;cursor:crosshair;width:100%;max-width:100%;height:auto;display:block;background:#eef2f7;}
+  #tools{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:5px;}
+  #tools button{padding:3px 9px;border:1px solid #cbd5e1;border-radius:4px;background:#f8fafc;cursor:pointer;font-size:12px;color:#1e293b;}
+  #tools button:hover{background:#e2e8f0;}
+  #zlabel{font-size:12px;color:#64748b;}
+  #wrap{position:relative;width:100%;}
+  #scroll{overflow:auto;max-height:calc(100vh - 145px);border:1px solid #e2e8f0;border-radius:4px;background:#eef2f7;cursor:grab;}
+  #scroll.dragging{cursor:grabbing;}
+  canvas{border-radius:4px;cursor:crosshair;display:block;margin:0 auto;background:#eef2f7;user-select:none;}
   #tip{position:fixed;display:none;background:rgba(15,23,42,0.94);color:#fff;padding:6px 9px;border-radius:4px;
        font-size:12px;line-height:1.55;pointer-events:none;z-index:9999;white-space:nowrap;}
   #foot{color:#64748b;font-size:11px;margin-top:4px;}
@@ -590,12 +596,33 @@ def render_longcheng_html(df, cities_df=None, show_labels=True, flip_y=True, can
 </head>
 <body>
 <div id="head"></div>
-<div id="wrap"><canvas id="map"></canvas><div id="tip"></div></div>
+<div id="tools">
+  <button id="zout">－ 缩小</button>
+  <button id="zin">＋ 放大</button>
+  <button id="zfit">适应窗口</button>
+  <button id="z100">原始尺寸</button>
+  <span id="zlabel">100%</span>
+  <span style="color:#64748b;font-size:11px;">滚轮缩放，按住拖动平移</span>
+</div>
+<div id="wrap"><div id="scroll"><canvas id="map"></canvas></div><div id="tip"></div></div>
 <div id="foot">红点为龙城争霸在线角色；橙色=有帮会宣战，红色=交战中/受攻击，绿色=已有占领帮会；悬停查看城池与角色详情。</div>
 <script>
 const DATA = __PAYLOAD__;
 const canvas=document.getElementById('map'), ctx=canvas.getContext('2d'), tip=document.getElementById('tip');
-let img=null, hits=[];
+const scrollEl=document.getElementById('scroll');
+let img=null, hits=[], zoom=1, fitBase=700;
+function applyZoom(){
+  const px=Math.max(180, Math.round(fitBase*zoom));
+  canvas.style.width=px+'px'; canvas.style.height=px+'px';
+  const lab=document.getElementById('zlabel');
+  if(lab) lab.textContent=Math.round(zoom*100)+'%';
+}
+function calcFit(){
+  const w=(scrollEl && scrollEl.clientWidth) || 800;
+  const h=Math.max(280, (window.innerHeight||900)-165);
+  fitBase=Math.max(220, Math.min(w,h));
+  applyZoom();
+}
 function loadImage(){
   return new Promise((resolve)=>{
     if(!DATA.image){resolve(null);return;}
@@ -672,7 +699,37 @@ async function draw(){
     }
     hits.push({sx,sy,p});
   });
+  calcFit();
 }
+const zin=document.getElementById('zin'), zout=document.getElementById('zout');
+if(zin) zin.onclick=()=>{ zoom=Math.min(4, zoom*1.25); applyZoom(); };
+if(zout) zout.onclick=()=>{ zoom=Math.max(0.35, zoom/1.25); applyZoom(); };
+const zfit=document.getElementById('zfit');
+if(zfit) zfit.onclick=()=>{ zoom=1; calcFit(); scrollEl.scrollLeft=0; scrollEl.scrollTop=0; };
+const z100=document.getElementById('z100');
+if(z100) z100.onclick=()=>{ zoom=Math.max(0.35, Math.min(4, 1400/Math.max(1,fitBase))); applyZoom(); };
+if(scrollEl){
+  scrollEl.addEventListener('wheel',(e)=>{
+    if(!e.ctrlKey && !e.metaKey && Math.abs(e.deltaY)<1) return;
+    e.preventDefault();
+    const old=zoom;
+    zoom=Math.max(0.35, Math.min(4, zoom*(e.deltaY<0?1.12:0.89)));
+    if(zoom!==old) applyZoom();
+  },{passive:false});
+  let drag=null;
+  scrollEl.addEventListener('mousedown',(e)=>{
+    if(e.button!==0) return;
+    drag={x:e.clientX,y:e.clientY,left:scrollEl.scrollLeft,top:scrollEl.scrollTop};
+    scrollEl.classList.add('dragging');
+  });
+  window.addEventListener('mousemove',(e)=>{
+    if(!drag) return;
+    scrollEl.scrollLeft=drag.left-(e.clientX-drag.x);
+    scrollEl.scrollTop=drag.top-(e.clientY-drag.y);
+  });
+  window.addEventListener('mouseup',()=>{ drag=null; scrollEl.classList.remove('dragging'); });
+}
+window.addEventListener('resize',calcFit);
 canvas.addEventListener('mousemove',(e)=>{
   const rect=canvas.getBoundingClientRect();
   const sx=canvas.width/rect.width, sy=canvas.height/rect.height;
