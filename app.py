@@ -197,7 +197,7 @@ def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip
 def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip_y):
     by_id = {q.get('id'): q for q in queries}
     sched_q = by_id.get('longcheng_schedule')
-    sched_rows = []
+    sched_items = []
     if sched_q:
         r = db.run_query(sched_q['sql'], limit=500)
         if r.get('ok') and not r['df'].empty:
@@ -206,18 +206,36 @@ def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_la
                     slots = json.loads(row.get('slots') or '[]')
                 except Exception:
                     slots = []
-                stxt = '、'.join(f"{x.get('weekday_name', '')} {x.get('start', '')}-{x.get('end', '')}" for x in slots)
-                sched_rows.append(f"{row.get('name', '')}：{stxt}")
-    if not sched_rows:
+                sched_items.append({'name': row.get('name') or '', 'slots': slots})
+    if not sched_items:
         try:
-            raw = json.load(open(HERE / 'resources' / 'longcheng_schedule.json', encoding='utf-8'))
-            for item in raw:
-                stxt = '、'.join(f"{x.get('weekday_name', '')} {x.get('start', '')}-{x.get('end', '')}" for x in item.get('slots') or [])
-                sched_rows.append(f"{item.get('name', '')}：{stxt}")
+            sched_items = json.load(open(HERE / 'resources' / 'longcheng_schedule.json', encoding='utf-8'))
         except Exception:
-            pass
+            sched_items = []
+    sched_rows = []
+    weekday_order = ['周一', '周二', '周三', '周四', '周五', '周六', '周日']
+    for item in sched_items or []:
+        grouped = {}
+        for x in item.get('slots') or []:
+            key = (x.get('start') or '', x.get('end') or '')
+            grouped.setdefault(key, []).append(x.get('weekday_name') or '')
+        for (start, end), days in sorted(grouped.items(), key=lambda kv: kv[0]):
+            seen = []
+            for d in weekday_order:
+                if d in days and d not in seen:
+                    seen.append(d)
+            for d in days:
+                if d and d not in seen:
+                    seen.append(d)
+            if seen == weekday_order:
+                day_text = '周一至周日'
+            else:
+                day_text = '、'.join(seen)
+            sched_rows.append({'活动': item.get('name') or '', '星期': day_text,
+                               '时间': f'{start}-{end}'})
     if sched_rows:
-        st.info('龙城争霸周历  ' + ' ｜ '.join(sched_rows))
+        st.subheader('龙城争霸周历')
+        st.dataframe(pd.DataFrame(sched_rows), width='stretch', hide_index=True, height=330)
     cities_df = pd.DataFrame()
     cq = by_id.get('longcheng_cities')
     if cq:
