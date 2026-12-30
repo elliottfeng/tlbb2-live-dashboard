@@ -392,27 +392,6 @@ canvas.addEventListener('mousemove',(e)=>{
   }
 });
 canvas.addEventListener('mouseleave',()=>{ tip.style.display='none'; });
-const detailCanvas=document.getElementById('detailCanvas');
-if(detailCanvas){
-  detailCanvas.addEventListener('mousemove',(e)=>{
-    const rect=detailCanvas.getBoundingClientRect();
-    const sx=detailCanvas.width/rect.width, sy=detailCanvas.height/rect.height;
-    const mx=(e.clientX-rect.left)*sx, my=(e.clientY-rect.top)*sy;
-    let best=null, bd=18;
-    for(const h of detailHits){ const d=Math.hypot(h.x-mx,h.y-my); if(d<bd){bd=d;best=h;} }
-    if(!best){ tip.style.display='none'; detailCanvas.style.cursor='default'; return; }
-    const p=best.p; let lines=[p.name];
-    if(p.guild) lines.push('帮会：'+p.guild);
-    if(p.profession_name) lines.push('职业：'+p.profession_name);
-    if(p.level) lines.push('等级：'+p.level);
-    if(p.scene_name) lines.push('地块：'+p.scene_name);
-    lines.push('坐标：X='+Number(p.pos_x).toFixed(1)+' Z='+Number(p.pos_z).toFixed(1));
-    tip.innerHTML=lines.map(x=>String(x).replace(/</g,'&lt;')).join('<br>');
-    tip.style.display='block'; tip.style.left=(e.clientX+14)+'px'; tip.style.top=(e.clientY+12)+'px';
-    detailCanvas.style.cursor='pointer';
-  });
-  detailCanvas.addEventListener('mouseleave',()=>{ tip.style.display='none'; });
-}
 drawTabs();
 drawScene();
 </script>
@@ -1128,6 +1107,32 @@ canvas.addEventListener('mousemove',(e)=>{
   canvas.style.cursor=best?'pointer':'help';
 });
 canvas.addEventListener('mouseleave',()=>{ tip.style.display='none'; });
+const detailCanvas=document.getElementById('detailCanvas');
+if(detailCanvas){
+  detailCanvas.addEventListener('mousemove',(e)=>{
+    const rect=detailCanvas.getBoundingClientRect();
+    const sx=detailCanvas.width/rect.width, sy=detailCanvas.height/rect.height;
+    const mx=(e.clientX-rect.left)*sx, my=(e.clientY-rect.top)*sy;
+    let best=null, bd=18;
+    for(const h of detailHits){ const d=Math.hypot(h.x-mx,h.y-my); if(d<bd){bd=d;best=h;} }
+    if(!best){ tip.style.display='none'; detailCanvas.style.cursor='default'; return; }
+    const p=best.p; let lines=[p.name];
+    if(p.guild) lines.push('帮会：'+p.guild);
+    if(p.profession_name) lines.push('职业：'+p.profession_name);
+    if(p.level) lines.push('等级：'+p.level);
+    if(p.scene_name) lines.push('地块：'+p.scene_name);
+    lines.push('坐标：X='+Number(p.pos_x).toFixed(1)+' Z='+Number(p.pos_z).toFixed(1));
+    tip.innerHTML=lines.map(x=>String(x).replace(/</g,'&lt;')).join('<br>');
+    tip.style.display='block';
+    let lx=e.clientX+14, ly=e.clientY+12;
+    const tw=tip.offsetWidth||240, th=tip.offsetHeight||80;
+    if(lx+tw>window.innerWidth-4) lx=e.clientX-tw-14;
+    if(ly+th>window.innerHeight-4) ly=e.clientY-th-12;
+    tip.style.left=Math.max(4,lx)+'px'; tip.style.top=Math.max(4,ly)+'px';
+    detailCanvas.style.cursor='pointer';
+  });
+  detailCanvas.addEventListener('mouseleave',()=>{ tip.style.display='none'; });
+}
 draw();
 </script>
 </body>
