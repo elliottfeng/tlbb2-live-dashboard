@@ -392,6 +392,27 @@ canvas.addEventListener('mousemove',(e)=>{
   }
 });
 canvas.addEventListener('mouseleave',()=>{ tip.style.display='none'; });
+const detailCanvas=document.getElementById('detailCanvas');
+if(detailCanvas){
+  detailCanvas.addEventListener('mousemove',(e)=>{
+    const rect=detailCanvas.getBoundingClientRect();
+    const sx=detailCanvas.width/rect.width, sy=detailCanvas.height/rect.height;
+    const mx=(e.clientX-rect.left)*sx, my=(e.clientY-rect.top)*sy;
+    let best=null, bd=18;
+    for(const h of detailHits){ const d=Math.hypot(h.x-mx,h.y-my); if(d<bd){bd=d;best=h;} }
+    if(!best){ tip.style.display='none'; detailCanvas.style.cursor='default'; return; }
+    const p=best.p; let lines=[p.name];
+    if(p.guild) lines.push('帮会：'+p.guild);
+    if(p.profession_name) lines.push('职业：'+p.profession_name);
+    if(p.level) lines.push('等级：'+p.level);
+    if(p.scene_name) lines.push('地块：'+p.scene_name);
+    lines.push('坐标：X='+Number(p.pos_x).toFixed(1)+' Z='+Number(p.pos_z).toFixed(1));
+    tip.innerHTML=lines.map(x=>String(x).replace(/</g,'&lt;')).join('<br>');
+    tip.style.display='block'; tip.style.left=(e.clientX+14)+'px'; tip.style.top=(e.clientY+12)+'px';
+    detailCanvas.style.cursor='pointer';
+  });
+  detailCanvas.addEventListener('mouseleave',()=>{ tip.style.display='none'; });
+}
 drawTabs();
 drawScene();
 </script>
@@ -669,7 +690,7 @@ const canvas=document.getElementById('map'), ctx=canvas.getContext('2d'), tip=do
 const scrollEl=document.getElementById('scroll');
 let img=null, hits=[], zoom=1, fitBase=700;
 let baseCanvas=null, baseCtx=null, animRunning=false, lastAnim=0;
-let selectedCell=null, dragMoved=0, detailImage=null;
+let selectedCell=null, dragMoved=0, detailImage=null, detailHits=[];
 function applyZoom(){
   const px=Math.max(180, Math.round(fitBase*zoom));
   canvas.style.width=px+'px'; canvas.style.height=px+'px';
@@ -787,6 +808,7 @@ function drawSelection(ctx, cw, ch){
 }
 function drawDetailOverlay(dc, c, size){
   const cols=DATA.cols, rows=DATA.rows;
+  detailHits=[];
   (c.portals||[]).forEach((pt)=>{
     const px=pt.x_frac*size, py=pt.y_frac*size;
     dc.beginPath(); dc.arc(px,py,9,0,Math.PI*2);
@@ -801,6 +823,7 @@ function drawDetailOverlay(dc, c, size){
   pts.forEach((p)=>{
     const fx=p.gx*cols-c.col, fy=p.gy*rows-c.row;
     const px=fx*size, py=fy*size;
+    detailHits.push({x:px, y:py, p:p});
     dc.beginPath(); dc.arc(px,py,9,0,Math.PI*2);
     dc.fillStyle='#ef4444'; dc.fill(); dc.lineWidth=3; dc.strokeStyle='#fff'; dc.stroke();
     if(DATA.showLabels && p.name){
