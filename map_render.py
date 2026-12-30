@@ -5,6 +5,7 @@ import json
 import base64
 import io
 import math
+import time
 from functools import lru_cache
 from pathlib import Path
 
@@ -510,7 +511,11 @@ def build_longcheng_payload(df, cities_df=None, flip_y=True):
             offer = str(r.get('offer_guild') or '')
             offer_server = str(r.get('offer_server') or '')
             in_war = _truthy(r.get('in_war'))
-            in_protect = _truthy(r.get('in_protect'))
+            try:
+                protect_end_ts = int(float(r.get('protect_end_time') or 0))
+            except Exception:
+                protect_end_ts = 0
+            in_protect = _truthy(r.get('in_protect')) or protect_end_ts > int(time.time())
             declare_count = int(r.get('declare_count') or 0)
             if not owner and not in_war and not in_protect and not declare_count and not offer:
                 continue
@@ -522,7 +527,7 @@ def build_longcheng_payload(df, cities_df=None, flip_y=True):
                 'declare_count': declare_count, 'declare_names': declares,
                 'last_attack_time': _ts_text(r.get('last_attack_time')),
                 'protect_end_time': _ts_text(r.get('protect_end_time')),
-                'protect_end_ts': int(r.get('protect_end_time') or 0) if str(r.get('protect_end_time') or '').replace('.', '', 1).isdigit() else 0,
+                'protect_end_ts': protect_end_ts,
                 'collected_at': _ts_text(r.get('collected_at')),
             }
     cell_payload = []
