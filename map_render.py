@@ -483,6 +483,16 @@ def _truthy(v):
     return str(v or '').strip().lower() in ('1', 'true', 'yes')
 
 
+LONGCHENG_POWER_COLORS = {
+    1: '#ff0000', 2: '#00ff00', 3: '#d0e4ff', 4: '#00dddd', 5: '#d900d1',
+    6: '#ffa500', 7: '#911f8d', 8: '#ff69b4', 9: '#a52a2a', 10: '#ffd700',
+    11: '#0068b3', 12: '#228b22', 13: '#7000c8', 14: '#ff7f50', 15: '#ffa6b6',
+    16: '#00fa9a', 17: '#cc87ff', 18: '#ff4500', 19: '#a800ff', 20: '#c71585',
+    21: '#ffe3c9', 22: '#dc143c', 23: '#98ff8d', 24: '#ffbf00', 25: '#fff61e',
+    26: '#ff6347', 27: '#7574b3', 28: '#3e4a88', 29: '#ff7370', 30: '#b1a7db',
+}
+
+
 def build_longcheng_payload(df, cities_df=None, flip_y=True):
     layout = load_longcheng_layout()
     cells = layout.get('cells') or {}
@@ -519,10 +529,16 @@ def build_longcheng_payload(df, cities_df=None, flip_y=True):
             declare_count = int(r.get('declare_count') or 0)
             if not owner and not in_war and not in_protect and not declare_count and not offer:
                 continue
+            try:
+                color_id = int(float(r.get('color_id') or 0))
+            except Exception:
+                color_id = 0
+            owner_color = LONGCHENG_POWER_COLORS.get(color_id) or '#16a34a'
             state = '受攻击' if in_war else ('免战中' if in_protect else ('已宣战' if (declare_count or offer) else '已占领'))
             status_by_scene[sid] = {
                 'state': state, 'in_war': in_war, 'in_protect': in_protect,
                 'owner_guild': owner, 'owner_server': owner_server,
+                'owner_color': owner_color, 'color_id': color_id,
                 'offer_guild': offer, 'offer_server': offer_server,
                 'declare_count': declare_count, 'declare_names': declares,
                 'last_attack_time': _ts_text(r.get('last_attack_time')),
@@ -667,7 +683,7 @@ def render_longcheng_html(df, cities_df=None, show_labels=True, flip_y=True, can
   </div>
 </div>
 <div id="tip"></div>
-<div id="foot">红点=在线角色，蓝点=有效传送点；交叉长剑=交战中/受攻击，银色十字盾=免战保护，橙色=有帮会宣战，绿色=已有占领帮会；点击左侧地块可在右侧查看该地图大图与详情。</div>
+<div id="foot">红点=在线角色，蓝点=有效传送点；交叉长剑=交战中/受攻击，银色十字盾=免战保护，橙色=有帮会宣战，彩色框=已有占领帮会（按帮会占领颜色，默认绿色）；点击左侧地块可在右侧查看该地图大图与详情。</div>
 <script>
 const DATA = __PAYLOAD__;
 const canvas=document.getElementById('map'), ctx=canvas.getContext('2d'), tip=document.getElementById('tip');
@@ -931,7 +947,7 @@ async function draw(){
       ctx.fillStyle='rgba(245,158,11,0.14)'; ctx.fillRect(x,y,cw,ch);
       ctx.strokeStyle='#f59e0b'; ctx.lineWidth=2; ctx.strokeRect(x+2,y+2,cw-4,ch-4);
     }else if(st.owner_guild){
-      ctx.strokeStyle='#16a34a'; ctx.lineWidth=2; ctx.strokeRect(x+2,y+2,cw-4,ch-4);
+      ctx.strokeStyle=st.owner_color || '#16a34a'; ctx.lineWidth=2; ctx.strokeRect(x+2,y+2,cw-4,ch-4);
     }else if(st.declare_count || st.offer_guild){
       ctx.strokeStyle='#f97316'; ctx.lineWidth=2; ctx.strokeRect(x+2,y+2,cw-4,ch-4);
     }
