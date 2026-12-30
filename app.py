@@ -330,7 +330,6 @@ def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_la
             st_html(html, height=960, scrolling=False)
             if not df.empty:
                 show_cols = [c for c in ['name', 'guild', 'profession_name', 'scene_name', 'query_time'] if c in df.columns]
-                st.subheader('龙城争霸在线角色')
                 stat_df = df.copy()
                 def _clean_text(v, default):
                     if v is None:
@@ -364,11 +363,12 @@ def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_la
                 top_df = pd.DataFrame(top_rows, columns=['地图名称', '人数', '帮会分布'])
                 left_col, right_col = st.columns([1.55, 1.0], gap='medium')
                 with left_col:
-                    st.dataframe(df[show_cols], width='stretch', hide_index=True, height=360,
+                    st.markdown('**龙城争霸在线角色**')
+                    st.dataframe(df[show_cols], width='stretch', hide_index=True, height=420,
                                  column_config=column_config_for(show_cols))
                 with right_col:
                     st.markdown('**人数最多地图 Top 10**')
-                    st.dataframe(top_df, width='stretch', hide_index=True, height=360,
+                    st.dataframe(top_df, width='stretch', hide_index=True, height=420,
                                  column_config=column_config_for(top_df.columns))
     with tab_status:
         if cities_err:
@@ -410,6 +410,26 @@ def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_la
                                      ('collected_at', '采集时间')):
                 if src_col in status_df.columns and dst_col not in status_df.columns:
                     status_df[dst_col] = status_df[src_col].map(_fmt_utc8)
+            if 'declare_guilds' in status_df.columns:
+                import json as _json
+                def _fmt_declares(v):
+                    if v is None:
+                        return ''
+                    try:
+                        arr = _json.loads(v) if isinstance(v, str) else v
+                    except Exception:
+                        return str(v)
+                    if not isinstance(arr, list):
+                        return ''
+                    names = []
+                    for x in arr:
+                        if isinstance(x, dict):
+                            nm = x.get('name') or x.get('short_name') or x.get('guid')
+                            if nm not in names:
+                                names.append(nm)
+                    return '、'.join(str(x) for x in names if x)
+                status_df['宣战帮会'] = status_df['declare_guilds'].map(_fmt_declares)
+            status_df = status_df.drop(columns=['city_id', 'declare_guild_guids', 'declare_guilds', 'collected_at'], errors='ignore')
             st.caption(f'城池状态 {len(status_df)} 行（最新采集）')
             st.dataframe(status_df, width='stretch', hide_index=True, height=520,
                          column_config=column_config_for(status_df.columns))

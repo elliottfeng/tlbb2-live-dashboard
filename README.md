@@ -1,6 +1,7 @@
 # 天龙八部2 实时看板 / 在线位置地图（Streamlit）
 
 数据流：本地桌面采集助手 → 本地 `live_data.db` → `remote_sync.py` 定时同步到 Supabase PostgreSQL → Streamlit Cloud 只读展示。
+核心同步表包含 `sword_teams`、`sword_team_members`（拭剑天下队伍/成员）；表结构变化会自动补齐，首次同步运行 `--once` 或桌面“立即同步”即可，无需 `--init`。
 
 ## 1. Supabase 初始化与同步
 
