@@ -253,11 +253,12 @@ def render_maps_html(df, show_labels=True, flip_y=True, canvas_size=720):
 <meta charset="utf-8">
 <style>
   body{margin:0;font-family:"Microsoft YaHei",Arial,sans-serif;background:#ffffff;}
-  #tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;}
-  .tab{padding:5px 10px;border:1px solid #cbd5e1;border-radius:4px;background:#f8fafc;cursor:pointer;font-size:13px;}
-  .tab.active{background:#2563eb;color:#fff;border-color:#2563eb;}
+  #navbar{display:flex;align-items:center;gap:5px;margin-bottom:4px;}
+  #sceneSelect{flex:1;min-width:0;padding:5px 8px;border:1px solid #cbd5e1;border-radius:4px;font-size:13px;background:#fff;color:#0f172a;}
+  .navbtn{padding:5px 8px;border:1px solid #cbd5e1;border-radius:4px;background:#f8fafc;cursor:pointer;font-size:12px;color:#0f172a;}
+  .navbtn:hover{background:#e2e8f0;}
+  #sceneCount{font-size:12px;color:#64748b;white-space:nowrap;}
   #head{font-weight:bold;color:#334155;margin-bottom:2px;font-size:13px;line-height:1.3;}
-  #tabs{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:4px;}
   #wrap{position:relative;display:block;}
   canvas{border-radius:4px;cursor:crosshair;width:100%;max-width:640px;height:auto;display:block;}
   #tip{position:fixed;display:none;background:rgba(15,23,42,0.92);color:#fff;padding:6px 9px;border-radius:4px;
@@ -267,7 +268,12 @@ def render_maps_html(df, show_labels=True, flip_y=True, canvas_size=720):
 </head>
 <body>
 <div id="head"></div>
-<div id="tabs"></div>
+<div id="navbar">
+  <button class="navbtn" id="prevScene" title="上一个场景">◀</button>
+  <select id="sceneSelect"></select>
+  <button class="navbtn" id="nextScene" title="下一个场景">▶</button>
+  <span id="sceneCount"></span>
+</div>
 <div id="wrap"><canvas id="map"></canvas><div id="tip"></div></div>
 <div id="foot">红点为角色位置；鼠标悬停红点查看详情；同坐标多人有微小偏移。</div>
 <script>
@@ -287,17 +293,30 @@ function loadImage(scene){
     im.src = scene.image;
   });
 }
+function updateNav(){
+  const sel=document.getElementById('sceneSelect');
+  const cnt=document.getElementById('sceneCount');
+  if(sel) sel.value=String(cur);
+  if(cnt) cnt.textContent=(cur+1)+' / '+DATA.scenes.length;
+}
 function drawTabs(){
-  const tabs=document.getElementById('tabs');
-  tabs.innerHTML='';
-  if(DATA.scenes.length<=1){ tabs.style.display='none'; return; }
+  const bar=document.getElementById('navbar');
+  const sel=document.getElementById('sceneSelect');
+  if(!sel || !bar) return;
+  sel.innerHTML='';
+  if(DATA.scenes.length<=1){ bar.style.display='none'; return; }
   DATA.scenes.forEach((s,i)=>{
-    const d=document.createElement('div');
-    d.className='tab'+(i===cur?' active':'');
-    d.textContent=s.scene_name+' · '+s.line_label+' ['+s.scene_id+'] ('+s.points.length+')';
-    d.onclick=()=>{ cur=i; drawTabs(); drawScene(); };
-    tabs.appendChild(d);
+    const opt=document.createElement('option');
+    opt.value=String(i);
+    opt.textContent=s.scene_name+' · '+s.line_label+' ['+s.scene_id+'] ('+s.points.length+')';
+    sel.appendChild(opt);
   });
+  sel.onchange=()=>{ cur=parseInt(sel.value,10)||0; updateNav(); drawScene(); };
+  const prevBtn=document.getElementById('prevScene');
+  const nextBtn=document.getElementById('nextScene');
+  if(prevBtn) prevBtn.onclick=()=>{ if(cur>0){ cur--; updateNav(); drawScene(); } };
+  if(nextBtn) nextBtn.onclick=()=>{ if(cur<DATA.scenes.length-1){ cur++; updateNav(); drawScene(); } };
+  updateNav();
 }
 async function drawScene(){
   const S = DATA.scenes[cur]; currentScene = S;
