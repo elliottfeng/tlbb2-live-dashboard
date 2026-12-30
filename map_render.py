@@ -550,6 +550,7 @@ def build_longcheng_payload(df, cities_df=None, flip_y=True):
             'name': c.get('name') or '', 'city_type': int(c.get('city_type') or 0),
             'area_type': int(c.get('area_type') or 0), 'map_level': int(c.get('map_level') or 0),
             'status': st, 'resources': c.get('resources') or [], 'portals': portals,
+            'texture': c.get('texture') or '',
         })
     points = []
     if df is not None and not df.empty:
@@ -595,9 +596,16 @@ def build_longcheng_payload(df, cities_df=None, flip_y=True):
                 p['ox'] = ox; p['oy'] = oy
                 points.append(p)
     img_uri = _longcheng_data_uri()
+    textures = {}
+    for sid_s, c in cells.items():
+        tex = c.get('texture')
+        if tex and tex not in textures:
+            uri = _map_data_uri(tex)
+            if uri:
+                textures[tex] = uri
     return {
         'cols': cols, 'rows': rows, 'cells': cell_payload, 'points': points,
-        'image': img_uri, 'has_image': bool(img_uri),
+        'image': img_uri, 'has_image': bool(img_uri), 'textures': textures,
     }
 
 
@@ -626,6 +634,13 @@ def render_longcheng_html(df, cities_df=None, show_labels=True, flip_y=True, can
   #tip{position:fixed;display:none;background:rgba(15,23,42,0.94);color:#fff;padding:6px 9px;border-radius:4px;
        font-size:12px;line-height:1.55;pointer-events:none;z-index:9999;white-space:normal;max-width:460px;}
   #foot{color:#64748b;font-size:11px;margin-top:4px;}
+  #main{display:flex;gap:10px;align-items:flex-start;}
+  #leftPane{flex:1.2;min-width:0;}
+  #rightPane{flex:0.8;min-width:260px;max-width:560px;}
+  #detailHead{font-weight:bold;color:#334155;font-size:13px;margin-bottom:4px;}
+  #detailCanvas{width:100%;height:auto;display:block;border:1px solid #e2e8f0;border-radius:4px;background:#eef2f7;}
+  #detailInfo{font-size:12px;color:#334155;line-height:1.55;margin-top:6px;max-height:230px;overflow:auto;}
+  @media (max-width:760px){#main{flex-direction:column;}#rightPane{max-width:none;width:100%;}}
 </style>
 </head>
 <body>
@@ -638,14 +653,23 @@ def render_longcheng_html(df, cities_df=None, show_labels=True, flip_y=True, can
   <span id="zlabel">100%</span>
   <span style="color:#64748b;font-size:11px;">滚轮缩放，按住拖动平移</span>
 </div>
-<div id="wrap"><div id="scroll"><canvas id="map"></canvas></div><div id="tip"></div></div>
-<div id="foot">红点=在线角色，蓝点=有效传送点；交叉长剑=交战中/受攻击，银色十字盾=免战保护，橙色=有帮会宣战，绿色=已有占领帮会；悬停地块可查看传送目标、城池状态、资源点、守卫、刷新时间与掉落。</div>
+<div id="main">
+  <div id="leftPane"><div id="wrap"><div id="scroll"><canvas id="map"></canvas></div></div></div>
+  <div id="rightPane">
+    <div id="detailHead">点击左侧地块查看单张地图</div>
+    <canvas id="detailCanvas"></canvas>
+    <div id="detailInfo"></div>
+  </div>
+</div>
+<div id="tip"></div>
+<div id="foot">红点=在线角色，蓝点=有效传送点；交叉长剑=交战中/受攻击，银色十字盾=免战保护，橙色=有帮会宣战，绿色=已有占领帮会；点击左侧地块可在右侧查看该地图大图与详情。</div>
 <script>
 const DATA = __PAYLOAD__;
 const canvas=document.getElementById('map'), ctx=canvas.getContext('2d'), tip=document.getElementById('tip');
 const scrollEl=document.getElementById('scroll');
 let img=null, hits=[], zoom=1, fitBase=700;
 let baseCanvas=null, baseCtx=null, animRunning=false, lastAnim=0;
+let selectedCell=null, dragMoved=0, detailImage=null;
 function applyZoom(){
   const px=Math.max(180, Math.round(fitBase*zoom));
   canvas.style.width=px+'px'; canvas.style.height=px+'px';
@@ -755,6 +779,104 @@ function drawProtectCountdown(ctx, cx, cy, sec, scale){
   ctx.fillText(text, cx, by+2);
   ctx.restore();
 }
+function drawSelection(ctx, cw, ch){
+  if(!selectedCell) return;
+  const x=selectedCell.col*cw, y=selectedCell.row*ch;
+  ctx.fillStyle='rgba(250,204,21,0.12)'; ctx.fillRect(x+3,y+3,cw-6,ch-6);
+  ctx.strokeStyle='#facc15'; ctx.lineWidth=4; ctx.strokeRect(x+3,y+3,cw-6,ch-6);
+}
+function drawDetailOverlay(dc, c, size){
+  const cols=DATA.cols, rows=DATA.rows;
+  (c.portals||[]).forEach((pt)=>{
+    const px=pt.x_frac*size, py=pt.y_frac*size;
+    dc.beginPath(); dc.arc(px,py,9,0,Math.PI*2);
+    dc.fillStyle='#2563eb'; dc.fill(); dc.lineWidth=4; dc.strokeStyle='#fff'; dc.stroke();
+    dc.font='bold 15px "Microsoft YaHei",sans-serif'; dc.textAlign='left'; dc.textBaseline='top';
+    const label=(pt.target_name||String(pt.target_scene_id));
+    const tw=dc.measureText(label).width;
+    dc.fillStyle='rgba(255,255,255,0.88)'; dc.fillRect(px+11,py-11,tw+8,20);
+    dc.fillStyle='#1d4ed8'; dc.fillText(label,px+15,py-9);
+  });
+  const pts=DATA.points.filter((p)=>p.scene_id===c.scene_id);
+  pts.forEach((p)=>{
+    const fx=p.gx*cols-c.col, fy=p.gy*rows-c.row;
+    const px=fx*size, py=fy*size;
+    dc.beginPath(); dc.arc(px,py,9,0,Math.PI*2);
+    dc.fillStyle='#ef4444'; dc.fill(); dc.lineWidth=3; dc.strokeStyle='#fff'; dc.stroke();
+    if(DATA.showLabels && p.name){
+      dc.font='bold 15px "Microsoft YaHei",sans-serif'; dc.textAlign='left'; dc.textBaseline='top';
+      const tw=dc.measureText(p.name).width;
+      let tx=px+12, ty=py-10;
+      if(tx+tw+8>size){ tx=px-tw-12; }
+      dc.fillStyle='rgba(255,255,255,0.9)'; dc.fillRect(tx-2,ty-2,tw+6,20);
+      dc.fillStyle='#111827'; dc.fillText(p.name,tx+1,ty);
+    }
+  });
+}
+function _esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function drawDetail(){
+  const head=document.getElementById('detailHead'), info=document.getElementById('detailInfo'), dcv=document.getElementById('detailCanvas');
+  if(!head || !info || !dcv) return;
+  const c=selectedCell;
+  const dc=dcv.getContext('2d');
+  const size=700;
+  if(!c){
+    head.textContent='点击左侧地块查看单张地图';
+    info.innerHTML=''; dcv.width=size; dcv.height=size;
+    dc.fillStyle='#eef2f7'; dc.fillRect(0,0,size,size);
+    return;
+  }
+  head.textContent=c.name+'（场景 '+c.scene_id+'）';
+  dcv.width=size; dcv.height=size;
+  const paint=(im)=>{
+    dc.clearRect(0,0,size,size);
+    if(im){ dc.drawImage(im,0,0,size,size); }
+    else { dc.fillStyle='#eef2f7'; dc.fillRect(0,0,size,size);
+      dc.strokeStyle='#cbd5e1'; dc.lineWidth=1;
+      for(let i=1;i<8;i++){ const v=i*size/8; dc.beginPath(); dc.moveTo(v,0); dc.lineTo(v,size); dc.stroke(); dc.beginPath(); dc.moveTo(0,v); dc.lineTo(size,v); dc.stroke(); }
+    }
+    drawDetailOverlay(dc,c,size);
+  };
+  const tex=c.texture || '';
+  const uri=DATA.textures && DATA.textures[tex];
+  if(uri){
+    if(detailImage && detailImage.tex===tex){ paint(detailImage.im); }
+    else {
+      const im=new Image();
+      im.onload=()=>{ detailImage={tex:tex,im:im}; if(selectedCell===c) paint(im); };
+      im.onerror=()=>{ if(selectedCell===c) paint(null); };
+      im.src=uri; paint(null);
+    }
+  } else { paint(null); }
+  const st=c.status||{};
+  const lines=[];
+  if(c.city_type>0) lines.push('城池等级：'+({1:'关隘',2:'初级城',3:'高级城',4:'龙城'}[c.city_type]||c.city_type));
+  if(st.owner_guild) lines.push('占领方：'+_esc(st.owner_guild)+(st.owner_server?' · '+_esc(st.owner_server):''));
+  if(st.offer_guild) lines.push('进攻方：'+_esc(st.offer_guild)+(st.offer_server?' · '+_esc(st.offer_server):''));
+  if(st.declare_count) lines.push('宣战帮会：'+st.declare_count+(st.declare_names&&st.declare_names.length?'（'+_esc(st.declare_names.join('、'))+'）':''));
+  if(st.state) lines.push('状态：'+_esc(st.state));
+  if(st.last_attack_time) lines.push('最近受攻击：'+_esc(st.last_attack_time));
+  if(st.protect_end_time) lines.push('保护结束：'+_esc(st.protect_end_time));
+  if(c.portals && c.portals.length){
+    lines.push('—— 传送点 ——');
+    c.portals.forEach((pt)=>lines.push('→ '+_esc(pt.target_name||pt.target_scene_id)+'（X='+Number(pt.pos_x).toFixed(1)+' Z='+Number(pt.pos_z).toFixed(1)+'）'));
+  }
+  if(c.resources && c.resources.length){
+    lines.push('—— 资源点 ——');
+    c.resources.forEach((r)=>{
+      const label=(r.category && r.category!==r.resource_name)?(r.category+'·'+r.resource_name):(r.resource_name||r.category||'资源点');
+      let s=(r.repeat>1?(r.repeat+'处 '):'')+label;
+      if(r.guard_name) s+='｜'+r.guard_name+(r.guard_count?'×'+r.guard_count+'/处':'');
+      if(r.refresh && r.refresh!=='全天') s+='｜刷新 '+r.refresh;
+      if(r.reward) s+='｜'+r.reward;
+      lines.push(_esc(s));
+    });
+  }
+  info.innerHTML=lines.join('<br>');
+}
+function selectCell(c){
+  selectedCell=document.getElementById('map')._cellRef===c ? null : c;
+}
 function startAnim(){
   if(animRunning) return;
   animRunning=true; lastAnim=0;
@@ -780,6 +902,7 @@ function animFrame(now){
       drawProtectCountdown(ctx, cx, cy, st.protect_end_ts-nowSec, Math.max(0.70, cw/175.0));
     }
   });
+  drawSelection(ctx, cw, ch);
 }
 async function draw(){
   const size=DATA.size; canvas.width=size; canvas.height=size;
@@ -880,7 +1003,7 @@ async function draw(){
   baseCtx.clearRect(0,0,size,size);
   baseCtx.drawImage(canvas,0,0);
   const nowSecStart=Date.now()/1000;
-  if(DATA.cells.some((c)=>{
+  if(selectedCell || DATA.cells.some((c)=>{
     const st=c.status||{};
     return st.in_war || (st.in_protect && st.protect_end_ts>nowSecStart);
   })){
@@ -906,16 +1029,29 @@ if(scrollEl){
   scrollEl.addEventListener('mousedown',(e)=>{
     if(e.button!==0) return;
     drag={x:e.clientX,y:e.clientY,left:scrollEl.scrollLeft,top:scrollEl.scrollTop};
+    dragMoved=0;
     scrollEl.classList.add('dragging');
   });
   window.addEventListener('mousemove',(e)=>{
     if(!drag) return;
+    dragMoved=Math.max(dragMoved, Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y));
     scrollEl.scrollLeft=drag.left-(e.clientX-drag.x);
     scrollEl.scrollTop=drag.top-(e.clientY-drag.y);
   });
   window.addEventListener('mouseup',()=>{ drag=null; scrollEl.classList.remove('dragging'); });
 }
 window.addEventListener('resize',calcFit);
+canvas.addEventListener('click',(e)=>{
+  if(dragMoved>4) return;
+  const rect=canvas.getBoundingClientRect();
+  const sx=canvas.width/rect.width, sy=canvas.height/rect.height;
+  const mx=(e.clientX-rect.left)*sx, my=(e.clientY-rect.top)*sy;
+  const cell=cellAt(mx,my);
+  if(!cell) return;
+  selectedCell = (selectedCell && selectedCell.scene_id===cell.scene_id) ? null : cell;
+  drawDetail();
+  if(selectedCell) startAnim();
+});
 canvas.addEventListener('mousemove',(e)=>{
   const rect=canvas.getBoundingClientRect();
   const sx=canvas.width/rect.width, sy=canvas.height/rect.height;
