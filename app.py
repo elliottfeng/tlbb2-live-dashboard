@@ -80,8 +80,7 @@ def get_filter_options(src):
     return guilds, scenes
 
 
-def render_body(src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip_y):
-    page = st.radio('页面', ['实时看板', '在线位置地图', '龙城争霸地图'], horizontal=True, key='page_select', label_visibility='collapsed')
+def render_body(page, src, queries, keyword, sel_guilds, sel_scenes, show_labels, flip_y):
 
     if page == '实时看板':
         names = [q['name'] for q in queries]
@@ -330,7 +329,7 @@ def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_la
                                                     flip_y=flip_y, canvas_size=1400)
             st_html(html, height=960, scrolling=False)
             if not df.empty:
-                show_cols = [c for c in ['name', 'guild', 'profession_name', 'scene_name', 'scene_inst', 'pos_x', 'pos_z', 'query_time'] if c in df.columns]
+                show_cols = [c for c in ['name', 'guild', 'profession_name', 'query_time'] if c in df.columns]
                 st.subheader('龙城争霸在线角色')
                 st.dataframe(df[show_cols], width='stretch', hide_index=True, height=360,
                              column_config=column_config_for(show_cols))
@@ -401,9 +400,11 @@ def main():
         st.error('数据服务未配置，请联系管理员。')
         return
 
+    page = st.radio('页面', ['实时看板', '在线位置地图', '龙城争霸地图'], horizontal=True,
+                   key='page_select', label_visibility='collapsed')
     interval = {'关闭': 0, '10 秒': 10, '30 秒': 30, '60 秒': 60}[refresh_label]
     queries = QUERIES_SQLITE if src.get('mode') == 'sqlite' else QUERIES_PG
-    args = (src, queries, keyword, sel_guilds, sel_scenes, True, True)
+    args = (page, src, queries, keyword, sel_guilds, sel_scenes, True, True)
     if interval > 0:
         try:
             frag = st.fragment(run_every=f'{interval}s')(render_body)
