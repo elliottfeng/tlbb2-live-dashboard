@@ -329,10 +329,47 @@ def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_la
                                                     flip_y=flip_y, canvas_size=1400)
             st_html(html, height=960, scrolling=False)
             if not df.empty:
-                show_cols = [c for c in ['name', 'guild', 'profession_name', 'query_time'] if c in df.columns]
+                show_cols = [c for c in ['name', 'guild', 'profession_name', 'scene_name', 'query_time'] if c in df.columns]
                 st.subheader('龙城争霸在线角色')
-                st.dataframe(df[show_cols], width='stretch', hide_index=True, height=360,
-                             column_config=column_config_for(show_cols))
+                stat_df = df.copy()
+                def _clean_text(v, default):
+                    if v is None:
+                        return default
+                    try:
+                        if pd.isna(v):
+                            return default
+                    except Exception:
+                        pass
+                    sval = str(v).strip()
+                    return sval if sval else default
+                if 'scene_name' in stat_df.columns:
+                    stat_df['_scene'] = stat_df['scene_name'].map(lambda v: _clean_text(v, '未知地图'))
+                elif 'scene_class' in stat_df.columns:
+                    stat_df['_scene'] = stat_df['scene_class'].map(lambda v: _clean_text(v, '未知地图'))
+                else:
+                    stat_df['_scene'] = '未知地图'
+                if 'guild' in stat_df.columns:
+                    stat_df['_guild'] = stat_df['guild'].map(lambda v: _clean_text(v, '无帮会'))
+                else:
+                    stat_df['_guild'] = '无帮会'
+                top_rows = []
+                for scene, count in stat_df['_scene'].value_counts().head(10).items():
+                    sub = stat_df[stat_df['_scene'] == scene]
+                    bd = sub['_guild'].value_counts()
+                    top_rows.append({
+                        '地图名称': scene,
+                        '人数': int(count),
+                        '帮会分布': '、'.join(f'{g}({int(n)})' for g, n in bd.items()),
+                    })
+                top_df = pd.DataFrame(top_rows, columns=['地图名称', '人数', '帮会分布'])
+                left_col, right_col = st.columns([1.55, 1.0], gap='medium')
+                with left_col:
+                    st.dataframe(df[show_cols], width='stretch', hide_index=True, height=360,
+                                 column_config=column_config_for(show_cols))
+                with right_col:
+                    st.markdown('**人数最多地图 Top 10**')
+                    st.dataframe(top_df, width='stretch', hide_index=True, height=360,
+                                 column_config=column_config_for(top_df.columns))
     with tab_status:
         if cities_err:
             st.warning('城池状态表尚未同步（请先运行采集助手的“龙城争霸”模块并同步）：' + cities_err)
