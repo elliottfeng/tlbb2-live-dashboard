@@ -40,7 +40,7 @@
   {
     "id": "longcheng_cities",
     "name": "⑧ 龙城争霸城池状态",
-    "sql": "SELECT\n    city_id,\n    name,\n    owner_guild,\n    owner_server,\n    offer_guild,\n    offer_server,\n    declare_count,\n    in_war,\n    in_protect,\n    last_attack_time,\n    protect_end_time,\n    declare_guilds,\n    collected_at\nFROM longcheng_cities\nORDER BY city_id"
+    "sql": "SELECT\n    city_id,\n    name,\n    owner_guild,\n    owner_server,\n    color_id,\n    offer_guild,\n    offer_server,\n    declare_count,\n    in_war,\n    in_protect,\n    last_attack_time,\n    protect_end_time,\n    declare_guilds,\n    collected_at\nFROM longcheng_cities\nORDER BY city_id"
   },
   {
     "id": "longcheng_schedule",
