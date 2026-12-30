@@ -406,8 +406,7 @@ def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_la
                     return ''
                 return _dt.datetime.fromtimestamp(end, tz_cn).strftime('%m-%d %H:%M:%S')
             for src_col, dst_col in (('last_attack_time', '最近受攻击时间'),
-                                     ('protect_end_time', '保护结束时间'),
-                                     ('collected_at', '采集时间')):
+                                     ('protect_end_time', '保护结束时间')):
                 if src_col in status_df.columns and dst_col not in status_df.columns:
                     status_df[dst_col] = status_df[src_col].map(_fmt_utc8)
             if 'declare_guilds' in status_df.columns:
@@ -429,7 +428,10 @@ def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_la
                                 names.append(nm)
                     return '、'.join(str(x) for x in names if x)
                 status_df['宣战帮会'] = status_df['declare_guilds'].map(_fmt_declares)
-            status_df = status_df.drop(columns=['city_id', 'declare_guild_guids', 'declare_guilds', 'collected_at'], errors='ignore')
+            status_df = status_df.drop(columns=['city_id', 'declare_guild_guids', 'declare_guilds', 'collected_at',
+                                                 'color_id', 'offer_guild', 'offer_server', 'declare_count',
+                                                 'in_war', 'in_protect', 'last_attack_time', 'protect_end_time'],
+                                       errors='ignore')
             st.caption(f'城池状态 {len(status_df)} 行（最新采集）')
             st.dataframe(status_df, width='stretch', hide_index=True, height=520,
                          column_config=column_config_for(status_df.columns))
