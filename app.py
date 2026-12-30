@@ -358,6 +358,21 @@ def render_longcheng_page(src, queries, keyword, sel_guilds, sel_scenes, show_la
                 if '保护剩余' not in status_df.columns:
                     pos = list(status_df.columns).index('protect_end_time') + 1
                     status_df.insert(pos, '保护剩余', status_df['protect_end_time'].map(_fmt_remaining))
+            import datetime as _dt
+            tz_cn = _dt.timezone(_dt.timedelta(hours=8))
+            def _fmt_utc8(v):
+                try:
+                    end = int(float(v or 0))
+                except Exception:
+                    end = 0
+                if end <= 0:
+                    return ''
+                return _dt.datetime.fromtimestamp(end, tz_cn).strftime('%m-%d %H:%M:%S')
+            for src_col, dst_col in (('last_attack_time', '最近受攻击时间'),
+                                     ('protect_end_time', '保护结束时间'),
+                                     ('collected_at', '采集时间')):
+                if src_col in status_df.columns and dst_col not in status_df.columns:
+                    status_df[dst_col] = status_df[src_col].map(_fmt_utc8)
             st.caption(f'城池状态 {len(status_df)} 行（最新采集）')
             st.dataframe(status_df, width='stretch', hide_index=True, height=520,
                          column_config=column_config_for(status_df.columns))

@@ -416,7 +416,8 @@ def _ts_text(v):
         if n <= 0:
             return ''
         import datetime
-        return datetime.datetime.fromtimestamp(n).strftime('%m-%d %H:%M:%S')
+        tz = datetime.timezone(datetime.timedelta(hours=8))
+        return datetime.datetime.fromtimestamp(n, tz).strftime('%m-%d %H:%M:%S')
     except Exception:
         return ''
 
